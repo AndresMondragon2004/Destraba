@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/dev-dist/
+frontend/.vite/
+
+# Python / TTS build artifacts
+.venv/
+scripts/.venv/
+scripts/__pycache__/
+**/__pycache__/
+*.pyc
+
+# Large Kokoro model weights (downloaded on demand by scripts/build_audio.py)
+scripts/models/
+*.onnx
+*.bin
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.local
+coverage/

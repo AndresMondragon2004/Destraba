@@ -1,0 +1,7 @@
+# Validation (CI + local)
+jsonschema>=4.23.0
+
+# Build-time local TTS pipeline (Python 3.12 recommended)
+kokoro-onnx>=0.4.9
+soundfile>=0.12.1
+numpy>=1.26.4,<2.3

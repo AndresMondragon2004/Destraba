@@ -1,0 +1,237 @@
+{
+  "spec_version": "1.1",
+  "pack_id": "diagnostic-5",
+  "title": "60-Second Remote Tech Challenge",
+  "title_es": "Reto Tech y Trabajo Remoto (60s)",
+  "description_es": "5 frases reales de entrevistas técnicas, standups y equipos remotos para detectar tus puntos ciegos de oído y calcos ES→EN.",
+  "audience": "diagnostic",
+  "cefr_range": [
+    "B1",
+    "C1"
+  ],
+  "license": "CC-BY-4.0",
+  "author": "Destraba",
+  "cards": [
+    {
+      "id": "dg-001",
+      "cefr": "B2",
+      "situation_es": "En una entrevista técnica, el entrevistador pregunta de qué depende la arquitectura elegida.",
+      "situation_en": "In a technical interview, the interviewer asks what your architecture choice depends on.",
+      "text": "Whether we cache this depends on the latency budget we agree on.",
+      "cloze_prompt": "Whether we cache this ___ the latency budget we agree on.",
+      "cloze_answer": "depends on",
+      "accepted_answers": [
+        "depends on"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "En español dices 'depender de', pero en inglés SIEMPRE es 'depend on' (nunca 'depend of').",
+      "translation_es": "Si cacheamos esto o no depende del presupuesto de latencia que acordemos.",
+      "connected_speech": [
+        {
+          "written": "depends on",
+          "spoken_hint": "di-pen-zon (la 's' sonora se pega a 'on')",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "agree on",
+          "spoken_hint": "a-gri-yon (enlace suave con sonido 'y')",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_normal": "/audio/diagnostic-5/dg-001_normal.mp3",
+      "audio_slow": "/audio/diagnostic-5/dg-001_slow.mp3",
+      "distractors": [
+        "depends of",
+        "depend on",
+        "depends in"
+      ],
+      "glossary": [
+        {
+          "term": "latency budget",
+          "meaning_es": "límite máximo de tiempo de respuesta permitido"
+        }
+      ]
+    },
+    {
+      "id": "dg-002",
+      "cefr": "B2",
+      "situation_es": "Tu Tech Lead explica que aún no recibe respuesta del equipo de infraestructura.",
+      "situation_en": "Your Tech Lead explains they haven't gotten a reply from the infra team yet.",
+      "text": "I'm still waiting to hear back from infra before we roll this out.",
+      "cloze_prompt": "I'm still waiting to ___ from infra before we roll this out.",
+      "cloze_answer": "hear back",
+      "accepted_answers": [
+        "hear back"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Hear back from' = recibir respuesta de alguien (más natural que 'receive an answer from').",
+      "translation_es": "Todavía estoy esperando respuesta de infra antes de desplegar esto.",
+      "connected_speech": [
+        {
+          "written": "waiting to",
+          "spoken_hint": "wei-din-ta ('to' se reduce a 'ta')",
+          "phenomenon": "weak_form"
+        },
+        {
+          "written": "hear back",
+          "spoken_hint": "hir-bak (se enlazan sin pausa)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "roll this out",
+          "spoken_hint": "rol-di-saut ('this out' fluye junto)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "am_michael",
+      "accent": "en-US",
+      "audio_normal": "/audio/diagnostic-5/dg-002_normal.mp3",
+      "audio_slow": "/audio/diagnostic-5/dg-002_slow.mp3",
+      "distractors": [
+        "hear from back",
+        "listen back",
+        "hear again"
+      ],
+      "glossary": [
+        {
+          "term": "infra",
+          "meaning_es": "equipo o servidores de infraestructura en la nube"
+        },
+        {
+          "term": "roll this out",
+          "meaning_es": "desplegar esto gradualmente a usuarios"
+        }
+      ]
+    },
+    {
+      "id": "dg-003",
+      "cefr": "C1",
+      "situation_es": "En un post-mortem, un colega explica que habrían detectado el incidente antes si hubieran tenido alertas en esa cola.",
+      "situation_en": "During a post-mortem, a teammate explains they would have caught the issue sooner with queue alerts.",
+      "text": "We would've caught it earlier if we'd had alerts on that queue.",
+      "cloze_prompt": "We ___ caught it earlier if we'd had alerts on that queue.",
+      "cloze_answer": "would've",
+      "accepted_answers": [
+        "would've",
+        "would have"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "'Would've' suena casi como 'wuda' y 'we'd had' se comprime; el oído B1 suele perder el 'have'.",
+      "translation_es": "Lo habríamos detectado antes si hubiéramos tenido alertas en esa cola.",
+      "connected_speech": [
+        {
+          "written": "would've",
+          "spoken_hint": "wu-dov / wu-da ('have' pierde la 'h' y la 'a')",
+          "phenomenon": "reduction"
+        },
+        {
+          "written": "caught it",
+          "spoken_hint": "ko-dit (la 't' se suaviza y une con 'it')",
+          "phenomenon": "flap_t"
+        },
+        {
+          "written": "we'd had",
+          "spoken_hint": "wid-had (contracción de 'we had had')",
+          "phenomenon": "contraction"
+        }
+      ],
+      "voice_id": "am_michael",
+      "accent": "en-US",
+      "audio_normal": "/audio/diagnostic-5/dg-003_normal.mp3",
+      "audio_slow": "/audio/diagnostic-5/dg-003_slow.mp3",
+      "distractors": [
+        "would of",
+        "will have",
+        "could've"
+      ]
+    },
+    {
+      "id": "dg-004",
+      "cefr": "B2",
+      "situation_es": "Un desarrollador comenta cuánto tiempo lleva manteniendo un microservicio.",
+      "situation_en": "A developer mentions how long they have been maintaining a microservice.",
+      "text": "I've been working on this billing service for almost two years now.",
+      "cloze_prompt": "___ on this billing service for almost two years now.",
+      "cloze_answer": "I've been working",
+      "accepted_answers": [
+        "I've been working",
+        "I have been working"
+      ],
+      "trap_category": "tenses_auxiliaries",
+      "micro_rule_es": "Acción que empezó en el pasado y sigue hoy: 'I've been working for...' (NO 'I work since 2 years').",
+      "translation_es": "Llevo casi dos años trabajando en este servicio de facturación.",
+      "connected_speech": [
+        {
+          "written": "I've been",
+          "spoken_hint": "aiv-bin (rápido, sin énfasis en 'been')",
+          "phenomenon": "weak_form"
+        },
+        {
+          "written": "working on",
+          "spoken_hint": "wuh-king-on (sin 'r' marcada en UK; enlace directo)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "for almost",
+          "spoken_hint": "fo-rol-moust ('for' se enlaza con la vocal siguiente)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "bf_emma",
+      "accent": "en-GB",
+      "audio_normal": "/audio/diagnostic-5/dg-004_normal.mp3",
+      "audio_slow": "/audio/diagnostic-5/dg-004_slow.mp3",
+      "distractors": [
+        "I work",
+        "I am working",
+        "I've worked"
+      ]
+    },
+    {
+      "id": "dg-005",
+      "cefr": "B2",
+      "situation_es": "En una junta de producto, alguien admite que no se había dado cuenta de que adelantaron la fecha límite.",
+      "situation_en": "In a product meeting, someone admits they hadn't noticed the deadline was moved up.",
+      "text": "To be honest, I didn't actually realize the deadline had moved up.",
+      "cloze_prompt": "To be honest, I didn't ___ realize the deadline had moved up.",
+      "cloze_answer": "actually",
+      "accepted_answers": [
+        "actually"
+      ],
+      "trap_category": "false_friends",
+      "micro_rule_es": "'Actually' significa 'de hecho / en realidad' (NO 'actualmente', que es 'currently').",
+      "translation_es": "Para ser honesto, la verdad no me di cuenta de que habían adelantado la fecha límite.",
+      "connected_speech": [
+        {
+          "written": "To be",
+          "spoken_hint": "ta-bi ('to' casi sin vocal)",
+          "phenomenon": "weak_form"
+        },
+        {
+          "written": "didn't actually",
+          "spoken_hint": "di-dn-ak-chu-li (la 't' final de didn't desaparece)",
+          "phenomenon": "elision"
+        },
+        {
+          "written": "moved up",
+          "spoken_hint": "muv-dap (la 'd' enlaza con 'up')",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_normal": "/audio/diagnostic-5/dg-005_normal.mp3",
+      "audio_slow": "/audio/diagnostic-5/dg-005_slow.mp3",
+      "distractors": [
+        "currently",
+        "nowadays",
+        "presently"
+      ]
+    }
+  ],
+  "track": "diagnostic",
+  "challenge_slug": "tech",
+  "challenge_hook_es": "¿Sobrevives a una entrevista técnica remota en inglés?"
+}

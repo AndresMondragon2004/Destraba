@@ -1,0 +1,1612 @@
+{
+  "spec_version": "1.1",
+  "pack_id": "tech-interviews",
+  "title": "Behavioral & Technical Interviews",
+  "title_es": "Entrevistas Técnicas y Conductuales (STAR)",
+  "description_es": "45 frases de alto impacto para contar logros, explicar decisiones técnicas, negociar trade-offs y sonar seguro en entrevistas en inglés.",
+  "audience": "tech_remote",
+  "cefr_range": [
+    "B1",
+    "C1"
+  ],
+  "license": "CC-BY-4.0",
+  "author": "Destraba",
+  "cards": [
+    {
+      "id": "ti-001",
+      "cefr": "B2",
+      "situation_es": "Arrancas una historia STAR explicando de qué proyecto te hiciste cargo.",
+      "situation_en": "You open a STAR story explaining a project you took ownership of.",
+      "text": "Last year I took over a legacy checkout service that was dropping orders.",
+      "cloze_prompt": "Last year I ___ a legacy checkout service that was dropping orders.",
+      "cloze_answer": "took over",
+      "accepted_answers": [
+        "took over"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Take over' = asumir la responsabilidad/control de un sistema o proyecto existente.",
+      "translation_es": "El año pasado me hice cargo de un servicio legacy de checkout que estaba perdiendo pedidos.",
+      "connected_speech": [
+        {
+          "written": "took over",
+          "spoken_hint": "tu-kou-ver (k+o ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "that was",
+          "spoken_hint": "dat-waz ('that' suave y rápido)",
+          "phenomenon": "weak_form"
+        }
+      ],
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_normal": "/audio/tech-interviews/ti-001_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-001_slow.mp3"
+    },
+    {
+      "id": "ti-002",
+      "cefr": "B2",
+      "situation_es": "Cuentas cómo aislaste un bug intermitente en producción.",
+      "situation_en": "You describe how you isolated an intermittent production bug.",
+      "text": "It took us a couple of days to narrow down the root cause.",
+      "cloze_prompt": "It took us a couple of days to ___ the root cause.",
+      "cloze_answer": "narrow down",
+      "accepted_answers": [
+        "narrow down"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Narrow down' = ir acotando posibilidades hasta encontrar la causa raíz.",
+      "translation_es": "Nos tomó un par de días acotar la causa raíz.",
+      "connected_speech": [
+        {
+          "written": "took us a",
+          "spoken_hint": "tu-ka-sa (tres palabras enlazadas)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "couple of",
+          "spoken_hint": "ka-pla ('of' casi mudo)",
+          "phenomenon": "reduction"
+        }
+      ],
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_normal": "/audio/tech-interviews/ti-002_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-002_slow.mp3",
+      "distractors": [
+        "narrow out",
+        "cut down",
+        "break down"
+      ]
+    },
+    {
+      "id": "ti-003",
+      "cefr": "B2",
+      "situation_es": "Explicas el impacto medible de tu optimización de consultas.",
+      "situation_en": "You highlight the measurable impact of your query optimization.",
+      "text": "That single index cut our p95 response time in half.",
+      "cloze_prompt": "That single index cut our p95 response time ___.",
+      "cloze_answer": "in half",
+      "accepted_answers": [
+        "in half"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "En inglés dices 'cut something in half' (reducir a la mitad, con 'in', no 'to half').",
+      "translation_es": "Ese solo índice redujo a la mitad nuestro tiempo de respuesta p95.",
+      "connected_speech": [
+        {
+          "written": "cut our",
+          "spoken_hint": "ka-dau-er (flap t + enlace)",
+          "phenomenon": "flap_t"
+        },
+        {
+          "written": "in half",
+          "spoken_hint": "i-nhaf (n+h fluyen juntos)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_normal": "/audio/tech-interviews/ti-003_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-003_slow.mp3",
+      "distractors": [
+        "to half",
+        "at half",
+        "on half"
+      ],
+      "glossary": [
+        {
+          "term": "p95",
+          "meaning_es": "percentil 95 (el 95% de peticiones responden más rápido que esto)"
+        }
+      ]
+    },
+    {
+      "id": "ti-004",
+      "cefr": "C1",
+      "situation_es": "Justificas por qué elegiste una solución más simple sobre una más compleja.",
+      "situation_en": "You justify choosing a simpler architecture over a complex one.",
+      "text": "In the end, the decision came down to maintenance cost over raw speed.",
+      "cloze_prompt": "In the end, the decision ___ maintenance cost over raw speed.",
+      "cloze_answer": "came down to",
+      "accepted_answers": [
+        "came down to"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Come down to' = reducirse en esencia a un factor decisivo.",
+      "translation_es": "Al final, la decisión se redujo al costo de mantenimiento frente a la velocidad bruta.",
+      "connected_speech": [
+        {
+          "written": "In the end",
+          "spoken_hint": "in-di-yend ('the' suena 'di' antes de vocal)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "down to",
+          "spoken_hint": "daun-ta ('to' débil)",
+          "phenomenon": "weak_form"
+        }
+      ],
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_normal": "/audio/tech-interviews/ti-004_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-004_slow.mp3",
+      "distractors": [
+        "came up to",
+        "went down to",
+        "got down to"
+      ]
+    },
+    {
+      "id": "ti-005",
+      "cefr": "B2",
+      "situation_es": "El entrevistador te pregunta por una tecnología que aprendiste rápido.",
+      "situation_en": "The interviewer asks about a technology you picked up quickly.",
+      "text": "I hadn't used Go in production before, so I built a small prototype first.",
+      "cloze_prompt": "I ___ Go in production before, so I built a small prototype first.",
+      "cloze_answer": "hadn't used",
+      "accepted_answers": [
+        "hadn't used",
+        "had not used"
+      ],
+      "trap_category": "tenses_auxiliaries",
+      "micro_rule_es": "Para algo anterior a otro hecho pasado ('built'), usa Past Perfect: 'I hadn't used'.",
+      "translation_es": "No había usado Go en producción antes, así que primero construí un pequeño prototipo.",
+      "connected_speech": [
+        {
+          "written": "hadn't used",
+          "spoken_hint": "ha-dn-yuzd (la 't' desaparece)",
+          "phenomenon": "elision"
+        },
+        {
+          "written": "built a",
+          "spoken_hint": "bil-ta (enlace rápido)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_normal": "/audio/tech-interviews/ti-005_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-005_slow.mp3",
+      "distractors": [
+        "didn't used",
+        "haven't used",
+        "wasn't using"
+      ]
+    },
+    {
+      "id": "ti-006",
+      "cefr": "B2",
+      "situation_es": "Admites con honestidad que una estimación inicial fue demasiado optimista.",
+      "situation_en": "You honestly admit an early estimate was overly optimistic.",
+      "text": "Looking back, I should've pushed back on that timeline much earlier.",
+      "cloze_prompt": "Looking back, I ___ pushed back on that timeline much earlier.",
+      "cloze_answer": "should've",
+      "accepted_answers": [
+        "should've",
+        "should have"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "'Push back on' = negociar o rechazar con argumentos un alcance/fecha poco realista.",
+      "translation_es": "Viendo en retrospectiva, debí haber negociado ese plazo mucho antes.",
+      "connected_speech": [
+        {
+          "written": "should've",
+          "spoken_hint": "shu-dov / shu-da (contracción reducida)",
+          "phenomenon": "reduction"
+        },
+        {
+          "written": "pushed back",
+          "spoken_hint": "push-bak (la 't' de pushed se cae ante 'b')",
+          "phenomenon": "elision"
+        }
+      ],
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_normal": "/audio/tech-interviews/ti-006_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-006_slow.mp3",
+      "distractors": [
+        "should of",
+        "would've",
+        "must've"
+      ]
+    },
+    {
+      "id": "ti-007",
+      "cefr": "B1",
+      "situation_es": "Pides un segundo para pensar antes de responder una pregunta de diseño.",
+      "situation_en": "You buy a moment to structure your thoughts in a system design round.",
+      "text": "That's a great question; let me think through the constraints for a second.",
+      "cloze_prompt": "That's a great question; let me ___ the constraints for a second.",
+      "cloze_answer": "think through",
+      "accepted_answers": [
+        "think through"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Think through' = analizar a fondo paso por paso (suena mucho más senior que 'think about').",
+      "translation_es": "Esa es una gran pregunta; déjame analizar bien las restricciones un segundo.",
+      "connected_speech": [
+        {
+          "written": "That's a",
+          "spoken_hint": "dat-sa (enlace s+a)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "let me",
+          "spoken_hint": "le-mi (reducción muy común en inglés hablado)",
+          "phenomenon": "reduction"
+        },
+        {
+          "written": "for a second",
+          "spoken_hint": "fe-ra-se-knd (formas débiles)",
+          "phenomenon": "weak_form"
+        }
+      ],
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_normal": "/audio/tech-interviews/ti-007_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-007_slow.mp3"
+    },
+    {
+      "id": "ti-008",
+      "cefr": "B2",
+      "situation_es": "Confirmas que entendiste bien los requisitos de un ejercicio de live coding.",
+      "situation_en": "You confirm your understanding of a live-coding problem before coding.",
+      "text": "Before I jump into code, can I make sure I'm not missing any edge cases?",
+      "cloze_prompt": "Before I ___ code, can I make sure I'm not missing any edge cases?",
+      "cloze_answer": "jump into",
+      "accepted_answers": [
+        "jump into"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "'Jump into / dive into' = meterse de lleno; 'make sure' (nunca 'be sure that I don't miss' forzado).",
+      "translation_es": "Antes de lanzarme al código, ¿puedo confirmar que no se me escapa ningún caso límite?",
+      "connected_speech": [
+        {
+          "written": "jump into",
+          "spoken_hint": "jam-pin-tu (p+i ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "can I",
+          "spoken_hint": "ke-nai ('can' débil + enlace)",
+          "phenomenon": "weak_form"
+        }
+      ],
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_normal": "/audio/tech-interviews/ti-008_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-008_slow.mp3",
+      "distractors": [
+        "jump on",
+        "enter to",
+        "go inside"
+      ],
+      "glossary": [
+        {
+          "term": "edge cases",
+          "meaning_es": "casos límite poco comunes que pueden causar fallos"
+        }
+      ]
+    },
+    {
+      "id": "ti-009",
+      "cefr": "B2",
+      "situation_es": "Hablas de tu responsabilidad principal en tu puesto anterior.",
+      "situation_en": "You summarize your main area of ownership in your last role.",
+      "text": "In my last role, I was responsible for keeping our payment APIs reliable.",
+      "cloze_prompt": "In my last role, I was ___ keeping our payment APIs reliable.",
+      "cloze_answer": "responsible for",
+      "accepted_answers": [
+        "responsible for"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "Siempre es 'responsible for + verbo-ing' (NUNCA 'responsible of' ni 'responsible to keep').",
+      "translation_es": "En mi puesto anterior, era responsable de mantener confiables nuestras APIs de pagos.",
+      "connected_speech": [
+        {
+          "written": "last role",
+          "spoken_hint": "las-roul (la 't' se pierde ante 'r')",
+          "phenomenon": "elision"
+        },
+        {
+          "written": "responsible for",
+          "spoken_hint": "ri-spon-sa-bl-fer ('for' átono)",
+          "phenomenon": "weak_form"
+        }
+      ],
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_normal": "/audio/tech-interviews/ti-009_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-009_slow.mp3",
+      "distractors": [
+        "responsible of",
+        "responsible to",
+        "responsible in"
+      ]
+    },
+    {
+      "id": "ti-010",
+      "cefr": "B2",
+      "situation_es": "Describes en qué te enfocas actualmente en tu carrera (backend), aunque también disfrutas el frontend.",
+      "situation_en": "You describe your current backend focus while noting you still enjoy frontend work.",
+      "text": "Right now I'm focused on backend systems, though I still enjoy frontend work.",
+      "cloze_prompt": "Right now I'm ___ backend systems, though I still enjoy frontend work.",
+      "cloze_answer": "focused on",
+      "accepted_answers": [
+        "focused on"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "'Focused on' siempre lleva 'on' (evita el calco 'focused in').",
+      "translation_es": "Ahora mismo estoy enfocado en sistemas backend, aunque todavía disfruto el frontend.",
+      "connected_speech": [
+        {
+          "written": "Right now",
+          "spoken_hint": "rai-nau (la 't' se omite)",
+          "phenomenon": "elision"
+        },
+        {
+          "written": "focused on",
+          "spoken_hint": "fou-kas-ton (t+o ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_normal": "/audio/tech-interviews/ti-010_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-010_slow.mp3",
+      "distractors": [
+        "focused in",
+        "focused at",
+        "focused about"
+      ]
+    },
+    {
+      "id": "ti-011",
+      "cefr": "B2",
+      "situation_es": "Explicas cómo manejaste un conflicto técnico con un compañero.",
+      "situation_en": "You explain how you resolved a technical disagreement with a peer.",
+      "text": "Instead of arguing in circles, we set up a quick benchmark to compare both options.",
+      "cloze_prompt": "Instead of arguing in circles, we ___ a quick benchmark to compare both options.",
+      "cloze_answer": "set up",
+      "accepted_answers": [
+        "set up"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Instead of + -ing' siempre lleva gerundio; 'set up' = montar o configurar un experimento/entorno.",
+      "translation_es": "En lugar de discutir en círculos, montamos un benchmark rápido para comparar ambas opciones.",
+      "connected_speech": [
+        {
+          "written": "Instead of",
+          "spoken_hint": "in-ste-dov (d+o ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "set up a",
+          "spoken_hint": "se-da-pa (flap t + enlace triple)",
+          "phenomenon": "flap_t"
+        }
+      ],
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_normal": "/audio/tech-interviews/ti-011_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-011_slow.mp3"
+    },
+    {
+      "id": "ti-012",
+      "cefr": "C1",
+      "situation_es": "Mencionas una lección que sacaste de un incidente en producción.",
+      "situation_en": "You share the key lesson you took away from a production outage.",
+      "text": "The biggest takeaway was that we needed automated rollbacks from day one.",
+      "cloze_prompt": "The biggest ___ was that we needed automated rollbacks from day one.",
+      "cloze_answer": "takeaway",
+      "accepted_answers": [
+        "takeaway"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "'Key / biggest takeaway' es la expresión estándar en entrevistas para decir 'principal aprendizaje'.",
+      "translation_es": "El mayor aprendizaje fue que necesitábamos rollbacks automáticos desde el día uno.",
+      "connected_speech": [
+        {
+          "written": "takeaway",
+          "spoken_hint": "tei-ka-wei (k+a ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "was that",
+          "spoken_hint": "waz-dat (ambas átonas)",
+          "phenomenon": "weak_form"
+        }
+      ],
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_normal": "/audio/tech-interviews/ti-012_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-012_slow.mp3",
+      "distractors": [
+        "takeout",
+        "giveaway",
+        "fallback"
+      ],
+      "glossary": [
+        {
+          "term": "rollbacks",
+          "meaning_es": "vueltas atrás automáticas a la versión estable"
+        }
+      ]
+    },
+    {
+      "id": "ti-013",
+      "cefr": "B2",
+      "situation_es": "Aclaración en entrevista: explicas que diseñaste una solución escalable pero realista.",
+      "situation_en": "You explain you avoided over-engineering in a design prompt.",
+      "text": "I wouldn't over-engineer this upfront until we actually see real traffic spikes.",
+      "cloze_prompt": "I ___ over-engineer this upfront until we actually see real traffic spikes.",
+      "cloze_answer": "wouldn't",
+      "accepted_answers": [
+        "wouldn't",
+        "would not"
+      ],
+      "trap_category": "tenses_auxiliaries",
+      "micro_rule_es": "En condicionales hipotéticos usa 'wouldn't ... until + presente' (no 'until we will see').",
+      "translation_es": "No sobre-diseñaría esto desde el inicio hasta que realmente veamos picos de tráfico reales.",
+      "connected_speech": [
+        {
+          "written": "wouldn't over",
+          "spoken_hint": "wu-dn-tou-ver (contracción rápida)",
+          "phenomenon": "contraction"
+        },
+        {
+          "written": "upfront until",
+          "spoken_hint": "ap-fran-tan-til (t+u ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_normal": "/audio/tech-interviews/ti-013_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-013_slow.mp3",
+      "distractors": [
+        "won't",
+        "didn't",
+        "shouldn't"
+      ],
+      "glossary": [
+        {
+          "term": "over-engineer",
+          "meaning_es": "complicar de más una solución antes de necesitarlo"
+        }
+      ]
+    },
+    {
+      "id": "ti-014",
+      "cefr": "B2",
+      "situation_es": "Explicas cómo notaste una fuga de memoria en un worker recién al correr pruebas de carga.",
+      "situation_en": "You explain how you spotted a worker memory leak only after running a load test.",
+      "text": "I didn't realize the worker was leaking memory until we ran a load test.",
+      "cloze_prompt": "I didn't ___ the worker was leaking memory until we ran a load test.",
+      "cloze_answer": "realize",
+      "accepted_answers": [
+        "realize",
+        "realise"
+      ],
+      "trap_category": "false_friends",
+      "micro_rule_es": "'Realize' = darse cuenta (NO 'realizar'; para realizar una tarea usa 'carry out / complete / perform').",
+      "translation_es": "No me di cuenta de que el worker tenía fuga de memoria hasta que corrimos una prueba de carga.",
+      "connected_speech": [
+        {
+          "written": "didn't realize",
+          "spoken_hint": "di-dn-ria-laiz (la 't' se omite)",
+          "phenomenon": "elision"
+        },
+        {
+          "written": "ran a",
+          "spoken_hint": "ra-na (n+a ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_normal": "/audio/tech-interviews/ti-014_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-014_slow.mp3",
+      "distractors": [
+        "notice of",
+        "perform",
+        "accomplish"
+      ]
+    },
+    {
+      "id": "ti-015",
+      "cefr": "B1",
+      "situation_es": "Al final de la entrevista haces una pregunta inteligente sobre el equipo.",
+      "situation_en": "At the end of the interview, you ask a thoughtful question about the team.",
+      "text": "What does success look like for someone in this role during the first ninety days?",
+      "cloze_prompt": "What does success ___ for someone in this role during the first ninety days?",
+      "cloze_answer": "look like",
+      "accepted_answers": [
+        "look like"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "Para '¿cómo es / cómo se ve?' usa 'What does X look like?' (nunca 'How does X look like?').",
+      "translation_es": "¿Cómo se ve el éxito para alguien en este rol durante los primeros noventa días?",
+      "connected_speech": [
+        {
+          "written": "What does",
+          "spoken_hint": "wa-daz (reducción rápida)",
+          "phenomenon": "reduction"
+        },
+        {
+          "written": "look like",
+          "spoken_hint": "lu-klaik (las dos consonantes fluyen)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_normal": "/audio/tech-interviews/ti-015_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-015_slow.mp3",
+      "distractors": [
+        "looks like",
+        "look as",
+        "seem like"
+      ]
+    },
+    {
+      "id": "ti-016",
+      "cefr": "B2",
+      "situation_es": "Explicas que ideaste una solución temporal mientras llegaba el fix definitivo.",
+      "situation_en": "You describe coming up with a workaround while working on the real fix.",
+      "text": "We came up with a safe workaround so customers weren't blocked over the weekend.",
+      "cloze_prompt": "We ___ a safe workaround so customers weren't blocked over the weekend.",
+      "cloze_answer": "came up with",
+      "accepted_answers": [
+        "came up with"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Come up with' = idear/proponer una solución; 'workaround' = solución temporal práctica.",
+      "translation_es": "Ideamos una solución temporal segura para que los clientes no quedaran bloqueados el fin de semana.",
+      "connected_speech": [
+        {
+          "written": "came up with",
+          "spoken_hint": "kei-map-with (m+u ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "over the",
+          "spoken_hint": "ou-va-da (sin 'r' final en UK + 'the' débil)",
+          "phenomenon": "weak_form"
+        }
+      ],
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_normal": "/audio/tech-interviews/ti-016_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-016_slow.mp3",
+      "distractors": [
+        "came out with",
+        "came up to",
+        "made up with"
+      ],
+      "glossary": [
+        {
+          "term": "workaround",
+          "meaning_es": "solución temporal práctica mientras llega el arreglo definitivo"
+        }
+      ]
+    },
+    {
+      "id": "ti-017",
+      "cefr": "B2",
+      "situation_es": "El entrevistador te pide explicar tu aporte concreto dentro de un equipo grande.",
+      "situation_en": "You clarify your individual contribution inside a team project.",
+      "text": "While the whole team owned the launch, I was in charge of the caching layer.",
+      "cloze_prompt": "While the whole team owned the launch, I was ___ the caching layer.",
+      "cloze_answer": "in charge of",
+      "accepted_answers": [
+        "in charge of"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "'In charge of' = a cargo de (lleva 'in' y 'of', nunca 'on charge of').",
+      "translation_es": "Aunque todo el equipo fue dueño del lanzamiento, yo estuve a cargo de la capa de caché.",
+      "connected_speech": [
+        {
+          "written": "charge of",
+          "spoken_hint": "char-jov (sonido fluido)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_normal": "/audio/tech-interviews/ti-017_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-017_slow.mp3"
+    },
+    {
+      "id": "ti-018",
+      "cefr": "C1",
+      "situation_es": "Cuentas cómo evitaste que un problema volviera a repetirse.",
+      "situation_en": "You explain the safeguard you put in place after fixing an incident.",
+      "text": "To keep that from happening again, we added a contract test to CI.",
+      "cloze_prompt": "To ___ happening again, we added a contract test to CI.",
+      "cloze_answer": "keep that from",
+      "accepted_answers": [
+        "keep that from"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "'Keep/prevent [algo] from + -ing' = evitar que algo vuelva a pasar (no 'prevent to happen').",
+      "translation_es": "Para evitar que eso vuelva a pasar, agregamos un test de contrato en CI.",
+      "connected_speech": [
+        {
+          "written": "keep that from",
+          "spoken_hint": "kip-dat-frm ('from' reducido)",
+          "phenomenon": "weak_form"
+        },
+        {
+          "written": "added a",
+          "spoken_hint": "a-di-da (d+a ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_normal": "/audio/tech-interviews/ti-018_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-018_slow.mp3",
+      "distractors": [
+        "keep that to",
+        "avoid that to",
+        "stop that to"
+      ]
+    },
+    {
+      "id": "ti-019",
+      "cefr": "B2",
+      "situation_es": "Explicas que te acostumbraste rápido a trabajar con equipos distribuidos.",
+      "situation_en": "You say you got used to async collaboration across time zones.",
+      "text": "I'm used to working asynchronously with teammates spread across four time zones.",
+      "cloze_prompt": "I'm ___ working asynchronously with teammates spread across four time zones.",
+      "cloze_answer": "used to",
+      "accepted_answers": [
+        "used to"
+      ],
+      "trap_category": "tenses_auxiliaries",
+      "micro_rule_es": "'Be used to + -ing' = estar acostumbrado a (NO 'I'm used to work').",
+      "translation_es": "Estoy acostumbrado a trabajar de forma asíncrona con compañeros en cuatro zonas horarias.",
+      "connected_speech": [
+        {
+          "written": "used to",
+          "spoken_hint": "yus-ta (la 'd' desaparece ante 'to')",
+          "phenomenon": "reduction"
+        },
+        {
+          "written": "spread across",
+          "spoken_hint": "spre-da-kros (d+a ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_normal": "/audio/tech-interviews/ti-019_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-019_slow.mp3",
+      "distractors": [
+        "use to",
+        "accustomed to",
+        "used for"
+      ]
+    },
+    {
+      "id": "ti-020",
+      "cefr": "B2",
+      "situation_es": "Describes un proyecto que falló pero dejó aprendizajes útiles.",
+      "situation_en": "You talk openly about an initiative that didn't pan out.",
+      "text": "Even though the experiment didn't pan out, we reused half the pipeline later.",
+      "cloze_prompt": "Even though the experiment didn't ___, we reused half the pipeline later.",
+      "cloze_answer": "pan out",
+      "accepted_answers": [
+        "pan out"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Pan out / work out' = salir bien o dar frutos como se esperaba.",
+      "translation_es": "Aunque el experimento no dio los frutos esperados, reutilizamos la mitad del pipeline después.",
+      "connected_speech": [
+        {
+          "written": "didn't",
+          "spoken_hint": "di-dn (la 't' final se elide ante consonante)",
+          "phenomenon": "elision"
+        },
+        {
+          "written": "pan out",
+          "spoken_hint": "pa-naut (n+o ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_normal": "/audio/tech-interviews/ti-020_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-020_slow.mp3",
+      "distractors": [
+        "pan off",
+        "turn off",
+        "go out"
+      ]
+    },
+    {
+      "id": "ti-021",
+      "cefr": "B2",
+      "situation_es": "En live coding, piensas en voz alta mientras refactorizas una función.",
+      "situation_en": "During live coding, you narrate your plan to improve complexity.",
+      "text": "Right now this runs in quadratic time, so let's trade some memory for speed.",
+      "cloze_prompt": "Right now this runs in quadratic time, so let's trade some memory ___ speed.",
+      "cloze_answer": "for",
+      "accepted_answers": [
+        "for"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "'Trade X for Y' = intercambiar X por Y (muy útil al explicar complejidad tiempo/espacio).",
+      "translation_es": "Ahora mismo esto corre en tiempo cuadrático, así que intercambiemos algo de memoria por velocidad.",
+      "connected_speech": [
+        {
+          "written": "runs in",
+          "spoken_hint": "ran-zin (z+i ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "for speed",
+          "spoken_hint": "fer-spid ('for' átono)",
+          "phenomenon": "weak_form"
+        }
+      ],
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_normal": "/audio/tech-interviews/ti-021_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-021_slow.mp3",
+      "distractors": [
+        "by",
+        "to",
+        "with"
+      ]
+    },
+    {
+      "id": "ti-022",
+      "cefr": "B2",
+      "situation_es": "Te piden aclarar si has trabajado antes con equipos de producto.",
+      "situation_en": "You explain how closely you partner with product managers.",
+      "text": "I usually collaborate closely with product to trim scope before sprint kickoff.",
+      "cloze_prompt": "I usually ___ closely with product to trim scope before sprint kickoff.",
+      "cloze_answer": "collaborate",
+      "accepted_answers": [
+        "collaborate"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "'Trim scope' = recortar alcance innecesario; nota cómo 'to trim' se reduce a 'ta-trim'.",
+      "translation_es": "Normalmente colaboro de cerca con producto para recortar alcance antes del inicio del sprint.",
+      "connected_speech": [
+        {
+          "written": "to trim",
+          "spoken_hint": "ta-trim ('to' débil)",
+          "phenomenon": "weak_form"
+        },
+        {
+          "written": "kickoff",
+          "spoken_hint": "ki-kof (unido como una sola palabra)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_normal": "/audio/tech-interviews/ti-022_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-022_slow.mp3",
+      "distractors": [
+        "assist",
+        "cooperate to",
+        "partner on"
+      ]
+    },
+    {
+      "id": "ti-023",
+      "cefr": "B2",
+      "situation_es": "Respondes con honestidad cuando no conoces una herramienta específica.",
+      "situation_en": "You respond honestly when asked about a tool you haven't used yet.",
+      "text": "I haven't worked with Kafka directly, though I've built similar queues with RabbitMQ.",
+      "cloze_prompt": "I ___ with Kafka directly, though I've built similar queues with RabbitMQ.",
+      "cloze_answer": "haven't worked",
+      "accepted_answers": [
+        "haven't worked",
+        "have not worked"
+      ],
+      "trap_category": "tenses_auxiliaries",
+      "micro_rule_es": "Experiencia acumulada hasta hoy: 'I haven't worked with X, though I've built Y' (Present Perfect).",
+      "translation_es": "No he trabajado con Kafka directamente, aunque he construido colas similares con RabbitMQ.",
+      "connected_speech": [
+        {
+          "written": "haven't worked",
+          "spoken_hint": "ha-vn-werkt (t elidida)",
+          "phenomenon": "elision"
+        },
+        {
+          "written": "I've built",
+          "spoken_hint": "aiv-bilt (contracción rápida)",
+          "phenomenon": "contraction"
+        }
+      ],
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_normal": "/audio/tech-interviews/ti-023_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-023_slow.mp3",
+      "distractors": [
+        "didn't worked",
+        "haven't work",
+        "don't work"
+      ]
+    },
+    {
+      "id": "ti-024",
+      "cefr": "B2",
+      "situation_es": "Explicas que el proyecto tuvo mucho éxito entre usuarios internos.",
+      "situation_en": "You share that an internal developer tool was well received.",
+      "text": "The internal CLI ended up saving the support team about ten hours a week.",
+      "cloze_prompt": "The internal CLI ___ saving the support team about ten hours a week.",
+      "cloze_answer": "ended up",
+      "accepted_answers": [
+        "ended up"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'End up + -ing' = terminar logrando/haciendo algo como resultado final.",
+      "translation_es": "El CLI interno terminó ahorrándole al equipo de soporte unas diez horas a la semana.",
+      "connected_speech": [
+        {
+          "written": "ended up",
+          "spoken_hint": "en-di-dap (d+u ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "hours a",
+          "spoken_hint": "au-wa-za (s sonora ligada a 'a')",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_normal": "/audio/tech-interviews/ti-024_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-024_slow.mp3",
+      "distractors": [
+        "ended on",
+        "finished up",
+        "turned up"
+      ]
+    },
+    {
+      "id": "ti-025",
+      "cefr": "B2",
+      "situation_es": "Aclaras que no pretendías culpar a otro equipo en tu anécdota.",
+      "situation_en": "You clarify your intention while describing a cross-team issue.",
+      "text": "My goal wasn't to point fingers; I just wanted to fix the handoff gap.",
+      "cloze_prompt": "My goal wasn't to ___; I just wanted to fix the handoff gap.",
+      "cloze_answer": "point fingers",
+      "accepted_answers": [
+        "point fingers"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "'Point fingers' = buscar culpables; 'wanted to' en US suele sonar 'wa-ni-da'.",
+      "translation_es": "Mi objetivo no era señalar culpables; solo quería corregir la brecha en el traspaso.",
+      "connected_speech": [
+        {
+          "written": "wasn't to",
+          "spoken_hint": "wa-zn-ta (elisión de t + 'to' débil)",
+          "phenomenon": "elision"
+        },
+        {
+          "written": "wanted to",
+          "spoken_hint": "wa-ni-da (t suave + reducción)",
+          "phenomenon": "reduction"
+        }
+      ],
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_normal": "/audio/tech-interviews/ti-025_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-025_slow.mp3"
+    },
+    {
+      "id": "ti-026",
+      "cefr": "B2",
+      "situation_es": "Cuentas cómo convenciste a un cliente o stakeholder con datos.",
+      "situation_en": "You describe persuading a stakeholder with concrete evidence.",
+      "text": "Once we walked them through the error metrics, they agreed to pause new features.",
+      "cloze_prompt": "Once we ___ the error metrics, they agreed to pause new features.",
+      "cloze_answer": "walked them through",
+      "accepted_answers": [
+        "walked them through"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Walk someone through [algo]' = explicar paso a paso con claridad (mejor que 'explain them').",
+      "translation_es": "En cuanto les explicamos paso a paso las métricas de error, aceptaron pausar nuevas funciones.",
+      "connected_speech": [
+        {
+          "written": "walked them",
+          "spoken_hint": "wok-dem (la 't' final se cae ante 'th')",
+          "phenomenon": "elision"
+        },
+        {
+          "written": "agreed to",
+          "spoken_hint": "a-grid-ta ('to' átono)",
+          "phenomenon": "weak_form"
+        }
+      ],
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_normal": "/audio/tech-interviews/ti-026_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-026_slow.mp3"
+    },
+    {
+      "id": "ti-027",
+      "cefr": "B2",
+      "situation_es": "Hablas de cómo das mentoría a devs más junior.",
+      "situation_en": "You describe your approach to mentoring junior engineers.",
+      "text": "When I mentor juniors, I try to guide them rather than hand them the answer.",
+      "cloze_prompt": "When I mentor juniors, I try to guide them ___ hand them the answer.",
+      "cloze_answer": "rather than",
+      "accepted_answers": [
+        "rather than"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "'Rather than + verbo base' = en lugar de (evita 'more than' o 'instead to').",
+      "translation_es": "Cuando mentoreo a juniors, trato de guiarlos en lugar de darles la respuesta hecha.",
+      "connected_speech": [
+        {
+          "written": "try to",
+          "spoken_hint": "trai-da ('to' con flap t en US)",
+          "phenomenon": "weak_form"
+        },
+        {
+          "written": "hand them",
+          "spoken_hint": "han-dem (la 'd' se funde con 'th')",
+          "phenomenon": "assimilation"
+        }
+      ],
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_normal": "/audio/tech-interviews/ti-027_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-027_slow.mp3",
+      "distractors": [
+        "instead of",
+        "more than",
+        "better than"
+      ]
+    },
+    {
+      "id": "ti-028",
+      "cefr": "B1",
+      "situation_es": "Mencionas en entrevista que te sientes muy cómodo depurando problemas distribuidos en Node y Python.",
+      "situation_en": "In an interview, you highlight your comfort debugging distributed issues in Node and Python.",
+      "text": "I'm really comfortable debugging distributed issues, especially in Node and Python.",
+      "cloze_prompt": "I'm really ___ debugging distributed issues, especially in Node and Python.",
+      "cloze_answer": "comfortable",
+      "accepted_answers": [
+        "comfortable"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "'Comfortable' se pronuncia en 3 sílabas ('kamf-ta-bl'), NO 'com-for-ta-ble'; y va seguido de verbo-ing.",
+      "translation_es": "Me siento muy cómodo depurando problemas distribuidos, especialmente en Node y Python.",
+      "connected_speech": [
+        {
+          "written": "comfortable",
+          "spoken_hint": "kamf-ta-bl (en UK sin 'r' y se cae una sílaba entera)",
+          "phenomenon": "elision"
+        },
+        {
+          "written": "Node and",
+          "spoken_hint": "nou-dn ('and' reducido a 'n')",
+          "phenomenon": "weak_form"
+        }
+      ],
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_normal": "/audio/tech-interviews/ti-028_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-028_slow.mp3",
+      "distractors": [
+        "confortable",
+        "commodious",
+        "easy"
+      ]
+    },
+    {
+      "id": "ti-029",
+      "cefr": "B2",
+      "situation_es": "Te preguntan por tu punto débil o área de mejora.",
+      "situation_en": "You answer the classic question about an area you're improving.",
+      "text": "I sometimes spend too much time polishing details when a rough draft would do.",
+      "cloze_prompt": "I sometimes ___ too much time polishing details when a rough draft would do.",
+      "cloze_answer": "spend",
+      "accepted_answers": [
+        "spend"
+      ],
+      "trap_category": "tenses_auxiliaries",
+      "micro_rule_es": "Siempre es 'spend time + verbo-ing' (nunca 'spend time to polish'); 'would do' = sería suficiente.",
+      "translation_es": "A veces paso demasiado tiempo puliendo detalles cuando un borrador bastaría.",
+      "connected_speech": [
+        {
+          "written": "spend too",
+          "spoken_hint": "spen-tu (la 'd' se suaviza ante 't')",
+          "phenomenon": "elision"
+        },
+        {
+          "written": "would do",
+          "spoken_hint": "wu-du (las dos 'd' se unen en una)",
+          "phenomenon": "elision"
+        }
+      ],
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_normal": "/audio/tech-interviews/ti-029_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-029_slow.mp3",
+      "distractors": [
+        "pass",
+        "waste on",
+        "take"
+      ]
+    },
+    {
+      "id": "ti-030",
+      "cefr": "C1",
+      "situation_es": "Cuentas cómo lograste sacar adelante una migración sin downtime.",
+      "situation_en": "You explain how your team executed a zero-downtime migration.",
+      "text": "We pulled off the database migration with zero downtime by dual-writing for a week.",
+      "cloze_prompt": "We ___ the database migration with zero downtime by dual-writing for a week.",
+      "cloze_answer": "pulled off",
+      "accepted_answers": [
+        "pulled off"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Pull off' = lograr con éxito algo difícil; 'by + verbo-ing' = mediante/haciendo algo.",
+      "translation_es": "Logramos sacar la migración de base de datos sin tiempo de caída escribiendo en paralelo una semana.",
+      "connected_speech": [
+        {
+          "written": "pulled off",
+          "spoken_hint": "pul-dof (d+o ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "for a week",
+          "spoken_hint": "fo-ra-wik ('r' de enlace UK entre vocales)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_normal": "/audio/tech-interviews/ti-030_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-030_slow.mp3",
+      "distractors": [
+        "pulled out",
+        "pulled up",
+        "got off"
+      ],
+      "glossary": [
+        {
+          "term": "dual-writing",
+          "meaning_es": "escribir datos en dos sistemas al mismo tiempo al migrar"
+        }
+      ]
+    },
+    {
+      "id": "ti-031",
+      "cefr": "B2",
+      "situation_es": "Cuentas cómo apoyaste al equipo de soluciones a armar la guía de onboarding para clientes enterprise.",
+      "situation_en": "You describe helping the solutions team prepare an onboarding guide for enterprise clients.",
+      "text": "I assisted the solutions team in preparing the onboarding guide for enterprise clients.",
+      "cloze_prompt": "I ___ the solutions team in preparing the onboarding guide for enterprise clients.",
+      "cloze_answer": "assisted",
+      "accepted_answers": [
+        "assisted"
+      ],
+      "trap_category": "false_friends",
+      "micro_rule_es": "'Assist' = ayudar/apoyar (NO 'asistir', que es 'attend').",
+      "translation_es": "Apoyé al equipo de soluciones a preparar la guía de onboarding para clientes enterprise.",
+      "connected_speech": [
+        {
+          "written": "in preparing",
+          "spoken_hint": "in-pri-pe-ring (sin corte)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_normal": "/audio/tech-interviews/ti-031_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-031_slow.mp3",
+      "distractors": [
+        "attended",
+        "assisted to",
+        "joined"
+      ]
+    },
+    {
+      "id": "ti-032",
+      "cefr": "B2",
+      "situation_es": "Explicas qué tipo de equipo buscas en tu siguiente paso profesional.",
+      "situation_en": "You explain what you're looking for in your next engineering team.",
+      "text": "I'm looking for a team where engineering has a real voice in product decisions.",
+      "cloze_prompt": "I'm ___ a team where engineering has a real voice in product decisions.",
+      "cloze_answer": "looking for",
+      "accepted_answers": [
+        "looking for"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "'Look for' SIEMPRE incluye 'for' cuando significa 'buscar' (nunca 'I'm looking a team').",
+      "translation_es": "Busco un equipo donde ingeniería tenga voz real en las decisiones de producto.",
+      "connected_speech": [
+        {
+          "written": "looking for a",
+          "spoken_hint": "lu-king-fo-ra ('r' de enlace en UK antes de 'a')",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "has a",
+          "spoken_hint": "ha-za (z+a ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_normal": "/audio/tech-interviews/ti-032_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-032_slow.mp3",
+      "distractors": [
+        "looking",
+        "searching",
+        "looking to"
+      ]
+    },
+    {
+      "id": "ti-033",
+      "cefr": "C1",
+      "situation_es": "En diseño de sistemas, planteas una suposición explícita para validar con el entrevistador.",
+      "situation_en": "In a system design round, you state an explicit assumption.",
+      "text": "For the sake of simplicity, let's assume reads outnumber writes ten to one.",
+      "cloze_prompt": "For the sake of simplicity, ___ reads outnumber writes ten to one.",
+      "cloze_answer": "let's assume",
+      "accepted_answers": [
+        "let's assume",
+        "let us assume"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "'For the sake of simplicity' = por simplicidad; 'assume' = asumir como hipótesis técnica.",
+      "translation_es": "Por simplicidad, supongamos que las lecturas superan a las escrituras diez a uno.",
+      "connected_speech": [
+        {
+          "written": "sake of",
+          "spoken_hint": "sei-kov (k+o ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "ten to one",
+          "spoken_hint": "ten-ta-wan ('to' reducido)",
+          "phenomenon": "weak_form"
+        }
+      ],
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_normal": "/audio/tech-interviews/ti-033_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-033_slow.mp3"
+    },
+    {
+      "id": "ti-034",
+      "cefr": "B2",
+      "situation_es": "Explicas que la empresa terminó ahorrando mucho dinero en infraestructura.",
+      "situation_en": "You summarize the cost savings from moving workloads to static hosting.",
+      "text": "Moving those reports to static builds brought down our cloud bill by sixty percent.",
+      "cloze_prompt": "Moving those reports to static builds ___ our cloud bill by sixty percent.",
+      "cloze_answer": "brought down",
+      "accepted_answers": [
+        "brought down"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Bring [algo] down by X%' = reducir un costo o métrica en X%.",
+      "translation_es": "Mover esos reportes a builds estáticos bajó nuestra factura de nube en un sesenta por ciento.",
+      "connected_speech": [
+        {
+          "written": "brought down our",
+          "spoken_hint": "bro-dau-nau-a (en UK 't' se funde con 'd' y 'n' enlaza con 'our')",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_normal": "/audio/tech-interviews/ti-034_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-034_slow.mp3",
+      "distractors": [
+        "brought off",
+        "pulled low",
+        "put down"
+      ]
+    },
+    {
+      "id": "ti-035",
+      "cefr": "B2",
+      "situation_es": "Te piden un ejemplo de proactividad fuera de tus tickets asignados.",
+      "situation_en": "You describe spotting and fixing an issue nobody had asked for.",
+      "text": "Nobody asked for it, but I put together a quick runbook for new hires.",
+      "cloze_prompt": "Nobody asked for it, but I ___ a quick runbook for new hires.",
+      "cloze_answer": "put together",
+      "accepted_answers": [
+        "put together"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Put together' = armar/preparar un documento, propuesta o prototipo.",
+      "translation_es": "Nadie lo pidió, pero armé un runbook rápido para las personas recién ingresadas.",
+      "connected_speech": [
+        {
+          "written": "asked for it",
+          "spoken_hint": "ask-fe-rit (elisión de 't' + enlace)",
+          "phenomenon": "elision"
+        },
+        {
+          "written": "put together",
+          "spoken_hint": "pu-ta-ge-der (las dos 't' se funden)",
+          "phenomenon": "elision"
+        }
+      ],
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_normal": "/audio/tech-interviews/ti-035_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-035_slow.mp3",
+      "glossary": [
+        {
+          "term": "runbook",
+          "meaning_es": "guía paso a paso para resolver incidentes o tareas operativas"
+        }
+      ]
+    },
+    {
+      "id": "ti-036",
+      "cefr": "B2",
+      "situation_es": "Hablas de tu disponibilidad para incorporarte si avanzan con una oferta.",
+      "situation_en": "You answer a recruiter's question about your notice period.",
+      "text": "I'd need to give two weeks' notice so I can leave my current team in good shape.",
+      "cloze_prompt": "I'd need to ___ so I can leave my current team in good shape.",
+      "cloze_answer": "give two weeks' notice",
+      "accepted_answers": [
+        "give two weeks' notice",
+        "give two weeks notice"
+      ],
+      "trap_category": "false_friends",
+      "micro_rule_es": "'Give notice' = dar aviso de renuncia (no es 'noticia'); 'current team' = equipo actual (no 'actual team').",
+      "translation_es": "Necesitaría dar dos semanas de aviso para dejar a mi equipo actual en buenas condiciones.",
+      "connected_speech": [
+        {
+          "written": "I'd need to",
+          "spoken_hint": "aid-nid-ta ('to' débil)",
+          "phenomenon": "weak_form"
+        },
+        {
+          "written": "in good shape",
+          "spoken_hint": "ing-gud-sheip (la 'n' se asimila)",
+          "phenomenon": "assimilation"
+        }
+      ],
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_normal": "/audio/tech-interviews/ti-036_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-036_slow.mp3"
+    },
+    {
+      "id": "ti-037",
+      "cefr": "C1",
+      "situation_es": "Respondes cómo manejas requisitos ambiguos de producto.",
+      "situation_en": "You explain how you handle ambiguous specs from product.",
+      "text": "When requirements are vague, I sketch a quick proposal so people have something to react to.",
+      "cloze_prompt": "When requirements are vague, I sketch a quick proposal so people have something to ___.",
+      "cloze_answer": "react to",
+      "accepted_answers": [
+        "react to"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "En inglés las preposiciones pueden cerrar la frase ('something to react to'); 'react' siempre lleva 'to'.",
+      "translation_es": "Cuando los requisitos son vagos, bosquejo una propuesta rápida para que la gente tenga sobre qué reaccionar.",
+      "connected_speech": [
+        {
+          "written": "sketch a",
+          "spoken_hint": "ske-cha (enlace ch+a)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_normal": "/audio/tech-interviews/ti-037_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-037_slow.mp3"
+    },
+    {
+      "id": "ti-038",
+      "cefr": "B2",
+      "situation_es": "Confirmas que no te molesta preguntar cuando te trabas en un codebase nuevo.",
+      "situation_en": "You explain your balance between independence and asking for help.",
+      "text": "I like trying to figure things out myself, but I don't stay stuck for hours either.",
+      "cloze_prompt": "I like trying to ___ myself, but I don't stay stuck for hours either.",
+      "cloze_answer": "figure things out",
+      "accepted_answers": [
+        "figure things out"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Figure out' = descifrar/resolver entendiendo; en negativas para 'tampoco' usa 'either' (no 'too').",
+      "translation_es": "Me gusta intentar resolver las cosas por mi cuenta, pero tampoco me quedo atorado horas.",
+      "connected_speech": [
+        {
+          "written": "things out",
+          "spoken_hint": "thing-zaut (z+o ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "for hours",
+          "spoken_hint": "fo-rau-az ('r' de enlace UK ante vocal)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_normal": "/audio/tech-interviews/ti-038_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-038_slow.mp3",
+      "distractors": [
+        "figure things up",
+        "solve things out",
+        "find things out"
+      ]
+    },
+    {
+      "id": "ti-039",
+      "cefr": "B2",
+      "situation_es": "En entrevista técnica, admites que no recuerdas la sintaxis exacta de memoria.",
+      "situation_en": "During live coding, you handle forgetting an exact API method name.",
+      "text": "I can't recall the exact method name off the top of my head, so I'll check the docs.",
+      "cloze_prompt": "I can't recall the exact method name ___, so I'll check the docs.",
+      "cloze_answer": "off the top of my head",
+      "accepted_answers": [
+        "off the top of my head"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "'Off the top of my head' = de memoria/al vuelo; suena muy fluido y reduce la tensión en live coding.",
+      "translation_es": "No recuerdo el nombre exacto del método de memoria, así que revisaré la documentación.",
+      "connected_speech": [
+        {
+          "written": "top of my",
+          "spoken_hint": "to-pa-mai ('of' se reduce a 'a')",
+          "phenomenon": "reduction"
+        },
+        {
+          "written": "check the",
+          "spoken_hint": "chek-da ('the' débil)",
+          "phenomenon": "weak_form"
+        }
+      ],
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_normal": "/audio/tech-interviews/ti-039_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-039_slow.mp3"
+    },
+    {
+      "id": "ti-040",
+      "cefr": "B2",
+      "situation_es": "Explicas que llevas tres años liderando mejoras de calidad en frontend.",
+      "situation_en": "You mention how long you've been driving frontend quality.",
+      "text": "I've been driving our frontend testing strategy for the past three years.",
+      "cloze_prompt": "I've been driving our frontend testing strategy ___ the past three years.",
+      "cloze_answer": "for",
+      "accepted_answers": [
+        "for"
+      ],
+      "trap_category": "tenses_auxiliaries",
+      "micro_rule_es": "Usa 'for' + duración ('for three years') y 'since' + punto de inicio ('since 2023'). Nunca 'since three years'.",
+      "translation_es": "Llevo los últimos tres años impulsando nuestra estrategia de pruebas en frontend.",
+      "connected_speech": [
+        {
+          "written": "I've been",
+          "spoken_hint": "aiv-bin (contracción rápida)",
+          "phenomenon": "weak_form"
+        },
+        {
+          "written": "for the",
+          "spoken_hint": "fo-da (sin 'r' en UK, ambas átonas)",
+          "phenomenon": "weak_form"
+        }
+      ],
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_normal": "/audio/tech-interviews/ti-040_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-040_slow.mp3",
+      "distractors": [
+        "since",
+        "during",
+        "from"
+      ]
+    },
+    {
+      "id": "ti-041",
+      "cefr": "B2",
+      "situation_es": "Describes un lanzamiento que requirió mucha coordinación entre equipos.",
+      "situation_en": "You describe coordinating a high-stakes launch across teams.",
+      "text": "We had to line up changes across mobile, backend, and analytics in the same release.",
+      "cloze_prompt": "We had to ___ changes across mobile, backend, and analytics in the same release.",
+      "cloze_answer": "line up",
+      "accepted_answers": [
+        "line up"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Line up' = alinear o coordinar varias piezas para que ocurran juntas.",
+      "translation_es": "Tuvimos que alinear cambios entre móvil, backend y analítica en el mismo lanzamiento.",
+      "connected_speech": [
+        {
+          "written": "had to",
+          "spoken_hint": "ha-ta (d se asimila con t)",
+          "phenomenon": "assimilation"
+        },
+        {
+          "written": "line up",
+          "spoken_hint": "lai-nap (n+u ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_normal": "/audio/tech-interviews/ti-041_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-041_slow.mp3",
+      "distractors": [
+        "line on",
+        "align up",
+        "set in"
+      ]
+    },
+    {
+      "id": "ti-042",
+      "cefr": "C1",
+      "situation_es": "Explicas qué harías distinto si volvieras a diseñar ese sistema hoy.",
+      "situation_en": "You explain what you'd change if you rebuilt the system today.",
+      "text": "If I were starting from scratch today, I'd keep the API surface much smaller.",
+      "cloze_prompt": "If I ___ starting from scratch today, I'd keep the API surface much smaller.",
+      "cloze_answer": "were",
+      "accepted_answers": [
+        "were",
+        "was"
+      ],
+      "trap_category": "tenses_auxiliaries",
+      "micro_rule_es": "Segundo condicional hipotético: 'If I were..., I'd...' ('from scratch' = desde cero).",
+      "translation_es": "Si estuviera empezando desde cero hoy, mantendría la superficie de la API mucho más pequeña.",
+      "connected_speech": [
+        {
+          "written": "If I were",
+          "spoken_hint": "i-fai-wa ('were' átono sin 'r' marcada en UK)",
+          "phenomenon": "weak_form"
+        },
+        {
+          "written": "I'd keep",
+          "spoken_hint": "aid-kip (contracción de I would)",
+          "phenomenon": "contraction"
+        }
+      ],
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_normal": "/audio/tech-interviews/ti-042_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-042_slow.mp3",
+      "distractors": [
+        "am",
+        "would be",
+        "be"
+      ]
+    },
+    {
+      "id": "ti-043",
+      "cefr": "B2",
+      "situation_es": "Mencionas que tomaron en cuenta las conexiones móviles lentas desde el inicio del diseño.",
+      "situation_en": "You mention taking slow mobile connections into account from day one.",
+      "text": "We had to take slow mobile connections into account from the very beginning.",
+      "cloze_prompt": "We had to take slow mobile connections ___ from the very beginning.",
+      "cloze_answer": "into account",
+      "accepted_answers": [
+        "into account"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "'Take [algo] into account' = tomar en cuenta (usa 'into', nunca 'in count').",
+      "translation_es": "Tuvimos que tomar en cuenta las conexiones móviles lentas desde el principio.",
+      "connected_speech": [
+        {
+          "written": "had to",
+          "spoken_hint": "ha-ta (reducción natural)",
+          "phenomenon": "assimilation"
+        },
+        {
+          "written": "into account",
+          "spoken_hint": "in-tu-wa-kaunt (enlace con 'w')",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_normal": "/audio/tech-interviews/ti-043_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-043_slow.mp3",
+      "distractors": [
+        "in account",
+        "in count",
+        "on account"
+      ]
+    },
+    {
+      "id": "ti-044",
+      "cefr": "B2",
+      "situation_es": "Agradeces al entrevistador y preguntas por los siguientes pasos del proceso.",
+      "situation_en": "You close the interview by asking about the next steps.",
+      "text": "Thanks for walking me through the roadmap; what do next steps look like from here?",
+      "cloze_prompt": "Thanks for ___ the roadmap; what do next steps look like from here?",
+      "cloze_answer": "walking me through",
+      "accepted_answers": [
+        "walking me through"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Thanks for + -ing' (siempre gerundio) y 'what do next steps look like?' para cerrar con naturalidad.",
+      "translation_es": "Gracias por explicarme el roadmap; ¿cómo se ven los siguientes pasos a partir de aquí?",
+      "connected_speech": [
+        {
+          "written": "Thanks for",
+          "spoken_hint": "thanks-fa ('for' débil sin 'r' en UK)",
+          "phenomenon": "weak_form"
+        },
+        {
+          "written": "next steps",
+          "spoken_hint": "nek-steps (la 't' desaparece)",
+          "phenomenon": "elision"
+        }
+      ],
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_normal": "/audio/tech-interviews/ti-044_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-044_slow.mp3",
+      "distractors": [
+        "walk me through",
+        "explaining me",
+        "guiding me on"
+      ]
+    },
+    {
+      "id": "ti-045",
+      "cefr": "B2",
+      "situation_es": "Cierras la entrevista expresando entusiasmo real por los retos técnicos que el equipo abordará este año.",
+      "situation_en": "You close the interview expressing genuine excitement about the team's upcoming technical challenges.",
+      "text": "I'm really excited about the technical problems your team is tackling this year.",
+      "cloze_prompt": "I'm really ___ the technical problems your team is tackling this year.",
+      "cloze_answer": "excited about",
+      "accepted_answers": [
+        "excited about"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "Siempre es 'excited about' (no 'excited for' en este contexto ni 'excited with').",
+      "translation_es": "Me entusiasman mucho los problemas técnicos que su equipo está abordando este año.",
+      "connected_speech": [
+        {
+          "written": "excited about",
+          "spoken_hint": "ik-sai-di-da-baut (flap t + enlace)",
+          "phenomenon": "flap_t"
+        }
+      ],
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_normal": "/audio/tech-interviews/ti-045_normal.mp3",
+      "audio_slow": "/audio/tech-interviews/ti-045_slow.mp3",
+      "distractors": [
+        "excited with",
+        "excited of",
+        "excited in"
+      ]
+    }
+  ],
+  "track": "tech_remote"
+}

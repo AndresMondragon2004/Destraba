@@ -1,0 +1,1058 @@
+{
+  "spec_version": "1.1",
+  "pack_id": "everyday-connected",
+  "title": "Everyday Spoken English & Connected Speech",
+  "title_es": "Inglés Cotidiano y Connected Speech",
+  "description_es": "30 frases reales de conversaciones diarias, viajes, cafeterías y charlas casuales para destrabar el oído con inglés hablado rápido.",
+  "audience": "general",
+  "cefr_range": [
+    "B1",
+    "B2"
+  ],
+  "license": "CC-BY-4.0",
+  "author": "Destraba",
+  "cards": [
+    {
+      "id": "ev-001",
+      "cefr": "B1",
+      "situation_es": "Un amigo te pregunta qué planes tienes para el fin de semana.",
+      "situation_en": "A friend asks what you're planning to do this weekend.",
+      "text": "What are you going to do this weekend if the weather clears up?",
+      "cloze_prompt": "What are you ___ do this weekend if the weather clears up?",
+      "cloze_answer": "going to",
+      "accepted_answers": [
+        "going to",
+        "gonna"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "'What are you going to' en inglés cotidiano suena comprimido como 'wa-da-ya go-na'.",
+      "translation_es": "¿Qué vas a hacer este fin de semana si mejora el clima?",
+      "connected_speech": [
+        {
+          "written": "What are you",
+          "spoken_hint": "wa-da-ya (reducción clásica)",
+          "phenomenon": "reduction"
+        },
+        {
+          "written": "going to",
+          "spoken_hint": "go-na",
+          "phenomenon": "reduction"
+        },
+        {
+          "written": "clears up",
+          "spoken_hint": "klir-zap (z+u ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_normal": "/audio/everyday-connected/ev-001_normal.mp3",
+      "audio_slow": "/audio/everyday-connected/ev-001_slow.mp3"
+    },
+    {
+      "id": "ev-002",
+      "cefr": "B1",
+      "situation_es": "En una cafetería, pides un café para llevar de forma natural.",
+      "situation_en": "At a coffee shop, you order a coffee to go naturally.",
+      "text": "Could I get a medium iced latte to go, please?",
+      "cloze_prompt": "___ a medium iced latte to go, please?",
+      "cloze_answer": "Could I get",
+      "accepted_answers": [
+        "Could I get"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "'Could I get a...' suena rápido como 'ku-dai ge-da' y es la forma más natural de pedir comida o bebida.",
+      "translation_es": "¿Me das un latte helado mediano para llevar, por favor?",
+      "connected_speech": [
+        {
+          "written": "Could I",
+          "spoken_hint": "ku-dai (d+i ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "get a",
+          "spoken_hint": "ge-da (flap t)",
+          "phenomenon": "flap_t"
+        }
+      ],
+      "voice_id": "am_michael",
+      "accent": "en-US",
+      "audio_normal": "/audio/everyday-connected/ev-002_normal.mp3",
+      "audio_slow": "/audio/everyday-connected/ev-002_slow.mp3",
+      "distractors": [
+        "Could I take",
+        "Give me",
+        "Can I ask"
+      ]
+    },
+    {
+      "id": "ev-003",
+      "cefr": "B1",
+      "situation_es": "Le preguntas a un conocido si ya comió antes de salir.",
+      "situation_en": "You ask a friend if they have eaten yet.",
+      "text": "Did you already grab lunch, or do you want to get something together?",
+      "cloze_prompt": "___ already grab lunch, or do you want to get something together?",
+      "cloze_answer": "Did you",
+      "accepted_answers": [
+        "Did you"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "'Did you' se fusiona en 'di-dju / ja' y 'want to' suena 'wa-na' al hablar rápido.",
+      "translation_es": "¿Ya almorzaste o quieres ir por algo juntos?",
+      "connected_speech": [
+        {
+          "written": "Did you",
+          "spoken_hint": "di-dju (asimilación d+y)",
+          "phenomenon": "assimilation"
+        },
+        {
+          "written": "want to",
+          "spoken_hint": "wa-na (reducción)",
+          "phenomenon": "reduction"
+        }
+      ],
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_normal": "/audio/everyday-connected/ev-003_normal.mp3",
+      "audio_slow": "/audio/everyday-connected/ev-003_slow.mp3"
+    },
+    {
+      "id": "ev-004",
+      "cefr": "B2",
+      "situation_es": "Te disculpas con un amigo porque debiste haberle avisado antes.",
+      "situation_en": "You apologize to a friend for not texting earlier.",
+      "text": "I should've texted you sooner, I completely lost track of time.",
+      "cloze_prompt": "I ___ texted you sooner, I completely lost track of time.",
+      "cloze_answer": "should've",
+      "accepted_answers": [
+        "should've",
+        "should have"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "'Should've' suena 'shu-da'; 'lose track of time' = perder la noción del tiempo.",
+      "translation_es": "Debí haberte escrito antes, perdí por completo la noción del tiempo.",
+      "connected_speech": [
+        {
+          "written": "should've",
+          "spoken_hint": "shu-da / shu-dov",
+          "phenomenon": "reduction"
+        },
+        {
+          "written": "track of",
+          "spoken_hint": "tra-kov (k+o ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_normal": "/audio/everyday-connected/ev-004_normal.mp3",
+      "audio_slow": "/audio/everyday-connected/ev-004_slow.mp3"
+    },
+    {
+      "id": "ev-005",
+      "cefr": "B1",
+      "situation_es": "Avisas que te tienes que ir ya para no perder el tren.",
+      "situation_en": "You tell your friends you have to head out to catch your train.",
+      "text": "I've got to run or I'm going to miss the last train home.",
+      "cloze_prompt": "___ run or I'm going to miss the last train home.",
+      "cloze_answer": "I've got to",
+      "accepted_answers": [
+        "I've got to",
+        "I got to",
+        "I gotta",
+        "I have got to"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "'I've got to' se reduce casi siempre a 'ai ga-da' ('gotta') en conversación diaria.",
+      "translation_es": "Me tengo que ir corriendo o voy a perder el último tren a casa.",
+      "connected_speech": [
+        {
+          "written": "got to",
+          "spoken_hint": "ga-da (reducción clásica)",
+          "phenomenon": "reduction"
+        },
+        {
+          "written": "going to",
+          "spoken_hint": "go-na",
+          "phenomenon": "reduction"
+        }
+      ],
+      "voice_id": "am_adam",
+      "accent": "en-US",
+      "audio_normal": "/audio/everyday-connected/ev-005_normal.mp3",
+      "audio_slow": "/audio/everyday-connected/ev-005_slow.mp3"
+    },
+    {
+      "id": "ev-006",
+      "cefr": "B2",
+      "situation_es": "Un amigo te menciona una serie que quieres ver y preguntas si realmente vale la pena.",
+      "situation_en": "A friend mentions a series you've been meaning to watch and you ask if it's worth checking out.",
+      "text": "I've been meaning to watch that series; is it actually worth checking out?",
+      "cloze_prompt": "I've been meaning to watch that series; is it actually worth ___?",
+      "cloze_answer": "checking out",
+      "accepted_answers": [
+        "checking out"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Check out' = echar un vistazo/ver algo recomendado; tras 'worth' siempre va verbo-ing.",
+      "translation_es": "He querido ver esa serie; ¿de verdad vale la pena verla?",
+      "connected_speech": [
+        {
+          "written": "I've been",
+          "spoken_hint": "aiv-bin (átono)",
+          "phenomenon": "weak_form"
+        },
+        {
+          "written": "checking out",
+          "spoken_hint": "che-kin-aut (enlace fluido)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "bf_emma",
+      "accent": "en-GB",
+      "audio_normal": "/audio/everyday-connected/ev-006_normal.mp3",
+      "audio_slow": "/audio/everyday-connected/ev-006_slow.mp3",
+      "distractors": [
+        "check out",
+        "to check out",
+        "watching out"
+      ]
+    },
+    {
+      "id": "ev-007",
+      "cefr": "B1",
+      "situation_es": "Le preguntas a alguien en la calle dónde queda la estación de metro.",
+      "situation_en": "You politely ask a passerby for directions to the subway.",
+      "text": "Excuse me, do you happen to know how far the nearest subway station is?",
+      "cloze_prompt": "Excuse me, do you ___ how far the nearest subway station is?",
+      "cloze_answer": "happen to know",
+      "accepted_answers": [
+        "happen to know"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "'Do you happen to know...?' = '¿Por casualidad sabes...?' (ojo al orden final: '...station is', no 'is the station').",
+      "translation_es": "Disculpa, ¿por casualidad sabes qué tan lejos está la estación de metro más cercana?",
+      "connected_speech": [
+        {
+          "written": "do you",
+          "spoken_hint": "dya / du-ya (rápido)",
+          "phenomenon": "reduction"
+        },
+        {
+          "written": "happen to",
+          "spoken_hint": "ha-pn-ta ('to' débil)",
+          "phenomenon": "weak_form"
+        }
+      ],
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_normal": "/audio/everyday-connected/ev-007_normal.mp3",
+      "audio_slow": "/audio/everyday-connected/ev-007_slow.mp3"
+    },
+    {
+      "id": "ev-008",
+      "cefr": "B1",
+      "situation_es": "Confirmas que no te importa qué restaurante elijan tus amigos.",
+      "situation_en": "You tell your friends you're happy with any restaurant choice.",
+      "text": "Honestly, I'm down for whatever you guys feel like eating tonight.",
+      "cloze_prompt": "Honestly, I'm ___ whatever you guys feel like eating tonight.",
+      "cloze_answer": "down for",
+      "accepted_answers": [
+        "down for"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Be down for / up for' = apuntarse a un plan; 'feel like + -ing' = tener ganas de.",
+      "translation_es": "Honestamente, me apunto a lo que tengan ganas de comer esta noche.",
+      "connected_speech": [
+        {
+          "written": "down for",
+          "spoken_hint": "daun-fer ('for' débil)",
+          "phenomenon": "weak_form"
+        },
+        {
+          "written": "like eating",
+          "spoken_hint": "lai-ki-ding (k+e ligados + flap t)",
+          "phenomenon": "flap_t"
+        }
+      ],
+      "voice_id": "am_michael",
+      "accent": "en-US",
+      "audio_normal": "/audio/everyday-connected/ev-008_normal.mp3",
+      "audio_slow": "/audio/everyday-connected/ev-008_slow.mp3",
+      "distractors": [
+        "down to",
+        "in for",
+        "ready of"
+      ]
+    },
+    {
+      "id": "ev-009",
+      "cefr": "B2",
+      "situation_es": "En el aeropuerto, comentas que casi pierdes el vuelo por el tráfico.",
+      "situation_en": "You tell a friend you almost missed your flight due to traffic.",
+      "text": "We would've missed our flight if the gate hadn't been delayed ten minutes.",
+      "cloze_prompt": "We ___ missed our flight if the gate hadn't been delayed ten minutes.",
+      "cloze_answer": "would've",
+      "accepted_answers": [
+        "would've",
+        "would have"
+      ],
+      "trap_category": "tenses_auxiliaries",
+      "micro_rule_es": "Tercer condicional (pasado irreal): 'would've + participio ... if + hadn't + participio'.",
+      "translation_es": "Habríamos perdido nuestro vuelo si no hubieran retrasado la puerta diez minutos.",
+      "connected_speech": [
+        {
+          "written": "would've",
+          "spoken_hint": "wu-da / wu-dov ('have' reducido)",
+          "phenomenon": "reduction"
+        },
+        {
+          "written": "missed our",
+          "spoken_hint": "mis-tau-a (sin 'r' final en UK + enlace t+o)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_normal": "/audio/everyday-connected/ev-009_normal.mp3",
+      "audio_slow": "/audio/everyday-connected/ev-009_slow.mp3",
+      "distractors": [
+        "would of",
+        "will have",
+        "had"
+      ]
+    },
+    {
+      "id": "ev-010",
+      "cefr": "B1",
+      "situation_es": "Te encuentras a alguien que no veías hace meses y propones tomar un café.",
+      "situation_en": "You bump into an old friend and suggest catching up soon.",
+      "text": "It's been ages! We should totally catch up over coffee sometime next week.",
+      "cloze_prompt": "It's been ages! We should totally ___ over coffee sometime next week.",
+      "cloze_answer": "catch up",
+      "accepted_answers": [
+        "catch up"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Catch up over coffee' = ponerse al día tomando un café; 'It's been ages!' = ¡Hace mil años!",
+      "translation_es": "¡Hace mil años! Deberíamos ponernos al día con un café la próxima semana.",
+      "connected_speech": [
+        {
+          "written": "catch up over",
+          "spoken_hint": "ka-cha-pou-ver (enlace triple)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_normal": "/audio/everyday-connected/ev-010_normal.mp3",
+      "audio_slow": "/audio/everyday-connected/ev-010_slow.mp3"
+    },
+    {
+      "id": "ev-011",
+      "cefr": "B1",
+      "situation_es": "Dices que te quedaste sin café en casa y pasarás a la tienda.",
+      "situation_en": "You realize you're out of coffee at home.",
+      "text": "We ran out of coffee this morning, so I'll pick some up on my way back.",
+      "cloze_prompt": "We ___ coffee this morning, so I'll pick some up on my way back.",
+      "cloze_answer": "ran out of",
+      "accepted_answers": [
+        "ran out of"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Run out of' = quedarse sin algo; 'pick some up' = pasar a comprar algo de camino.",
+      "translation_es": "Nos quedamos sin café esta mañana, así que pasaré a comprar de regreso.",
+      "connected_speech": [
+        {
+          "written": "ran out of",
+          "spoken_hint": "ra-nau-dov (todo unido)",
+          "phenomenon": "reduction"
+        },
+        {
+          "written": "some up",
+          "spoken_hint": "sa-map (m+u ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "am_adam",
+      "accent": "en-US",
+      "audio_normal": "/audio/everyday-connected/ev-011_normal.mp3",
+      "audio_slow": "/audio/everyday-connected/ev-011_slow.mp3"
+    },
+    {
+      "id": "ev-012",
+      "cefr": "B2",
+      "situation_es": "En un restaurante, le dices al mesero que todo estuvo delicioso y pides la cuenta.",
+      "situation_en": "At a restaurant, you tell the server everything was delicious and ask for the check.",
+      "text": "Everything was delicious, thanks; could we get the check whenever you're ready?",
+      "cloze_prompt": "Everything was delicious, thanks; could we ___ whenever you're ready?",
+      "cloze_answer": "get the check",
+      "accepted_answers": [
+        "get the check"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "Para pedir la cuenta en EE. UU. di 'Could we get the check?' (en UK: 'the bill'); 'whenever you're ready' suena muy cortés.",
+      "translation_es": "Todo estuvo delicioso, gracias; ¿nos podría traer la cuenta cuando pueda?",
+      "connected_speech": [
+        {
+          "written": "get the",
+          "spoken_hint": "get-da ('the' débil)",
+          "phenomenon": "weak_form"
+        },
+        {
+          "written": "you're ready",
+          "spoken_hint": "yer-re-di (contracción rápida)",
+          "phenomenon": "contraction"
+        }
+      ],
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_normal": "/audio/everyday-connected/ev-012_normal.mp3",
+      "audio_slow": "/audio/everyday-connected/ev-012_slow.mp3",
+      "distractors": [
+        "ask the check",
+        "get the count",
+        "take the account"
+      ]
+    },
+    {
+      "id": "ev-013",
+      "cefr": "B2",
+      "situation_es": "Un amigo cancela el plan a última hora y le respondes sin drama.",
+      "situation_en": "A friend cancels dinner plans last minute and you reply warmly.",
+      "text": "No worries at all, let's just take a rain check and aim for next Friday.",
+      "cloze_prompt": "No worries ___, let's just take a rain check and aim for next Friday.",
+      "cloze_answer": "at all",
+      "accepted_answers": [
+        "at all"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "'At all' suena unido como 'a-dol' (flap t); 'take a rain check' = posponer un plan para otra ocasión.",
+      "translation_es": "No te preocupes para nada, lo dejamos pendiente y apuntamos al próximo viernes.",
+      "connected_speech": [
+        {
+          "written": "at all",
+          "spoken_hint": "a-dol (flap t + enlace)",
+          "phenomenon": "flap_t"
+        },
+        {
+          "written": "take a",
+          "spoken_hint": "tei-ka (k+a ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_normal": "/audio/everyday-connected/ev-013_normal.mp3",
+      "audio_slow": "/audio/everyday-connected/ev-013_slow.mp3",
+      "distractors": [
+        "in all",
+        "for all",
+        "of all"
+      ],
+      "glossary": [
+        {
+          "term": "rain check",
+          "meaning_es": "dejar un plan pendiente para otra ocasión"
+        }
+      ]
+    },
+    {
+      "id": "ev-014",
+      "cefr": "B1",
+      "situation_es": "Preguntas cuánto tarda llegar al aeropuerto en coche.",
+      "situation_en": "You ask how long the drive to the airport usually takes.",
+      "text": "How long does it usually take to get to the airport from downtown?",
+      "cloze_prompt": "How long ___ usually take to get to the airport from downtown?",
+      "cloze_answer": "does it",
+      "accepted_answers": [
+        "does it"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "'Does it' suena junto como 'da-zit' y 'get to the' fluye como 'ge-ta-da'.",
+      "translation_es": "¿Cuánto tiempo toma normalmente llegar al aeropuerto desde el centro?",
+      "connected_speech": [
+        {
+          "written": "does it",
+          "spoken_hint": "da-zit (z+i ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "get to the",
+          "spoken_hint": "ge-ta-da (dos 't' se funden)",
+          "phenomenon": "elision"
+        }
+      ],
+      "voice_id": "am_michael",
+      "accent": "en-US",
+      "audio_normal": "/audio/everyday-connected/ev-014_normal.mp3",
+      "audio_slow": "/audio/everyday-connected/ev-014_slow.mp3"
+    },
+    {
+      "id": "ev-015",
+      "cefr": "B2",
+      "situation_es": "Te sorprendes al ver a un compañero de universidad en otra ciudad.",
+      "situation_en": "You tell a friend you ran into an old classmate downtown.",
+      "text": "You'll never guess who I bumped into at the bookstore this afternoon.",
+      "cloze_prompt": "You'll never guess who I ___ at the bookstore this afternoon.",
+      "cloze_answer": "bumped into",
+      "accepted_answers": [
+        "bumped into"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Bump into / run into [persona]' = encontrarse por casualidad con alguien.",
+      "translation_es": "Nunca vas a adivinar con quién me topé en la librería esta tarde.",
+      "connected_speech": [
+        {
+          "written": "bumped into",
+          "spoken_hint": "bamp-tin-tu (t+i ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "this afternoon",
+          "spoken_hint": "di-sahf-ta-nun (en UK sin 'r' + enlace s+a)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_normal": "/audio/everyday-connected/ev-015_normal.mp3",
+      "audio_slow": "/audio/everyday-connected/ev-015_slow.mp3",
+      "distractors": [
+        "bumped with",
+        "crossed with",
+        "met into"
+      ]
+    },
+    {
+      "id": "ev-016",
+      "cefr": "B1",
+      "situation_es": "Comentas que pasaste de camino a casa a comprar un regalo en una tienda de libros.",
+      "situation_en": "You mention stopping by a shop that sells books to buy a birthday gift on your way home.",
+      "text": "I stopped by the bookstore on my way home to pick up a birthday gift.",
+      "cloze_prompt": "I stopped by the ___ on my way home to pick up a birthday gift.",
+      "cloze_answer": "bookstore",
+      "accepted_answers": [
+        "bookstore"
+      ],
+      "trap_category": "false_friends",
+      "micro_rule_es": "'Bookstore / bookshop' = librería (donde compras); 'library' = biblioteca (donde prestan libros).",
+      "translation_es": "Pasé por la librería de camino a casa para comprar un regalo de cumpleaños.",
+      "connected_speech": [
+        {
+          "written": "stopped by",
+          "spoken_hint": "stop-bai (la 't' se cae ante 'b')",
+          "phenomenon": "elision"
+        },
+        {
+          "written": "pick up a",
+          "spoken_hint": "pi-ka-pa (enlace triple)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_normal": "/audio/everyday-connected/ev-016_normal.mp3",
+      "audio_slow": "/audio/everyday-connected/ev-016_slow.mp3",
+      "distractors": [
+        "library",
+        "librarian",
+        "bookcase"
+      ]
+    },
+    {
+      "id": "ev-017",
+      "cefr": "B2",
+      "situation_es": "Cuentas que intentaste armar un mueble pero te sobraron tornillos.",
+      "situation_en": "You joke about trying to assemble flat-pack furniture.",
+      "text": "I couldn't figure out the instructions, so I just watched a quick video.",
+      "cloze_prompt": "I ___ figure out the instructions, so I just watched a quick video.",
+      "cloze_answer": "couldn't",
+      "accepted_answers": [
+        "couldn't",
+        "could not"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "'Couldn't' pierde la 't' final ante consonante ('ku-dn fi-ger-aut').",
+      "translation_es": "No pude descifrar las instrucciones, así que simplemente vi un video rápido.",
+      "connected_speech": [
+        {
+          "written": "couldn't",
+          "spoken_hint": "ku-dn (la 't' final se elide ante consonante)",
+          "phenomenon": "elision"
+        },
+        {
+          "written": "figure out",
+          "spoken_hint": "fi-ge-raut (r+o ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "am_adam",
+      "accent": "en-US",
+      "audio_normal": "/audio/everyday-connected/ev-017_normal.mp3",
+      "audio_slow": "/audio/everyday-connected/ev-017_slow.mp3",
+      "distractors": [
+        "can't",
+        "didn't could",
+        "wasn't able"
+      ]
+    },
+    {
+      "id": "ev-018",
+      "cefr": "B2",
+      "situation_es": "Le pides a alguien que hable un poco más despacio por el ruido de fondo.",
+      "situation_en": "You politely ask someone to slow down in a noisy cafe.",
+      "text": "Sorry, it's a bit loud in here; would you mind slowing down a little?",
+      "cloze_prompt": "Sorry, it's a bit loud in here; ___ slowing down a little?",
+      "cloze_answer": "would you mind",
+      "accepted_answers": [
+        "would you mind"
+      ],
+      "trap_category": "tenses_auxiliaries",
+      "micro_rule_es": "'Would you mind + verbo-ing?' = '¿Te importaría...?' (siempre con gerundio; 'would you' suena 'wu-dju').",
+      "translation_es": "Perdón, hay un poco de ruido aquí; ¿te importaría hablar un poquito más despacio?",
+      "connected_speech": [
+        {
+          "written": "would you",
+          "spoken_hint": "wu-dju (asimilación d+y)",
+          "phenomenon": "assimilation"
+        },
+        {
+          "written": "loud in",
+          "spoken_hint": "lau-din (d+i ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "bf_emma",
+      "accent": "en-GB",
+      "audio_normal": "/audio/everyday-connected/ev-018_normal.mp3",
+      "audio_slow": "/audio/everyday-connected/ev-018_slow.mp3"
+    },
+    {
+      "id": "ev-019",
+      "cefr": "B1",
+      "situation_es": "Cuentas que empezaste a correr hace seis meses y ya te encanta.",
+      "situation_en": "You mention taking up running a few months ago.",
+      "text": "I started running six months ago and I'm finally starting to enjoy it.",
+      "cloze_prompt": "I started running six months ___ and I'm finally starting to enjoy it.",
+      "cloze_answer": "ago",
+      "accepted_answers": [
+        "ago"
+      ],
+      "trap_category": "tenses_auxiliaries",
+      "micro_rule_es": "Para 'hace X tiempo' en pasado va AL FINAL con 'ago' ('six months ago', nunca 'ago six months').",
+      "translation_es": "Empecé a correr hace seis meses y por fin estoy empezando a disfrutarlo.",
+      "connected_speech": [
+        {
+          "written": "starting to",
+          "spoken_hint": "star-ding-ta (flap t + 'to' débil)",
+          "phenomenon": "weak_form"
+        },
+        {
+          "written": "enjoy it",
+          "spoken_hint": "in-joi-yit (enlace con 'y')",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_normal": "/audio/everyday-connected/ev-019_normal.mp3",
+      "audio_slow": "/audio/everyday-connected/ev-019_slow.mp3"
+    },
+    {
+      "id": "ev-020",
+      "cefr": "B2",
+      "situation_es": "Explicas que te llevas súper bien con tus nuevos vecinos.",
+      "situation_en": "You say you get along great with your new neighbors.",
+      "text": "We just moved in last month, and we already get along great with our neighbors.",
+      "cloze_prompt": "We just moved in last month, and we already ___ great with our neighbors.",
+      "cloze_answer": "get along",
+      "accepted_answers": [
+        "get along"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Get along with' = llevarse bien con alguien ('move in' = mudarse a un lugar nuevo).",
+      "translation_es": "Nos acabamos de mudar el mes pasado y ya nos llevamos súper bien con nuestros vecinos.",
+      "connected_speech": [
+        {
+          "written": "moved in",
+          "spoken_hint": "muv-din (d+i ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "get along",
+          "spoken_hint": "ge-da-long (flap t)",
+          "phenomenon": "flap_t"
+        }
+      ],
+      "voice_id": "am_michael",
+      "accent": "en-US",
+      "audio_normal": "/audio/everyday-connected/ev-020_normal.mp3",
+      "audio_slow": "/audio/everyday-connected/ev-020_slow.mp3"
+    },
+    {
+      "id": "ev-021",
+      "cefr": "B2",
+      "situation_es": "Admites que no tienes ni idea de dónde dejaste tus lentes.",
+      "situation_en": "You realize you misplaced your glasses somewhere at home.",
+      "text": "I have no idea where I put my glasses; I just had them a minute ago.",
+      "cloze_prompt": "I have no idea where I put my glasses; I just ___ a minute ago.",
+      "cloze_answer": "had them",
+      "accepted_answers": [
+        "had them"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "En habla rápida 'had them' pierde la 'th' y suena 'ha-dem' (o 'ha-dm').",
+      "translation_es": "No tengo ni idea de dónde puse mis lentes; los acabo de tener hace un minuto.",
+      "connected_speech": [
+        {
+          "written": "had them",
+          "spoken_hint": "ha-dem (reducción de 'them')",
+          "phenomenon": "reduction"
+        },
+        {
+          "written": "minute ago",
+          "spoken_hint": "mi-ni-da-gou (flap t + enlace)",
+          "phenomenon": "flap_t"
+        }
+      ],
+      "voice_id": "am_michael",
+      "accent": "en-US",
+      "audio_normal": "/audio/everyday-connected/ev-021_normal.mp3",
+      "audio_slow": "/audio/everyday-connected/ev-021_slow.mp3",
+      "distractors": [
+        "have them",
+        "had they",
+        "got it"
+      ]
+    },
+    {
+      "id": "ev-022",
+      "cefr": "B1",
+      "situation_es": "Te despides de un amigo deseándole buen viaje de vuelta.",
+      "situation_en": "You tell a friend to text you once they get home safely.",
+      "text": "Text me when you get home so I know you made it back okay.",
+      "cloze_prompt": "Text me when you get home so I know you ___ back okay.",
+      "cloze_answer": "made it",
+      "accepted_answers": [
+        "made it"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "'Make it back' = lograr llegar de vuelta bien ('made it' suena 'mei-dit').",
+      "translation_es": "Escríbeme cuando llegues a casa para saber que volviste bien.",
+      "connected_speech": [
+        {
+          "written": "made it",
+          "spoken_hint": "mei-dit (d+i ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "back okay",
+          "spoken_hint": "ba-kou-kei (k+o ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_normal": "/audio/everyday-connected/ev-022_normal.mp3",
+      "audio_slow": "/audio/everyday-connected/ev-022_slow.mp3"
+    },
+    {
+      "id": "ev-023",
+      "cefr": "B2",
+      "situation_es": "Comentas que el hotel resultó mucho más bonito de lo que se veía en fotos.",
+      "situation_en": "You say the hotel turned out nicer than the listing photos.",
+      "text": "The hotel turned out way nicer than it looked in the photos online.",
+      "cloze_prompt": "The hotel ___ way nicer than it looked in the photos online.",
+      "cloze_answer": "turned out",
+      "accepted_answers": [
+        "turned out"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Turn out + adjetivo' = resultar ser; 'way nicer' = muchísimo más bonito (coloquial natural).",
+      "translation_es": "El hotel resultó muchísimo más bonito de lo que se veía en las fotos en línea.",
+      "connected_speech": [
+        {
+          "written": "turned out",
+          "spoken_hint": "tern-daut (d+o ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "looked in",
+          "spoken_hint": "luk-tin (t+i ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "am_adam",
+      "accent": "en-US",
+      "audio_normal": "/audio/everyday-connected/ev-023_normal.mp3",
+      "audio_slow": "/audio/everyday-connected/ev-023_slow.mp3"
+    },
+    {
+      "id": "ev-024",
+      "cefr": "B2",
+      "situation_es": "Un amigo pregunta si te gustó el concierto y respondes con entusiasmo.",
+      "situation_en": "You tell a friend the concert was totally worth the long wait.",
+      "text": "Standing in line for an hour was rough, but the show was totally worth it.",
+      "cloze_prompt": "Standing in line for an hour was rough, but the show was totally ___.",
+      "cloze_answer": "worth it",
+      "accepted_answers": [
+        "worth it"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "'Worth it' = valió la pena (nunca 'worth the pain'); 'for an hour' suena 'fe-ra-nau-er'.",
+      "translation_es": "Hacer fila una hora estuvo pesado, pero el concierto valió totalmente la pena.",
+      "connected_speech": [
+        {
+          "written": "for an hour",
+          "spoken_hint": "fo-ra-nau-a ('r' de enlace UK + sin 'r' final)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "worth it",
+          "spoken_hint": "wuh-thit (sin 'r' en UK + th+i ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "bf_emma",
+      "accent": "en-GB",
+      "audio_normal": "/audio/everyday-connected/ev-024_normal.mp3",
+      "audio_slow": "/audio/everyday-connected/ev-024_slow.mp3",
+      "distractors": [
+        "worth the pain",
+        "worthy it",
+        "value it"
+      ]
+    },
+    {
+      "id": "ev-025",
+      "cefr": "B1",
+      "situation_es": "Le pides a tu roomie que baje un poco el volumen de la música.",
+      "situation_en": "You ask your roommate to turn down the music during a call.",
+      "text": "Hey, could you turn the music down a bit? I'm jumping on a quick call.",
+      "cloze_prompt": "Hey, could you ___ the music down a bit? I'm jumping on a quick call.",
+      "cloze_answer": "turn",
+      "accepted_answers": [
+        "turn"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Turn [algo] down' = bajar el volumen (y 'turn up' = subir el volumen, nunca 'lower up').",
+      "translation_es": "Oye, ¿podrías bajarle un poco a la música? Voy a entrar a una llamada rápida.",
+      "connected_speech": [
+        {
+          "written": "could you",
+          "spoken_hint": "ku-dju (asimilación)",
+          "phenomenon": "assimilation"
+        },
+        {
+          "written": "down a bit",
+          "spoken_hint": "dau-na-bit (enlace triple)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_normal": "/audio/everyday-connected/ev-025_normal.mp3",
+      "audio_slow": "/audio/everyday-connected/ev-025_slow.mp3",
+      "distractors": [
+        "lower",
+        "down",
+        "drop"
+      ]
+    },
+    {
+      "id": "ev-026",
+      "cefr": "B2",
+      "situation_es": "Explicas que casi nunca cocinas entre semana porque terminas cansado.",
+      "situation_en": "You mention you rarely cook on weeknights.",
+      "text": "I hardly ever cook on weeknights because I'm usually wiped out by seven.",
+      "cloze_prompt": "I ___ cook on weeknights because I'm usually wiped out by seven.",
+      "cloze_answer": "hardly ever",
+      "accepted_answers": [
+        "hardly ever"
+      ],
+      "trap_category": "tenses_auxiliaries",
+      "micro_rule_es": "'Hardly ever' = casi nunca (sin 'not' adicional); 'wiped out' = agotado/fundido.",
+      "translation_es": "Casi nunca cocino entre semana porque normalmente ya estoy agotado para las siete.",
+      "connected_speech": [
+        {
+          "written": "cook on",
+          "spoken_hint": "ku-kon (k+o ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "wiped out",
+          "spoken_hint": "waip-taut (t+o ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "am_michael",
+      "accent": "en-US",
+      "audio_normal": "/audio/everyday-connected/ev-026_normal.mp3",
+      "audio_slow": "/audio/everyday-connected/ev-026_slow.mp3",
+      "distractors": [
+        "almost never don't",
+        "hardly never",
+        "barely no"
+      ],
+      "glossary": [
+        {
+          "term": "wiped out",
+          "meaning_es": "completamente agotado / fundido"
+        }
+      ]
+    },
+    {
+      "id": "ev-027",
+      "cefr": "B2",
+      "situation_es": "En una charla casual, preguntas si alguien ya probó la nueva panadería de la esquina.",
+      "situation_en": "In casual chat, you ask a friend if they've tried the new bakery around the corner.",
+      "text": "Have you tried that new bakery around the corner yet? Their croissants are unreal.",
+      "cloze_prompt": "___ that new bakery around the corner yet? Their croissants are unreal.",
+      "cloze_answer": "Have you tried",
+      "accepted_answers": [
+        "Have you tried"
+      ],
+      "trap_category": "tenses_auxiliaries",
+      "micro_rule_es": "Con 'yet' al preguntar por una experiencia hasta hoy usa 'Have you + participio?' (no 'Did you tried').",
+      "translation_es": "¿Ya probaste esa nueva panadería a la vuelta de la esquina? Sus croissants son increíbles.",
+      "connected_speech": [
+        {
+          "written": "Have you",
+          "spoken_hint": "hav-yu / ha-vya (rápido)",
+          "phenomenon": "reduction"
+        },
+        {
+          "written": "around the",
+          "spoken_hint": "a-raun-da (elisión de d)",
+          "phenomenon": "elision"
+        }
+      ],
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_normal": "/audio/everyday-connected/ev-027_normal.mp3",
+      "audio_slow": "/audio/everyday-connected/ev-027_slow.mp3",
+      "distractors": [
+        "Did you tried",
+        "Do you tried",
+        "Have you try"
+      ],
+      "glossary": [
+        {
+          "term": "croissants",
+          "meaning_es": "medialunas / cuernitos de hojaldre"
+        },
+        {
+          "term": "unreal",
+          "meaning_es": "increíbles / buenísimos (coloquial)"
+        }
+      ]
+    },
+    {
+      "id": "ev-028",
+      "cefr": "B1",
+      "situation_es": "Dices que te suena conocido el nombre de un artista pero no ubicas su canción.",
+      "situation_en": "Someone mentions a band and the name sounds vaguely familiar.",
+      "text": "That name rings a bell, though I can't quite put my finger on where I heard it.",
+      "cloze_prompt": "That name ___, though I can't quite put my finger on where I heard it.",
+      "cloze_answer": "rings a bell",
+      "accepted_answers": [
+        "rings a bell"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "'Ring a bell' = sonar conocido; 'put my finger on' = identificar exactamente qué es.",
+      "translation_es": "Ese nombre me suena conocido, aunque no logro precisar dónde lo escuché.",
+      "connected_speech": [
+        {
+          "written": "rings a",
+          "spoken_hint": "ring-za (z+a ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "heard it",
+          "spoken_hint": "her-dit (d+i ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_normal": "/audio/everyday-connected/ev-028_normal.mp3",
+      "audio_slow": "/audio/everyday-connected/ev-028_slow.mp3",
+      "glossary": [
+        {
+          "term": "put my finger on",
+          "meaning_es": "identificar con precisión qué es"
+        }
+      ]
+    },
+    {
+      "id": "ev-029",
+      "cefr": "B2",
+      "situation_es": "Aconsejas a un amigo que lleve chamarra por si refresca en la noche.",
+      "situation_en": "You suggest bringing a jacket in case it gets chilly later.",
+      "text": "You might want to bring a light jacket just in case it cools down tonight.",
+      "cloze_prompt": "You might ___ bring a light jacket just in case it cools down tonight.",
+      "cloze_answer": "want to",
+      "accepted_answers": [
+        "want to",
+        "wanna"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "'You might want to...' = sugerencia amable ('quizá te convenga...'); 'want to' suena 'wa-na'.",
+      "translation_es": "Quizá te convenga traer una chamarra ligera por si refresca esta noche.",
+      "connected_speech": [
+        {
+          "written": "might want to",
+          "spoken_hint": "mai-wa-na (reducción encadenada)",
+          "phenomenon": "reduction"
+        },
+        {
+          "written": "in case it",
+          "spoken_hint": "in-kei-sit (s+i ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "am_adam",
+      "accent": "en-US",
+      "audio_normal": "/audio/everyday-connected/ev-029_normal.mp3",
+      "audio_slow": "/audio/everyday-connected/ev-029_slow.mp3"
+    },
+    {
+      "id": "ev-030",
+      "cefr": "B2",
+      "situation_es": "Celebras que por fin vas entendiendo podcasts en inglés sin subtítulos.",
+      "situation_en": "You celebrate finally understanding natural English podcasts.",
+      "text": "I'm finally starting to pick up fast English podcasts without pausing every sentence.",
+      "cloze_prompt": "I'm finally starting to ___ fast English podcasts without pausing every sentence.",
+      "cloze_answer": "pick up",
+      "accepted_answers": [
+        "pick up"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Pick up' = captar/entender al vuelo (y después de 'without' siempre va verbo-ing: 'without pausing').",
+      "translation_es": "Por fin estoy empezando a captar podcasts rápidos en inglés sin pausar en cada frase.",
+      "connected_speech": [
+        {
+          "written": "starting to",
+          "spoken_hint": "stah-ting-ta (en UK sin 'r' + 'to' débil)",
+          "phenomenon": "weak_form"
+        },
+        {
+          "written": "pick up",
+          "spoken_hint": "pi-kap (k+u ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "bf_emma",
+      "accent": "en-GB",
+      "audio_normal": "/audio/everyday-connected/ev-030_normal.mp3",
+      "audio_slow": "/audio/everyday-connected/ev-030_slow.mp3",
+      "distractors": [
+        "pick on",
+        "grab up",
+        "take out"
+      ]
+    }
+  ],
+  "track": "everyday"
+}

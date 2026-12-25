@@ -1,0 +1,43 @@
+name: Destraba CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate-packs:
+    name: Validate Open Pack Spec v1.1, Sync & Audio Assets
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install validator dependency
+        run: pip install "jsonschema==4.26.0"
+      - name: Validate packs, public sync, speaking prompts, and MP3 files
+        run: python scripts/validate_packs.py --check-audio --check-sync
+
+  frontend-ci:
+    name: Typecheck, Vitest & Production PWA Build
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: 'npm'
+          cache-dependency-path: frontend/package-lock.json
+      - name: Install dependencies
+        run: npm ci
+      - name: TypeScript strict typecheck
+        run: npm run typecheck
+      - name: Run Vitest suite
+        run: npm test
+      - name: Build PWA bundle
+        run: npm run build

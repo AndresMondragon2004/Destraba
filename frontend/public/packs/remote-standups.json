@@ -1,0 +1,1353 @@
+{
+  "spec_version": "1.1",
+  "pack_id": "remote-standups",
+  "title": "Daily Standups & Async Updates",
+  "title_es": "Daily Standups y Updates Remotos",
+  "description_es": "35 frases naturales para reportar avances, bloqueos, prioridades y seguimientos en equipos remotos de ingeniería.",
+  "audience": "tech_remote",
+  "cefr_range": [
+    "B1",
+    "C1"
+  ],
+  "license": "CC-BY-4.0",
+  "author": "Destraba",
+  "cards": [
+    {
+      "id": "st-001",
+      "cefr": "B2",
+      "situation_es": "Un compañero pregunta por un bug que aún no has podido revisar.",
+      "situation_en": "A teammate asks about a bug you haven't tackled yet.",
+      "text": "I've been meaning to look into that bug, but I ran out of time.",
+      "cloze_prompt": "I've been meaning to ___ that bug, but I ran out of time.",
+      "cloze_answer": "look into",
+      "accepted_answers": [
+        "look into"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Look into' = investigar a fondo (no digas 'look in' ni 'investigate about').",
+      "translation_es": "He tenido la intención de revisar ese bug, pero me quedé sin tiempo.",
+      "connected_speech": [
+        {
+          "written": "I've been",
+          "spoken_hint": "aiv-bin (rápido y átono)",
+          "phenomenon": "weak_form"
+        },
+        {
+          "written": "look into",
+          "spoken_hint": "loo-kin-tu (la 'k' se pega a 'into')",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "ran out of",
+          "spoken_hint": "ra-nau-dov (las tres palabras fluyen juntas)",
+          "phenomenon": "reduction"
+        }
+      ],
+      "voice_id": "am_michael",
+      "accent": "en-US",
+      "audio_normal": "/audio/remote-standups/st-001_normal.mp3",
+      "audio_slow": "/audio/remote-standups/st-001_slow.mp3",
+      "distractors": [
+        "look in",
+        "look on",
+        "search into"
+      ]
+    },
+    {
+      "id": "st-002",
+      "cefr": "B1",
+      "situation_es": "Arrancas tu turno en el standup contando en qué avanzaste ayer.",
+      "situation_en": "You start your standup turn sharing what you wrapped up yesterday.",
+      "text": "Yesterday I wrapped up the login refactor and opened a pull request.",
+      "cloze_prompt": "Yesterday I ___ the login refactor and opened a pull request.",
+      "cloze_answer": "wrapped up",
+      "accepted_answers": [
+        "wrapped up"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Wrap up' es la forma más natural de decir 'terminar/cerrar' una tarea en un standup.",
+      "translation_es": "Ayer terminé el refactor del login y abrí un pull request.",
+      "connected_speech": [
+        {
+          "written": "wrapped up",
+          "spoken_hint": "rap-tap (la '-ed' suena 't' y se une a 'up')",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "opened a",
+          "spoken_hint": "ou-pen-da (la 'd' enlaza con 'a')",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_normal": "/audio/remote-standups/st-002_normal.mp3",
+      "audio_slow": "/audio/remote-standups/st-002_slow.mp3",
+      "distractors": [
+        "wrapped out",
+        "closed up",
+        "ended on"
+      ],
+      "glossary": [
+        {
+          "term": "refactor",
+          "meaning_es": "reorganizar código interno sin cambiar lo que hace"
+        },
+        {
+          "term": "pull request",
+          "meaning_es": "solicitud para revisar e integrar cambios de código"
+        }
+      ]
+    },
+    {
+      "id": "st-003",
+      "cefr": "B2",
+      "situation_es": "Avisas que estás bloqueado esperando credenciales de otro equipo.",
+      "situation_en": "You flag a blocker while waiting for credentials from another team.",
+      "text": "I'm blocked on the staging keys, so I'll focus on the unit tests instead.",
+      "cloze_prompt": "I'm ___ the staging keys, so I'll focus on the unit tests instead.",
+      "cloze_answer": "blocked on",
+      "accepted_answers": [
+        "blocked on"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "En equipos tech se dice 'blocked on [algo]' y 'focus on [algo]' (nunca 'focus in').",
+      "translation_es": "Estoy bloqueado con las llaves de staging, así que mejor me enfoco en los tests unitarios.",
+      "connected_speech": [
+        {
+          "written": "blocked on",
+          "spoken_hint": "blok-ton (enlace directo de la 't' con 'on')",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "focus on",
+          "spoken_hint": "fou-ke-son (la 's' se une a 'on')",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "am_michael",
+      "accent": "en-US",
+      "audio_normal": "/audio/remote-standups/st-003_normal.mp3",
+      "audio_slow": "/audio/remote-standups/st-003_slow.mp3",
+      "distractors": [
+        "blocked with",
+        "blocked in",
+        "blocked by"
+      ],
+      "glossary": [
+        {
+          "term": "staging",
+          "meaning_es": "entorno de pruebas casi idéntico a producción"
+        }
+      ]
+    },
+    {
+      "id": "st-004",
+      "cefr": "B2",
+      "situation_es": "El daily se está alargando y propones hablar un tema técnico aparte.",
+      "situation_en": "The daily is running long and you suggest moving a deep dive out of the meeting.",
+      "text": "Let's take this offline after standup so we don't hold everyone up.",
+      "cloze_prompt": "Let's ___ after standup so we don't hold everyone up.",
+      "cloze_answer": "take this offline",
+      "accepted_answers": [
+        "take this offline"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Take it offline' = verlo aparte después de la junta; 'hold someone up' = retrasar a alguien.",
+      "translation_es": "Veamos esto aparte después del standup para no retrasar a todos.",
+      "connected_speech": [
+        {
+          "written": "take this",
+          "spoken_hint": "teik-dis (sin pausa entre consonantes)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "don't hold",
+          "spoken_hint": "doun-hould (la 't' final se omite)",
+          "phenomenon": "elision"
+        },
+        {
+          "written": "everyone up",
+          "spoken_hint": "ev-ri-wa-nap (enlace n+u)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_normal": "/audio/remote-standups/st-004_normal.mp3",
+      "audio_slow": "/audio/remote-standups/st-004_slow.mp3",
+      "distractors": [
+        "take this outside",
+        "move this out",
+        "put this offline"
+      ]
+    },
+    {
+      "id": "st-005",
+      "cefr": "B1",
+      "situation_es": "Pides un par de ojos rápidos para destrabar tu PR hoy.",
+      "situation_en": "You ask for a quick review to get your PR merged today.",
+      "text": "Could someone take a quick look at my PR whenever you get a chance?",
+      "cloze_prompt": "Could someone ___ a quick look at my PR whenever you get a chance?",
+      "cloze_answer": "take",
+      "accepted_answers": [
+        "take"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "'Take a look at' siempre lleva 'at' (no 'to'); 'get a chance' suena rápido como 'ge-da-chans'.",
+      "translation_es": "¿Podría alguien darle una mirada rápida a mi PR cuando tenga un momento?",
+      "connected_speech": [
+        {
+          "written": "take a",
+          "spoken_hint": "tei-ka (unidos en un solo pulso)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "look at",
+          "spoken_hint": "lu-kat (la 'k' se pega a 'at')",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "get a",
+          "spoken_hint": "ge-da ('t' entre vocales suena suave)",
+          "phenomenon": "flap_t"
+        }
+      ],
+      "voice_id": "am_michael",
+      "accent": "en-US",
+      "audio_normal": "/audio/remote-standups/st-005_normal.mp3",
+      "audio_slow": "/audio/remote-standups/st-005_slow.mp3",
+      "distractors": [
+        "make",
+        "do",
+        "give"
+      ]
+    },
+    {
+      "id": "st-006",
+      "cefr": "B2",
+      "situation_es": "Avisas que una tarea salió más grande de lo estimado.",
+      "situation_en": "You warn the team that a ticket turned out larger than estimated.",
+      "text": "This ticket turned out to be trickier than we thought during grooming.",
+      "cloze_prompt": "This ticket ___ to be trickier than we thought during grooming.",
+      "cloze_answer": "turned out",
+      "accepted_answers": [
+        "turned out"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Turn out to be' = resultar ser (evita el calco literal 'resulted to be').",
+      "translation_es": "Este ticket resultó ser más complicado de lo que pensamos en el refinamiento.",
+      "connected_speech": [
+        {
+          "written": "turned out",
+          "spoken_hint": "tern-daut (la 'd' enlaza con 'out')",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "to be",
+          "spoken_hint": "ta-bi ('to' se debilita)",
+          "phenomenon": "weak_form"
+        }
+      ],
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_normal": "/audio/remote-standups/st-006_normal.mp3",
+      "audio_slow": "/audio/remote-standups/st-006_slow.mp3",
+      "distractors": [
+        "turned on",
+        "resulted",
+        "came out"
+      ],
+      "glossary": [
+        {
+          "term": "grooming",
+          "meaning_es": "sesión del equipo para estimar y aclarar tareas"
+        }
+      ]
+    },
+    {
+      "id": "st-007",
+      "cefr": "B2",
+      "situation_es": "Confirmas que darás seguimiento a un tema con diseño por la tarde.",
+      "situation_en": "You confirm you will follow up with design in the afternoon.",
+      "text": "I'll follow up with design later today and drop an update in Slack.",
+      "cloze_prompt": "I'll ___ design later today and drop an update in Slack.",
+      "cloze_answer": "follow up with",
+      "accepted_answers": [
+        "follow up with"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Follow up with [persona]' = dar seguimiento con alguien (evita 'make a follow up').",
+      "translation_es": "Le daré seguimiento con diseño más tarde hoy y dejo una actualización en Slack.",
+      "connected_speech": [
+        {
+          "written": "follow up",
+          "spoken_hint": "fo-lo-wap (enlace con sonido 'w')",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "drop an update",
+          "spoken_hint": "dro-pa-nap-deit (todo enlazado sin cortes)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "am_michael",
+      "accent": "en-US",
+      "audio_normal": "/audio/remote-standups/st-007_normal.mp3",
+      "audio_slow": "/audio/remote-standups/st-007_slow.mp3",
+      "distractors": [
+        "follow up to",
+        "follow on with",
+        "make follow up"
+      ]
+    },
+    {
+      "id": "st-008",
+      "cefr": "B2",
+      "situation_es": "Aclaras que un cambio no afecta la fecha del release actual.",
+      "situation_en": "You clarify that a change won't impact the current release date.",
+      "text": "Good news is we're still on track to ship by Friday afternoon.",
+      "cloze_prompt": "Good news is we're still ___ to ship by Friday afternoon.",
+      "cloze_answer": "on track",
+      "accepted_answers": [
+        "on track"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "'On track to' = ir en tiempo/en camino para cumplir una meta; 'by Friday' = a más tardar el viernes.",
+      "translation_es": "La buena noticia es que seguimos en tiempo para lanzar a más tardar el viernes por la tarde.",
+      "connected_speech": [
+        {
+          "written": "news is",
+          "spoken_hint": "nu-zis (enlace z+i)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "track to",
+          "spoken_hint": "trak-ta ('to' reducido)",
+          "phenomenon": "weak_form"
+        }
+      ],
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_normal": "/audio/remote-standups/st-008_normal.mp3",
+      "audio_slow": "/audio/remote-standups/st-008_slow.mp3",
+      "distractors": [
+        "in track",
+        "at track",
+        "on way"
+      ]
+    },
+    {
+      "id": "st-009",
+      "cefr": "B1",
+      "situation_es": "Pides que alguien te explique el contexto de un ticket viejo.",
+      "situation_en": "You ask a teammate to explain the background of an old ticket.",
+      "text": "Could you explain that edge case to me before I touch the billing code?",
+      "cloze_prompt": "Could you explain that edge case ___ before I touch the billing code?",
+      "cloze_answer": "to me",
+      "accepted_answers": [
+        "to me"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "NUNCA digas 'explain me [algo]'; siempre es 'explain [algo] to me'.",
+      "translation_es": "¿Podrías explicarme ese caso límite antes de tocar el código de facturación?",
+      "connected_speech": [
+        {
+          "written": "Could you",
+          "spoken_hint": "ku-dju (d+y se fusionan en 'ch/dj')",
+          "phenomenon": "assimilation"
+        },
+        {
+          "written": "to me",
+          "spoken_hint": "ta-mi ('to' átono)",
+          "phenomenon": "weak_form"
+        }
+      ],
+      "voice_id": "am_michael",
+      "accent": "en-US",
+      "audio_normal": "/audio/remote-standups/st-009_normal.mp3",
+      "audio_slow": "/audio/remote-standups/st-009_slow.mp3",
+      "distractors": [
+        "me",
+        "for me",
+        "at me"
+      ],
+      "glossary": [
+        {
+          "term": "edge case",
+          "meaning_es": "caso límite poco común que puede causar fallos"
+        }
+      ]
+    },
+    {
+      "id": "st-010",
+      "cefr": "B2",
+      "situation_es": "Alguien te pregunta si te puedes quedar 5 minutos al final de la llamada.",
+      "situation_en": "Someone asks if you can stay for 5 minutes at the end of the call.",
+      "text": "Do you have a couple of minutes to sync up right after this call?",
+      "cloze_prompt": "Do you have a couple of minutes to ___ right after this call?",
+      "cloze_answer": "sync up",
+      "accepted_answers": [
+        "sync up"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "'Couple of' se reduce a 'kapla' en habla natural y 'Do you' suele sonar 'dya'.",
+      "translation_es": "¿Tienes un par de minutos para sincronizarnos justo después de esta llamada?",
+      "connected_speech": [
+        {
+          "written": "Do you",
+          "spoken_hint": "dya / du-ya (muy rápido al inicio)",
+          "phenomenon": "reduction"
+        },
+        {
+          "written": "couple of",
+          "spoken_hint": "ka-pla ('of' casi desaparece)",
+          "phenomenon": "reduction"
+        },
+        {
+          "written": "sync up",
+          "spoken_hint": "sin-kap (enlace k+u)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_normal": "/audio/remote-standups/st-010_normal.mp3",
+      "audio_slow": "/audio/remote-standups/st-010_slow.mp3",
+      "distractors": [
+        "sync on",
+        "sync out",
+        "join up"
+      ]
+    },
+    {
+      "id": "st-011",
+      "cefr": "B2",
+      "situation_es": "Mencionas que encontraste un bug nuevo mientras probabas otra cosa.",
+      "situation_en": "You mention you stumbled onto a new bug while testing something else.",
+      "text": "While testing the checkout flow, I ran into a weird caching issue.",
+      "cloze_prompt": "While testing the checkout flow, I ___ a weird caching issue.",
+      "cloze_answer": "ran into",
+      "accepted_answers": [
+        "ran into"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Run into an issue' = toparse inesperadamente con un problema (más natural que 'find an issue').",
+      "translation_es": "Mientras probaba el flujo de checkout, me topé con un problema raro de caché.",
+      "connected_speech": [
+        {
+          "written": "ran into",
+          "spoken_hint": "ra-nin-tu (la 'n' enlaza con 'into')",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "weird caching",
+          "spoken_hint": "wir-ka-shing (la 'd' se suaviza ante 'k')",
+          "phenomenon": "elision"
+        }
+      ],
+      "voice_id": "am_michael",
+      "accent": "en-US",
+      "audio_normal": "/audio/remote-standups/st-011_normal.mp3",
+      "audio_slow": "/audio/remote-standups/st-011_slow.mp3",
+      "distractors": [
+        "ran on",
+        "bumped on",
+        "met into"
+      ]
+    },
+    {
+      "id": "st-012",
+      "cefr": "B2",
+      "situation_es": "Confirmas que no tienes bloqueos y pasas la palabra al siguiente.",
+      "situation_en": "You confirm you have no blockers and pass the floor to the next person.",
+      "text": "No blockers on my end, so I'll hand it over to Sarah.",
+      "cloze_prompt": "No blockers on my end, so I'll ___ to Sarah.",
+      "cloze_answer": "hand it over",
+      "accepted_answers": [
+        "hand it over"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "'On my end' = de mi lado; 'hand it over to' = ceder el turno o responsabilidad.",
+      "translation_es": "Sin bloqueos de mi lado, así que le paso la palabra a Sarah.",
+      "connected_speech": [
+        {
+          "written": "on my end",
+          "spoken_hint": "on-mai-yend (enlace suave con 'y')",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "hand it over",
+          "spoken_hint": "han-di-dou-ver (tres palabras ligadas con flap t)",
+          "phenomenon": "flap_t"
+        }
+      ],
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_normal": "/audio/remote-standups/st-012_normal.mp3",
+      "audio_slow": "/audio/remote-standups/st-012_slow.mp3",
+      "distractors": [
+        "hand it up",
+        "give it over",
+        "pass it on"
+      ]
+    },
+    {
+      "id": "st-013",
+      "cefr": "B2",
+      "situation_es": "Avisas que actualmente estás haciendo pair programming con Marco en la lógica de reintentos.",
+      "situation_en": "You share that you are currently pairing with Marco on webhook retries.",
+      "text": "I'm currently pairing with Marco on the webhook retry logic.",
+      "cloze_prompt": "I'm ___ pairing with Marco on the webhook retry logic.",
+      "cloze_answer": "currently",
+      "accepted_answers": [
+        "currently"
+      ],
+      "trap_category": "false_friends",
+      "micro_rule_es": "Para 'actualmente' usa SIEMPRE 'currently' (NUNCA 'actually', que significa 'de hecho').",
+      "translation_es": "Actualmente estoy haciendo pair programming con Marco en la lógica de reintentos del webhook.",
+      "connected_speech": [
+        {
+          "written": "I'm currently",
+          "spoken_hint": "aim-ker-ent-li (contracción rápida)",
+          "phenomenon": "contraction"
+        },
+        {
+          "written": "on the",
+          "spoken_hint": "on-da ('the' débil)",
+          "phenomenon": "weak_form"
+        }
+      ],
+      "voice_id": "am_michael",
+      "accent": "en-US",
+      "audio_normal": "/audio/remote-standups/st-013_normal.mp3",
+      "audio_slow": "/audio/remote-standups/st-013_slow.mp3",
+      "distractors": [
+        "actually",
+        "nowadays",
+        "presently"
+      ]
+    },
+    {
+      "id": "st-014",
+      "cefr": "B2",
+      "situation_es": "Avisas que todavía no han desplegado el hotfix porque el pipeline de CI falló de forma intermitente.",
+      "situation_en": "You explain the fix hasn't been deployed yet because CI failed.",
+      "text": "We haven't deployed the hotfix yet because the CI pipeline flaked out.",
+      "cloze_prompt": "We ___ the hotfix yet because the CI pipeline flaked out.",
+      "cloze_answer": "haven't deployed",
+      "accepted_answers": [
+        "haven't deployed",
+        "have not deployed"
+      ],
+      "trap_category": "tenses_auxiliaries",
+      "micro_rule_es": "Con 'yet' para algo que aún no ocurre hasta hoy usa Present Perfect: 'haven't deployed yet'.",
+      "translation_es": "Todavía no hemos desplegado el hotfix porque el pipeline de CI falló intermitentemente.",
+      "connected_speech": [
+        {
+          "written": "haven't deployed",
+          "spoken_hint": "ha-vn-di-ploid (la 't' final se cae)",
+          "phenomenon": "elision"
+        },
+        {
+          "written": "flaked out",
+          "spoken_hint": "fleik-taut (enlace directo)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_normal": "/audio/remote-standups/st-014_normal.mp3",
+      "audio_slow": "/audio/remote-standups/st-014_slow.mp3",
+      "distractors": [
+        "didn't deploy",
+        "don't deploy",
+        "weren't deploying"
+      ],
+      "glossary": [
+        {
+          "term": "hotfix",
+          "meaning_es": "parche urgente directo a producción"
+        },
+        {
+          "term": "flaked out",
+          "meaning_es": "falló de forma intermitente sin cambio real"
+        }
+      ]
+    },
+    {
+      "id": "st-015",
+      "cefr": "B1",
+      "situation_es": "Pides disculpas por entrar dos minutos tarde a la videollamada.",
+      "situation_en": "You apologize for joining the video call two minutes late.",
+      "text": "Sorry I'm late, my previous call ran over by a few minutes.",
+      "cloze_prompt": "Sorry I'm late, my previous call ___ by a few minutes.",
+      "cloze_answer": "ran over",
+      "accepted_answers": [
+        "ran over"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Run over' = pasarse del tiempo programado en una reunión.",
+      "translation_es": "Perdón por llegar tarde, mi llamada anterior se alargó unos minutos.",
+      "connected_speech": [
+        {
+          "written": "ran over",
+          "spoken_hint": "ra-nou-ver (n se pega a over)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "by a",
+          "spoken_hint": "bai-ya (enlace con 'y')",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "am_michael",
+      "accent": "en-US",
+      "audio_normal": "/audio/remote-standups/st-015_normal.mp3",
+      "audio_slow": "/audio/remote-standups/st-015_slow.mp3"
+    },
+    {
+      "id": "st-016",
+      "cefr": "B2",
+      "situation_es": "Confirmas que no hace falta agendar junta y se puede resolver por mensaje.",
+      "situation_en": "You say a meeting isn't needed and it can be handled asynchronously.",
+      "text": "We don't need to hop on a call; I'll write up the options in the thread.",
+      "cloze_prompt": "We don't need to ___ a call; I'll write up the options in the thread.",
+      "cloze_answer": "hop on",
+      "accepted_answers": [
+        "hop on"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "En inglés remoto dices 'hop on a call / jump on a call' (con 'on', no 'enter to a call').",
+      "translation_es": "No hace falta entrar a una llamada; escribiré las opciones en el hilo.",
+      "connected_speech": [
+        {
+          "written": "hop on a",
+          "spoken_hint": "ho-po-na (tres palabras ligadas)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "write up",
+          "spoken_hint": "rai-dap (flap t)",
+          "phenomenon": "flap_t"
+        }
+      ],
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_normal": "/audio/remote-standups/st-016_normal.mp3",
+      "audio_slow": "/audio/remote-standups/st-016_slow.mp3",
+      "distractors": [
+        "enter to",
+        "hop in",
+        "get into"
+      ]
+    },
+    {
+      "id": "st-017",
+      "cefr": "C1",
+      "situation_es": "Reportas que debiste haber avisado antes sobre un retraso.",
+      "situation_en": "You admit you should have flagged a delay earlier.",
+      "text": "I should've flagged this sooner before it started holding up QA.",
+      "cloze_prompt": "I ___ flagged this sooner before it started holding up QA.",
+      "cloze_answer": "should've",
+      "accepted_answers": [
+        "should've",
+        "should have"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "'Should've' se reduce a 'shu-da / shu-dov'; nunca lo confundas al escribir con 'should of'.",
+      "translation_es": "Debí haber avisado esto antes de que empezara a retrasar a QA.",
+      "connected_speech": [
+        {
+          "written": "should've",
+          "spoken_hint": "shu-dov / shu-da ('have' reducido)",
+          "phenomenon": "reduction"
+        },
+        {
+          "written": "holding up",
+          "spoken_hint": "houl-din-ap (enlace continuo)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "am_michael",
+      "accent": "en-US",
+      "audio_normal": "/audio/remote-standups/st-017_normal.mp3",
+      "audio_slow": "/audio/remote-standups/st-017_slow.mp3",
+      "distractors": [
+        "should of",
+        "should had",
+        "must've"
+      ]
+    },
+    {
+      "id": "st-018",
+      "cefr": "B2",
+      "situation_es": "Avisas que vas a estar fuera un par de horas por una cita médica.",
+      "situation_en": "You let the team know you'll be away for a couple of hours.",
+      "text": "Quick heads-up: I'll be stepping away around two for an appointment.",
+      "cloze_prompt": "Quick ___: I'll be stepping away around two for an appointment.",
+      "cloze_answer": "heads-up",
+      "accepted_answers": [
+        "heads-up",
+        "heads up"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "'Heads-up' = aviso anticipado breve; 'step away' = ausentarse un rato del teclado.",
+      "translation_es": "Aviso rápido: me voy a ausentar alrededor de las dos por una cita.",
+      "connected_speech": [
+        {
+          "written": "heads-up",
+          "spoken_hint": "hed-zap (la 's' sonora se pega a 'up')",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "for an",
+          "spoken_hint": "fe-ran (ambas formas débiles)",
+          "phenomenon": "weak_form"
+        }
+      ],
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_normal": "/audio/remote-standups/st-018_normal.mp3",
+      "audio_slow": "/audio/remote-standups/st-018_slow.mp3",
+      "distractors": [
+        "head-on",
+        "hands-up",
+        "wake-up"
+      ]
+    },
+    {
+      "id": "st-019",
+      "cefr": "B2",
+      "situation_es": "Dices que vas a investigar por qué falló el job nocturno.",
+      "situation_en": "You say you'll dig into why the nightly job failed.",
+      "text": "I'm going to dig into the nightly logs right after standup.",
+      "cloze_prompt": "I'm going to ___ the nightly logs right after standup.",
+      "cloze_answer": "dig into",
+      "accepted_answers": [
+        "dig into"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "'Going to' en habla rápida suena 'gonna' y 'right after' se une con flap t ('rai-daf-ter').",
+      "translation_es": "Voy a profundizar en los logs nocturnos justo después del standup.",
+      "connected_speech": [
+        {
+          "written": "going to",
+          "spoken_hint": "go-na (reducción natural)",
+          "phenomenon": "reduction"
+        },
+        {
+          "written": "dig into",
+          "spoken_hint": "di-gin-tu (g+i ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "right after",
+          "spoken_hint": "rai-daf-ter (flap t)",
+          "phenomenon": "flap_t"
+        }
+      ],
+      "voice_id": "am_michael",
+      "accent": "en-US",
+      "audio_normal": "/audio/remote-standups/st-019_normal.mp3",
+      "audio_slow": "/audio/remote-standups/st-019_slow.mp3",
+      "distractors": [
+        "dig in",
+        "dig on",
+        "search into"
+      ]
+    },
+    {
+      "id": "st-020",
+      "cefr": "B2",
+      "situation_es": "Informas que asististe a la junta de seguridad con el cliente.",
+      "situation_en": "You report that you attended the security review with the client.",
+      "text": "I attended the security review this morning and shared our checklist.",
+      "cloze_prompt": "I ___ the security review this morning and shared our checklist.",
+      "cloze_answer": "attended",
+      "accepted_answers": [
+        "attended"
+      ],
+      "trap_category": "false_friends",
+      "micro_rule_es": "'Attend' = asistir a un evento/junta (sin 'to'!). 'Assist' significa 'ayudar', no 'asistir'.",
+      "translation_es": "Asistí a la revisión de seguridad esta mañana y compartí nuestro checklist.",
+      "connected_speech": [
+        {
+          "written": "shared our",
+          "spoken_hint": "sher-dau-er (d se une a our)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_normal": "/audio/remote-standups/st-020_normal.mp3",
+      "audio_slow": "/audio/remote-standups/st-020_slow.mp3",
+      "distractors": [
+        "assisted",
+        "assisted to",
+        "went at"
+      ]
+    },
+    {
+      "id": "st-021",
+      "cefr": "B2",
+      "situation_es": "Propones posponer una tarea de baja prioridad para el siguiente sprint.",
+      "situation_en": "You propose deferring a low-priority task to the next sprint.",
+      "text": "Can we push out this cleanup task to next sprint so we protect the release?",
+      "cloze_prompt": "Can we ___ this cleanup task to next sprint so we protect the release?",
+      "cloze_answer": "push out",
+      "accepted_answers": [
+        "push out"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Push [algo] out' = posponer/recorrer una fecha o entrega.",
+      "translation_es": "¿Podemos mover esta tarea de limpieza al próximo sprint para proteger el lanzamiento?",
+      "connected_speech": [
+        {
+          "written": "Can we",
+          "spoken_hint": "kn-wi ('can' se debilita)",
+          "phenomenon": "weak_form"
+        },
+        {
+          "written": "push out",
+          "spoken_hint": "pu-shaut (sh+o ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "am_michael",
+      "accent": "en-US",
+      "audio_normal": "/audio/remote-standups/st-021_normal.mp3",
+      "audio_slow": "/audio/remote-standups/st-021_slow.mp3",
+      "distractors": [
+        "push on",
+        "push away",
+        "move off"
+      ]
+    },
+    {
+      "id": "st-022",
+      "cefr": "B2",
+      "situation_es": "Le pides a un compañero que te ponga al día después de tus vacaciones.",
+      "situation_en": "You ask a teammate to bring you up to speed after your vacation.",
+      "text": "Could you bring me up to speed on what changed while I was out?",
+      "cloze_prompt": "Could you bring me ___ on what changed while I was out?",
+      "cloze_answer": "up to speed",
+      "accepted_answers": [
+        "up to speed"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "'Bring someone up to speed on' = poner al día sobre algo (más idiomático que 'update me about').",
+      "translation_es": "¿Podrías ponerme al día sobre lo que cambió mientras estuve fuera?",
+      "connected_speech": [
+        {
+          "written": "Could you",
+          "spoken_hint": "ku-dju (asimilación)",
+          "phenomenon": "assimilation"
+        },
+        {
+          "written": "up to",
+          "spoken_hint": "ap-ta ('to' débil)",
+          "phenomenon": "weak_form"
+        },
+        {
+          "written": "was out",
+          "spoken_hint": "wa-zaut (z+o ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_normal": "/audio/remote-standups/st-022_normal.mp3",
+      "audio_slow": "/audio/remote-standups/st-022_slow.mp3",
+      "distractors": [
+        "to the day",
+        "on speed",
+        "up to date"
+      ]
+    },
+    {
+      "id": "st-023",
+      "cefr": "B2",
+      "situation_es": "Mencionas que un cambio fue acordado en la junta de arquitectura.",
+      "situation_en": "You mention a decision was agreed upon in the architecture meeting.",
+      "text": "We discussed the migration plan yesterday and agreed on a phased rollout.",
+      "cloze_prompt": "We ___ the migration plan yesterday and agreed on a phased rollout.",
+      "cloze_answer": "discussed",
+      "accepted_answers": [
+        "discussed"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "NUNCA digas 'discuss about'; 'discuss' va directo con el tema ('discussed the plan').",
+      "translation_es": "Hablamos del plan de migración ayer y acordamos un despliegue por fases.",
+      "connected_speech": [
+        {
+          "written": "agreed on a",
+          "spoken_hint": "a-gri-do-na (tres palabras enlazadas)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "am_michael",
+      "accent": "en-US",
+      "audio_normal": "/audio/remote-standups/st-023_normal.mp3",
+      "audio_slow": "/audio/remote-standups/st-023_slow.mp3",
+      "distractors": [
+        "discussed about",
+        "talked",
+        "debated about"
+      ],
+      "glossary": [
+        {
+          "term": "rollout",
+          "meaning_es": "despliegue progresivo a producción"
+        }
+      ]
+    },
+    {
+      "id": "st-024",
+      "cefr": "B1",
+      "situation_es": "Explicas que llevas toda la mañana peleando con un error de Docker.",
+      "situation_en": "You explain you've spent all morning troubleshooting a Docker error.",
+      "text": "I've been troubleshooting this Docker build since nine this morning.",
+      "cloze_prompt": "___ this Docker build since nine this morning.",
+      "cloze_answer": "I've been troubleshooting",
+      "accepted_answers": [
+        "I've been troubleshooting",
+        "I have been troubleshooting"
+      ],
+      "trap_category": "tenses_auxiliaries",
+      "micro_rule_es": "Con 'since + punto en el tiempo' usa Present Perfect Continuous ('I've been...'), no Presente Simple.",
+      "translation_es": "Llevo diagnosticando este build de Docker desde las nueve de la mañana.",
+      "connected_speech": [
+        {
+          "written": "I've been",
+          "spoken_hint": "aiv-bin (rápido y ligado)",
+          "phenomenon": "weak_form"
+        },
+        {
+          "written": "since nine",
+          "spoken_hint": "sins-nain (fluye sin pausa)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_normal": "/audio/remote-standups/st-024_normal.mp3",
+      "audio_slow": "/audio/remote-standups/st-024_slow.mp3",
+      "distractors": [
+        "I troubleshoot",
+        "I'm troubleshooting",
+        "I troubleshot"
+      ]
+    },
+    {
+      "id": "st-025",
+      "cefr": "B2",
+      "situation_es": "Te ofreces a tomar un ticket que nadie ha reclamado todavía.",
+      "situation_en": "You volunteer to pick up an unassigned ticket from the backlog.",
+      "text": "I have some bandwidth this afternoon, so I can pick up that bug ticket.",
+      "cloze_prompt": "I have some bandwidth this afternoon, so I can ___ that bug ticket.",
+      "cloze_answer": "pick up",
+      "accepted_answers": [
+        "pick up"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Have bandwidth' = tener disponibilidad/tiempo; 'pick up a ticket' = tomar una tarea del tablero.",
+      "translation_es": "Tengo disponibilidad esta tarde, así que puedo tomar ese ticket de bug.",
+      "connected_speech": [
+        {
+          "written": "pick up",
+          "spoken_hint": "pi-kap (k+u ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "I can",
+          "spoken_hint": "ai-kn ('can' sin acento)",
+          "phenomenon": "weak_form"
+        }
+      ],
+      "voice_id": "am_michael",
+      "accent": "en-US",
+      "audio_normal": "/audio/remote-standups/st-025_normal.mp3",
+      "audio_slow": "/audio/remote-standups/st-025_slow.mp3",
+      "distractors": [
+        "pick on",
+        "take up",
+        "grab on"
+      ],
+      "glossary": [
+        {
+          "term": "bandwidth",
+          "meaning_es": "tiempo o capacidad disponible para tomar tareas"
+        }
+      ]
+    },
+    {
+      "id": "st-026",
+      "cefr": "B2",
+      "situation_es": "Aclaración en el daily: el error sí era real, no un falso positivo.",
+      "situation_en": "You clarify that the alert was real, not a false alarm.",
+      "text": "It turns out the alert was legit, not just a flaky staging check.",
+      "cloze_prompt": "___ the alert was legit, not just a flaky staging check.",
+      "cloze_answer": "It turns out",
+      "accepted_answers": [
+        "It turns out"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "'It turns out' = resulta que; 'flaky' = intermitente/inestable (muy común en tests/CI).",
+      "translation_es": "Resulta que la alerta era real, no solo una prueba inestable en staging.",
+      "connected_speech": [
+        {
+          "written": "turns out",
+          "spoken_hint": "tern-zaut (s sonora + o)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "just a",
+          "spoken_hint": "jas-ta (enlace rápido)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_normal": "/audio/remote-standups/st-026_normal.mp3",
+      "audio_slow": "/audio/remote-standups/st-026_slow.mp3",
+      "glossary": [
+        {
+          "term": "staging",
+          "meaning_es": "entorno de pruebas casi idéntico a producción"
+        },
+        {
+          "term": "flaky",
+          "meaning_es": "intermitente o inestable (a veces pasa, a veces falla)"
+        }
+      ]
+    },
+    {
+      "id": "st-027",
+      "cefr": "B2",
+      "situation_es": "Avisas que una actualización del SDK solucionó el problema de raíz.",
+      "situation_en": "You share that upgrading the SDK resolved the issue completely.",
+      "text": "Once we bumped the SDK version, the memory leak went away on its own.",
+      "cloze_prompt": "Once we bumped the SDK version, the memory leak ___ on its own.",
+      "cloze_answer": "went away",
+      "accepted_answers": [
+        "went away"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Bump a version' = subir de versión una dependencia; 'on its own' = por sí solo.",
+      "translation_es": "En cuanto subimos la versión del SDK, la fuga de memoria desapareció por sí sola.",
+      "connected_speech": [
+        {
+          "written": "went away",
+          "spoken_hint": "wen-ta-wei (t+a ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "on its own",
+          "spoken_hint": "o-nit-soun (tres palabras unidas)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "am_michael",
+      "accent": "en-US",
+      "audio_normal": "/audio/remote-standups/st-027_normal.mp3",
+      "audio_slow": "/audio/remote-standups/st-027_slow.mp3"
+    },
+    {
+      "id": "st-028",
+      "cefr": "B1",
+      "situation_es": "Dices que recordarás al equipo probar el nuevo flujo antes de las 5.",
+      "situation_en": "You say you'll remind the team to test the new flow before five.",
+      "text": "I'll remind everyone in Slack to test the sandbox before five.",
+      "cloze_prompt": "I'll ___ everyone in Slack to test the sandbox before five.",
+      "cloze_answer": "remind",
+      "accepted_answers": [
+        "remind"
+      ],
+      "trap_category": "false_friends",
+      "micro_rule_es": "'Remind someone to...' = recordarle a otra persona; 'remember' es recordar uno mismo (no 'remember everyone').",
+      "translation_es": "Les recordaré a todos en Slack que prueben el sandbox antes de las cinco.",
+      "connected_speech": [
+        {
+          "written": "remind everyone",
+          "spoken_hint": "ri-main-dev-ri-wan (d+e ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "to test",
+          "spoken_hint": "ta-test ('to' débil)",
+          "phenomenon": "weak_form"
+        }
+      ],
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_normal": "/audio/remote-standups/st-028_normal.mp3",
+      "audio_slow": "/audio/remote-standups/st-028_slow.mp3"
+    },
+    {
+      "id": "st-029",
+      "cefr": "B2",
+      "situation_es": "Preguntas si ya se definió quién estará de guardia el fin de semana.",
+      "situation_en": "You ask if the weekend on-call owner has been decided yet.",
+      "text": "Have we figured out who's going to be on call this weekend?",
+      "cloze_prompt": "___ out who's going to be on call this weekend?",
+      "cloze_answer": "Have we figured",
+      "accepted_answers": [
+        "Have we figured"
+      ],
+      "trap_category": "tenses_auxiliaries",
+      "micro_rule_es": "'Have we figured out...?' pregunta si ya se resolvió algo con efecto ahora; 'be on call' = estar de guardia.",
+      "translation_es": "¿Ya definimos quién va a estar de guardia este fin de semana?",
+      "connected_speech": [
+        {
+          "written": "figured out",
+          "spoken_hint": "fi-ger-daut (d+o ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "going to",
+          "spoken_hint": "go-na (reducción natural)",
+          "phenomenon": "reduction"
+        }
+      ],
+      "voice_id": "am_michael",
+      "accent": "en-US",
+      "audio_normal": "/audio/remote-standups/st-029_normal.mp3",
+      "audio_slow": "/audio/remote-standups/st-029_slow.mp3",
+      "distractors": [
+        "Did we figured",
+        "Do we figure",
+        "Are we figured"
+      ],
+      "glossary": [
+        {
+          "term": "on call",
+          "meaning_es": "de guardia para atender alertas fuera de horario"
+        }
+      ]
+    },
+    {
+      "id": "st-030",
+      "cefr": "B2",
+      "situation_es": "Reconoces que tu conexión está fallando y pides que repitan lo último.",
+      "situation_en": "Your audio glitches and you ask someone to repeat their last point.",
+      "text": "Sorry, you cut out for a second; could you repeat that last part?",
+      "cloze_prompt": "Sorry, you ___ for a second; could you repeat that last part?",
+      "cloze_answer": "cut out",
+      "accepted_answers": [
+        "cut out"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Cut out' o 'break up' = entrecortarse el audio en una videollamada.",
+      "translation_es": "Perdón, se cortó tu audio un segundo; ¿podrías repetir esa última parte?",
+      "connected_speech": [
+        {
+          "written": "cut out",
+          "spoken_hint": "ka-daut (flap t + enlace)",
+          "phenomenon": "flap_t"
+        },
+        {
+          "written": "for a second",
+          "spoken_hint": "fe-ra-se-knd ('for a' muy débil)",
+          "phenomenon": "weak_form"
+        },
+        {
+          "written": "could you",
+          "spoken_hint": "ku-dju (asimilación)",
+          "phenomenon": "assimilation"
+        }
+      ],
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_normal": "/audio/remote-standups/st-030_normal.mp3",
+      "audio_slow": "/audio/remote-standups/st-030_slow.mp3",
+      "distractors": [
+        "cut off",
+        "broke down",
+        "went off"
+      ]
+    },
+    {
+      "id": "st-031",
+      "cefr": "C1",
+      "situation_es": "Explicas que el nuevo dashboard depende mucho de los eventos que analítica aún está conectando.",
+      "situation_en": "You explain the new dashboard relies heavily on events analytics is still wiring up.",
+      "text": "That dashboard relies heavily on the events analytics is still wiring up.",
+      "cloze_prompt": "That dashboard relies heavily ___ the events analytics is still wiring up.",
+      "cloze_answer": "on",
+      "accepted_answers": [
+        "on"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "Igual que 'depend on', SIEMPRE se dice 'rely on' (nunca 'rely in' ni 'rely of').",
+      "translation_es": "Ese dashboard depende mucho de los eventos que analítica todavía está conectando.",
+      "connected_speech": [
+        {
+          "written": "wiring up",
+          "spoken_hint": "wai-rin-ap (n+u ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "am_michael",
+      "accent": "en-US",
+      "audio_normal": "/audio/remote-standups/st-031_normal.mp3",
+      "audio_slow": "/audio/remote-standups/st-031_slow.mp3",
+      "distractors": [
+        "of",
+        "in",
+        "from"
+      ]
+    },
+    {
+      "id": "st-032",
+      "cefr": "B2",
+      "situation_es": "Propones dividir una historia grande en dos PRs más pequeños.",
+      "situation_en": "You suggest splitting a large story into two smaller PRs.",
+      "text": "I'm going to break this down into two smaller PRs so it's easier to review.",
+      "cloze_prompt": "I'm going to ___ into two smaller PRs so it's easier to review.",
+      "cloze_answer": "break this down",
+      "accepted_answers": [
+        "break this down"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Break down' = desglosar una tarea grande en partes manejables.",
+      "translation_es": "Voy a dividir esto en dos PRs más pequeños para que sea más fácil revisarlo.",
+      "connected_speech": [
+        {
+          "written": "going to",
+          "spoken_hint": "go-na (reducción rápida)",
+          "phenomenon": "reduction"
+        },
+        {
+          "written": "down into",
+          "spoken_hint": "dau-nin-tu (n+i ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_normal": "/audio/remote-standups/st-032_normal.mp3",
+      "audio_slow": "/audio/remote-standups/st-032_slow.mp3",
+      "distractors": [
+        "break this up",
+        "cut this down",
+        "split this down"
+      ]
+    },
+    {
+      "id": "st-033",
+      "cefr": "B2",
+      "situation_es": "Aclaras que no estás seguro de si la migración ya corrió en staging.",
+      "situation_en": "You clarify you aren't sure whether the migration already ran in staging.",
+      "text": "I'm not sure if the migration has run yet, so I'll double-check right now.",
+      "cloze_prompt": "I'm not sure if the migration ___ yet, so I'll double-check right now.",
+      "cloze_answer": "has run",
+      "accepted_answers": [
+        "has run"
+      ],
+      "trap_category": "tenses_auxiliaries",
+      "micro_rule_es": "El participio de 'run' es 'run' (run - ran - run), nunca 'has ran'.",
+      "translation_es": "No estoy seguro de si la migración ya corrió, así que lo verifico ahorita mismo.",
+      "connected_speech": [
+        {
+          "written": "not sure",
+          "spoken_hint": "na-shur (t se suaviza ante sh)",
+          "phenomenon": "elision"
+        },
+        {
+          "written": "right now",
+          "spoken_hint": "rai-nau (la 't' casi se omite)",
+          "phenomenon": "elision"
+        }
+      ],
+      "voice_id": "am_michael",
+      "accent": "en-US",
+      "audio_normal": "/audio/remote-standups/st-033_normal.mp3",
+      "audio_slow": "/audio/remote-standups/st-033_slow.mp3",
+      "distractors": [
+        "has ran",
+        "is run",
+        "did ran"
+      ]
+    },
+    {
+      "id": "st-034",
+      "cefr": "B2",
+      "situation_es": "Alguien agradece un ajuste rápido y respondes de forma natural.",
+      "situation_en": "A teammate thanks you for a quick fix and you reply casually.",
+      "text": "Happy to help, just ping me if anything else pops up later today.",
+      "cloze_prompt": "Happy to help, just ping me if anything else ___ later today.",
+      "cloze_answer": "pops up",
+      "accepted_answers": [
+        "pops up"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "'Ping me' = escríbeme un mensaje; 'pop up / come up' = surgir de improviso.",
+      "translation_es": "Con gusto, solo escríbeme si surge cualquier otra cosa más tarde hoy.",
+      "connected_speech": [
+        {
+          "written": "Happy to",
+          "spoken_hint": "ha-pi-da ('to' con flap t débil)",
+          "phenomenon": "weak_form"
+        },
+        {
+          "written": "pops up",
+          "spoken_hint": "pop-sap (s+u ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_normal": "/audio/remote-standups/st-034_normal.mp3",
+      "audio_slow": "/audio/remote-standups/st-034_slow.mp3",
+      "distractors": [
+        "pops out",
+        "shows in",
+        "comes out"
+      ]
+    },
+    {
+      "id": "st-035",
+      "cefr": "C1",
+      "situation_es": "Cierras tu update confirmando qué entregarás antes de desconectarte.",
+      "situation_en": "You wrap up your update stating what you'll ship before logging off.",
+      "text": "My goal is to get the feature flag merged before I sign off for the day.",
+      "cloze_prompt": "My goal is to get the feature flag merged before I ___ for the day.",
+      "cloze_answer": "sign off",
+      "accepted_answers": [
+        "sign off"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Sign off / log off for the day' = desconectarse al terminar la jornada laboral.",
+      "translation_es": "Mi meta es dejar el feature flag mergeado antes de desconectarme por hoy.",
+      "connected_speech": [
+        {
+          "written": "goal is to",
+          "spoken_hint": "gou-liz-ta (l+i y 'to' débil)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "sign off",
+          "spoken_hint": "sai-nof (n+o ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "am_michael",
+      "accent": "en-US",
+      "audio_normal": "/audio/remote-standups/st-035_normal.mp3",
+      "audio_slow": "/audio/remote-standups/st-035_slow.mp3",
+      "distractors": [
+        "sign out",
+        "close off",
+        "turn off"
+      ],
+      "glossary": [
+        {
+          "term": "feature flag",
+          "meaning_es": "interruptor para activar/apagar funciones sin redesplegar"
+        }
+      ]
+    }
+  ],
+  "track": "tech_remote"
+}

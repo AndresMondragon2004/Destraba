@@ -1,0 +1,1168 @@
+{
+  "spec_version": "1.1",
+  "pack_id": "es-en-traps",
+  "title": "Tech & Remote ES→EN Traps",
+  "title_es": "Trampas ES→EN en Trabajo Remoto",
+  "description_es": "35 frases diseñadas específicamente para erradicar los errores clásicos que cometen los hispanohablantes B1–B2 al hablar inglés.",
+  "audience": "tech_remote",
+  "cefr_range": [
+    "B1",
+    "C1"
+  ],
+  "license": "CC-BY-4.0",
+  "author": "Destraba",
+  "cards": [
+    {
+      "id": "tr-001",
+      "cefr": "B1",
+      "situation_es": "Explicas que la decisión depende del presupuesto aprobado para el trimestre.",
+      "situation_en": "You say the plan depends on the approved quarterly budget.",
+      "text": "Our hiring plan depends on the budget we lock in next Monday.",
+      "cloze_prompt": "Our hiring plan ___ the budget we lock in next Monday.",
+      "cloze_answer": "depends on",
+      "accepted_answers": [
+        "depends on"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "SIEMPRE 'depend on' (nunca 'depend of', calco directo de 'depender de').",
+      "translation_es": "Nuestro plan de contratación depende del presupuesto que cerremos el próximo lunes.",
+      "connected_speech": [
+        {
+          "written": "depends on",
+          "spoken_hint": "di-pen-zon (z+o ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "lock in",
+          "spoken_hint": "lo-kin (k+i ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_normal": "/audio/es-en-traps/tr-001_normal.mp3",
+      "audio_slow": "/audio/es-en-traps/tr-001_slow.mp3",
+      "distractors": [
+        "depends of",
+        "depend on",
+        "depends in"
+      ]
+    },
+    {
+      "id": "tr-002",
+      "cefr": "B1",
+      "situation_es": "Le pides a un compañero que te explique cómo funciona el nuevo flujo.",
+      "situation_en": "You ask a teammate to explain the new workflow to you.",
+      "text": "Could you explain the auth flow to me when you have a minute?",
+      "cloze_prompt": "Could you explain the auth flow ___ when you have a minute?",
+      "cloze_answer": "to me",
+      "accepted_answers": [
+        "to me"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "NUNCA digas 'explain me [algo]'; en inglés es 'explain [algo] to me'.",
+      "translation_es": "¿Podrías explicarme el flujo de autenticación cuando tengas un minuto?",
+      "connected_speech": [
+        {
+          "written": "Could you",
+          "spoken_hint": "ku-dju (asimilación)",
+          "phenomenon": "assimilation"
+        },
+        {
+          "written": "have a",
+          "spoken_hint": "ha-va (v+a ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_normal": "/audio/es-en-traps/tr-002_normal.mp3",
+      "audio_slow": "/audio/es-en-traps/tr-002_slow.mp3",
+      "distractors": [
+        "me",
+        "for me",
+        "at me"
+      ]
+    },
+    {
+      "id": "tr-003",
+      "cefr": "B1",
+      "situation_es": "Propones discutir el diseño en la junta de mañana.",
+      "situation_en": "You suggest discussing the API design in tomorrow's meeting.",
+      "text": "Let's discuss the new API contract during tomorrow's architecture sync.",
+      "cloze_prompt": "Let's ___ the new API contract during tomorrow's architecture sync.",
+      "cloze_answer": "discuss",
+      "accepted_answers": [
+        "discuss"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "'Discuss' NO lleva 'about' ('discuss the topic', nunca 'discuss about the topic').",
+      "translation_es": "Discutamos el nuevo contrato de la API durante la junta de arquitectura de mañana.",
+      "connected_speech": [
+        {
+          "written": "discuss the",
+          "spoken_hint": "di-skas-da ('the' débil)",
+          "phenomenon": "weak_form"
+        }
+      ],
+      "voice_id": "am_michael",
+      "accent": "en-US",
+      "audio_normal": "/audio/es-en-traps/tr-003_normal.mp3",
+      "audio_slow": "/audio/es-en-traps/tr-003_slow.mp3",
+      "distractors": [
+        "discuss about",
+        "discuss on",
+        "talk"
+      ]
+    },
+    {
+      "id": "tr-004",
+      "cefr": "B1",
+      "situation_es": "Te preguntan si estás de acuerdo con la propuesta del equipo.",
+      "situation_en": "You express full agreement with a teammate's proposal.",
+      "text": "I completely agree with your approach on keeping state local.",
+      "cloze_prompt": "I completely ___ your approach on keeping state local.",
+      "cloze_answer": "agree with",
+      "accepted_answers": [
+        "agree with"
+      ],
+      "trap_category": "tenses_auxiliaries",
+      "micro_rule_es": "'Agree' es un verbo, NO un adjetivo: di 'I agree with' (NUNCA 'I am agree').",
+      "translation_es": "Estoy completamente de acuerdo con tu enfoque de mantener el estado local.",
+      "connected_speech": [
+        {
+          "written": "agree with",
+          "spoken_hint": "a-gri-with (fluye sin pausa)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "bf_emma",
+      "accent": "en-GB",
+      "audio_normal": "/audio/es-en-traps/tr-004_normal.mp3",
+      "audio_slow": "/audio/es-en-traps/tr-004_slow.mp3",
+      "distractors": [
+        "am agree with",
+        "agree on",
+        "am agree"
+      ]
+    },
+    {
+      "id": "tr-005",
+      "cefr": "B1",
+      "situation_es": "Mencionas que te hace falta más información sobre el error del cliente.",
+      "situation_en": "You mention you need more information to reproduce a bug.",
+      "text": "We need more information before we can reproduce that customer report.",
+      "cloze_prompt": "We need ___ before we can reproduce that customer report.",
+      "cloze_answer": "more information",
+      "accepted_answers": [
+        "more information"
+      ],
+      "trap_category": "false_friends",
+      "micro_rule_es": "'Information', 'feedback' y 'advice' son incontables: NUNCA llevan '-s' ('informations' no existe).",
+      "translation_es": "Necesitamos más información antes de poder reproducir ese reporte del cliente.",
+      "connected_speech": [
+        {
+          "written": "we can",
+          "spoken_hint": "wi-kn ('can' reducido)",
+          "phenomenon": "weak_form"
+        }
+      ],
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_normal": "/audio/es-en-traps/tr-005_normal.mp3",
+      "audio_slow": "/audio/es-en-traps/tr-005_slow.mp3",
+      "distractors": [
+        "more informations",
+        "an information",
+        "many information"
+      ]
+    },
+    {
+      "id": "tr-006",
+      "cefr": "B2",
+      "situation_es": "Agradeces unos consejos muy útiles que te dio tu mentor.",
+      "situation_en": "You thank your mentor for helpful career advice.",
+      "text": "Thanks for giving me such practical advice before my final interview.",
+      "cloze_prompt": "Thanks for giving me such practical ___ before my final interview.",
+      "cloze_answer": "advice",
+      "accepted_answers": [
+        "advice"
+      ],
+      "trap_category": "false_friends",
+      "micro_rule_es": "'Advice' es incontable (di 'some advice' o 'a piece of advice', nunca 'an advice' ni 'advices').",
+      "translation_es": "Gracias por darme consejos tan prácticos antes de mi entrevista final.",
+      "connected_speech": [
+        {
+          "written": "Thanks for",
+          "spoken_hint": "thanks-fer ('for' débil)",
+          "phenomenon": "weak_form"
+        }
+      ],
+      "voice_id": "am_adam",
+      "accent": "en-US",
+      "audio_normal": "/audio/es-en-traps/tr-006_normal.mp3",
+      "audio_slow": "/audio/es-en-traps/tr-006_slow.mp3",
+      "distractors": [
+        "advices",
+        "an advice",
+        "councils"
+      ]
+    },
+    {
+      "id": "tr-007",
+      "cefr": "B2",
+      "situation_es": "Aclaras que actualmente vives en México trabajando para una empresa en EE. UU.",
+      "situation_en": "You tell a recruiter where you are currently based.",
+      "text": "I'm currently based in Mexico, so I overlap almost fully with US hours.",
+      "cloze_prompt": "I'm ___ based in Mexico, so I overlap almost fully with US hours.",
+      "cloze_answer": "currently",
+      "accepted_answers": [
+        "currently"
+      ],
+      "trap_category": "false_friends",
+      "micro_rule_es": "'Actualmente' = 'currently' (NUNCA 'actually', que significa 'de hecho / en realidad').",
+      "translation_es": "Actualmente vivo en México, así que coincido casi por completo con el horario de EE. UU.",
+      "connected_speech": [
+        {
+          "written": "based in",
+          "spoken_hint": "beis-tin (t+i ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_normal": "/audio/es-en-traps/tr-007_normal.mp3",
+      "audio_slow": "/audio/es-en-traps/tr-007_slow.mp3",
+      "distractors": [
+        "actually",
+        "nowadays",
+        "in this moment"
+      ]
+    },
+    {
+      "id": "tr-008",
+      "cefr": "B2",
+      "situation_es": "Dices que te avergonzó olvidar poner el micrófono en silencio.",
+      "situation_en": "You joke about forgetting to mute your mic on a big call.",
+      "text": "I was so embarrassed when I forgot to mute my mic during the all-hands.",
+      "cloze_prompt": "I was so ___ when I forgot to mute my mic during the all-hands.",
+      "cloze_answer": "embarrassed",
+      "accepted_answers": [
+        "embarrassed"
+      ],
+      "trap_category": "false_friends",
+      "micro_rule_es": "'Embarrassed' = avergonzado (NO 'embarazada', que es 'pregnant').",
+      "translation_es": "Me dio muchísima vergüenza cuando olvidé silenciar mi micrófono durante el all-hands.",
+      "connected_speech": [
+        {
+          "written": "forgot to",
+          "spoken_hint": "fa-go-ta (en UK sin 'r', las dos 't' se funden)",
+          "phenomenon": "elision"
+        }
+      ],
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_normal": "/audio/es-en-traps/tr-008_normal.mp3",
+      "audio_slow": "/audio/es-en-traps/tr-008_slow.mp3",
+      "distractors": [
+        "ashamed of",
+        "pregnant",
+        "shameful"
+      ],
+      "glossary": [
+        {
+          "term": "all-hands",
+          "meaning_es": "reunión general con toda la empresa"
+        }
+      ]
+    },
+    {
+      "id": "tr-009",
+      "cefr": "B1",
+      "situation_es": "Dices que estás esperando la aprobación del equipo legal.",
+      "situation_en": "You explain you are waiting for legal approval.",
+      "text": "We're still waiting for legal to sign off on the updated privacy terms.",
+      "cloze_prompt": "We're still ___ legal to sign off on the updated privacy terms.",
+      "cloze_answer": "waiting for",
+      "accepted_answers": [
+        "waiting for"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "Siempre es 'wait for [alguien/algo]' (nunca 'wait legal' sin 'for').",
+      "translation_es": "Todavía estamos esperando a que legal apruebe los términos de privacidad actualizados.",
+      "connected_speech": [
+        {
+          "written": "waiting for",
+          "spoken_hint": "wei-ding-fer ('for' débil)",
+          "phenomenon": "weak_form"
+        },
+        {
+          "written": "sign off on",
+          "spoken_hint": "sai-no-fon (enlace triple)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "am_michael",
+      "accent": "en-US",
+      "audio_normal": "/audio/es-en-traps/tr-009_normal.mp3",
+      "audio_slow": "/audio/es-en-traps/tr-009_slow.mp3",
+      "glossary": [
+        {
+          "term": "sign off",
+          "meaning_es": "dar aprobación final o cerrar jornada"
+        }
+      ]
+    },
+    {
+      "id": "tr-010",
+      "cefr": "B2",
+      "situation_es": "Mencionas que te gustaría hacer una pregunta rápida sobre el requisito.",
+      "situation_en": "You politely ask a quick clarifying question in a meeting.",
+      "text": "Quick question: can I ask you something about the export format?",
+      "cloze_prompt": "Quick question: can I ___ something about the export format?",
+      "cloze_answer": "ask you",
+      "accepted_answers": [
+        "ask you"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "'Ask [persona]' NO lleva 'to' ('ask you', nunca 'ask to you' ni 'make a question').",
+      "translation_es": "Pregunta rápida: ¿puedo preguntarte algo sobre el formato de exportación?",
+      "connected_speech": [
+        {
+          "written": "can I",
+          "spoken_hint": "ke-nai ('can' débil + enlace)",
+          "phenomenon": "weak_form"
+        },
+        {
+          "written": "ask you",
+          "spoken_hint": "as-kyu (k+y ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "bf_emma",
+      "accent": "en-GB",
+      "audio_normal": "/audio/es-en-traps/tr-010_normal.mp3",
+      "audio_slow": "/audio/es-en-traps/tr-010_slow.mp3"
+    },
+    {
+      "id": "tr-011",
+      "cefr": "B2",
+      "situation_es": "Explicas que cometiste un error en la configuración de variables de entorno.",
+      "situation_en": "You admit making a mistake in the environment variables.",
+      "text": "I made a silly mistake in the staging config and already pushed the fix.",
+      "cloze_prompt": "I ___ a silly mistake in the staging config and already pushed the fix.",
+      "cloze_answer": "made",
+      "accepted_answers": [
+        "made"
+      ],
+      "trap_category": "false_friends",
+      "micro_rule_es": "En inglés siempre es 'make a mistake' y 'make a decision' (NUNCA 'do a mistake').",
+      "translation_es": "Cometí un error tonto en la configuración de staging y ya subí la corrección.",
+      "connected_speech": [
+        {
+          "written": "made a",
+          "spoken_hint": "mei-da (d+a ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "pushed the",
+          "spoken_hint": "push-da (elisión de t)",
+          "phenomenon": "elision"
+        }
+      ],
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_normal": "/audio/es-en-traps/tr-011_normal.mp3",
+      "audio_slow": "/audio/es-en-traps/tr-011_slow.mp3",
+      "glossary": [
+        {
+          "term": "staging",
+          "meaning_es": "entorno de pruebas casi idéntico a producción"
+        }
+      ]
+    },
+    {
+      "id": "tr-012",
+      "cefr": "B2",
+      "situation_es": "Comentas que investigaste las cuotas de almacenamiento de Safari antes de elegir IndexedDB.",
+      "situation_en": "You mention you did some research on Safari storage quotas before picking IndexedDB.",
+      "text": "I did some research on Safari storage quotas before choosing IndexedDB.",
+      "cloze_prompt": "I ___ on Safari storage quotas before choosing IndexedDB.",
+      "cloze_answer": "did some research",
+      "accepted_answers": [
+        "did some research"
+      ],
+      "trap_category": "false_friends",
+      "micro_rule_es": "'Do research' (NO 'make a research') y 'research' es incontable (nunca 'researches').",
+      "translation_es": "Investigué un poco sobre las cuotas de almacenamiento de Safari antes de elegir IndexedDB.",
+      "connected_speech": [
+        {
+          "written": "research on",
+          "spoken_hint": "ri-ser-chon (ch+o ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "am_adam",
+      "accent": "en-US",
+      "audio_normal": "/audio/es-en-traps/tr-012_normal.mp3",
+      "audio_slow": "/audio/es-en-traps/tr-012_slow.mp3",
+      "distractors": [
+        "made a research",
+        "did researches",
+        "made research"
+      ]
+    },
+    {
+      "id": "tr-013",
+      "cefr": "B1",
+      "situation_es": "Mencionas que a la gente le encanta lo rápida que es la aplicación offline.",
+      "situation_en": "You say people love how fast the offline app feels.",
+      "text": "People really love how snappy the app feels without a network delay.",
+      "cloze_prompt": "___ how snappy the app feels without a network delay.",
+      "cloze_answer": "People really love",
+      "accepted_answers": [
+        "People really love"
+      ],
+      "trap_category": "tenses_auxiliaries",
+      "micro_rule_es": "'People' SIEMPRE es plural en inglés: 'People love / People are' (NUNCA 'People loves / People is').",
+      "translation_es": "A la gente de verdad le encanta lo ágil que se siente la app sin retraso de red.",
+      "connected_speech": [
+        {
+          "written": "without a",
+          "spoken_hint": "wi-dau-da (flap t + enlace)",
+          "phenomenon": "flap_t"
+        }
+      ],
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_normal": "/audio/es-en-traps/tr-013_normal.mp3",
+      "audio_slow": "/audio/es-en-traps/tr-013_slow.mp3"
+    },
+    {
+      "id": "tr-014",
+      "cefr": "B2",
+      "situation_es": "Dices que te interesa muchísimo aprender más sobre observabilidad y trazabilidad.",
+      "situation_en": "You say you're really interested in learning more about observability and tracing.",
+      "text": "I'm really interested in learning more about observability and tracing.",
+      "cloze_prompt": "I'm really ___ learning more about observability and tracing.",
+      "cloze_answer": "interested in",
+      "accepted_answers": [
+        "interested in"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "'Interested in + -ing' (NO 'interested on' ni 'interested to learn').",
+      "translation_es": "Me interesa muchísimo aprender más sobre observabilidad y trazabilidad.",
+      "connected_speech": [
+        {
+          "written": "interested in",
+          "spoken_hint": "in-tres-ti-din (se cae una sílaba + enlace)",
+          "phenomenon": "elision"
+        }
+      ],
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_normal": "/audio/es-en-traps/tr-014_normal.mp3",
+      "audio_slow": "/audio/es-en-traps/tr-014_slow.mp3",
+      "distractors": [
+        "interested on",
+        "interested to",
+        "interested about"
+      ]
+    },
+    {
+      "id": "tr-015",
+      "cefr": "B2",
+      "situation_es": "Explicas que finalmente lograste compilar el proyecto en Windows.",
+      "situation_en": "You share that you eventually got the build running on Windows.",
+      "text": "It took a few tweaks, and eventually the build passed on Windows too.",
+      "cloze_prompt": "It took a few tweaks, and ___ the build passed on Windows too.",
+      "cloze_answer": "eventually",
+      "accepted_answers": [
+        "eventually"
+      ],
+      "trap_category": "false_friends",
+      "micro_rule_es": "'Eventually' = al final / finalmente tras un proceso (NO 'eventualmente / de vez en cuando', que es 'occasionally').",
+      "translation_es": "Tomó algunos ajustes y al final el build también pasó en Windows.",
+      "connected_speech": [
+        {
+          "written": "took a",
+          "spoken_hint": "tu-ka (k+a ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "passed on",
+          "spoken_hint": "pas-ton (t+o ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "am_michael",
+      "accent": "en-US",
+      "audio_normal": "/audio/es-en-traps/tr-015_normal.mp3",
+      "audio_slow": "/audio/es-en-traps/tr-015_slow.mp3"
+    },
+    {
+      "id": "tr-016",
+      "cefr": "B2",
+      "situation_es": "Sugieres que el equipo pruebe la app en modo avión antes de lanzar.",
+      "situation_en": "You suggest testing the app in airplane mode before launching.",
+      "text": "I suggest testing the whole checkout flow in airplane mode before launch.",
+      "cloze_prompt": "I ___ the whole checkout flow in airplane mode before launch.",
+      "cloze_answer": "suggest testing",
+      "accepted_answers": [
+        "suggest testing"
+      ],
+      "trap_category": "tenses_auxiliaries",
+      "micro_rule_es": "'Suggest' va seguido de verbo-ing o 'that + sujeto' (NUNCA 'suggest to test').",
+      "translation_es": "Sugiero probar todo el flujo de checkout en modo avión antes del lanzamiento.",
+      "connected_speech": [
+        {
+          "written": "in airplane",
+          "spoken_hint": "i-nea-plein (en UK vocal larga sin 'r' + enlace n+a)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "bf_emma",
+      "accent": "en-GB",
+      "audio_normal": "/audio/es-en-traps/tr-016_normal.mp3",
+      "audio_slow": "/audio/es-en-traps/tr-016_slow.mp3",
+      "distractors": [
+        "suggest to test",
+        "recommend to test",
+        "propose to test"
+      ]
+    },
+    {
+      "id": "tr-017",
+      "cefr": "B2",
+      "situation_es": "Dices que todavía te estás acostumbrando a cómo este repo organiza sus tests de integración.",
+      "situation_en": "You mention you're still getting used to how this repo organizes its integration tests.",
+      "text": "I'm still getting used to how this repo organizes its integration tests.",
+      "cloze_prompt": "I'm still ___ how this repo organizes its integration tests.",
+      "cloze_answer": "getting used to",
+      "accepted_answers": [
+        "getting used to"
+      ],
+      "trap_category": "tenses_auxiliaries",
+      "micro_rule_es": "'Get used to' = irse acostumbrando a algo nuevo ('used to' suena 'yus-ta').",
+      "translation_es": "Todavía me estoy acostumbrando a cómo este repo organiza sus tests de integración.",
+      "connected_speech": [
+        {
+          "written": "getting used to",
+          "spoken_hint": "ge-ding-yus-ta (flap t + reducción)",
+          "phenomenon": "reduction"
+        }
+      ],
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_normal": "/audio/es-en-traps/tr-017_normal.mp3",
+      "audio_slow": "/audio/es-en-traps/tr-017_slow.mp3",
+      "distractors": [
+        "getting use to",
+        "accustoming to",
+        "used for"
+      ]
+    },
+    {
+      "id": "tr-018",
+      "cefr": "B2",
+      "situation_es": "Aclaras que el cambio consiste en tres pasos sencillos.",
+      "situation_en": "You summarize that the migration consists of three clean steps.",
+      "text": "The rollout consists of three steps so we can abort safely at any point.",
+      "cloze_prompt": "The rollout ___ three steps so we can abort safely at any point.",
+      "cloze_answer": "consists of",
+      "accepted_answers": [
+        "consists of"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "Siempre es 'consist of' (NO 'consist in', calco del español 'consistir en').",
+      "translation_es": "El despliegue consiste en tres pasos para poder abortar con seguridad en cualquier momento.",
+      "connected_speech": [
+        {
+          "written": "consists of",
+          "spoken_hint": "kn-sists-ov (se mantiene la 's' final ligada a 'of')",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "at any",
+          "spoken_hint": "a-de-ni (flap t)",
+          "phenomenon": "flap_t"
+        }
+      ],
+      "voice_id": "am_adam",
+      "accent": "en-US",
+      "audio_normal": "/audio/es-en-traps/tr-018_normal.mp3",
+      "audio_slow": "/audio/es-en-traps/tr-018_slow.mp3",
+      "distractors": [
+        "consists in",
+        "consists on",
+        "is consisted of"
+      ],
+      "glossary": [
+        {
+          "term": "rollout",
+          "meaning_es": "despliegue progresivo a producción"
+        }
+      ]
+    },
+    {
+      "id": "tr-019",
+      "cefr": "B2",
+      "situation_es": "Explicas que el nuevo formato de respuesta es bastante similar al antiguo, solo más plano.",
+      "situation_en": "You explain the new response format is quite similar to the legacy one, just flatter.",
+      "text": "The new response format is pretty similar to the legacy one, just flatter.",
+      "cloze_prompt": "The new response format is pretty ___ the legacy one, just flatter.",
+      "cloze_answer": "similar to",
+      "accepted_answers": [
+        "similar to"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "Siempre es 'similar to' (y 'different from'), nunca 'similar than' ni 'similar with'.",
+      "translation_es": "El nuevo formato de respuesta es bastante similar al antiguo, solo más plano.",
+      "connected_speech": [
+        {
+          "written": "pretty",
+          "spoken_hint": "pri-di (flap t suave en US)",
+          "phenomenon": "flap_t"
+        },
+        {
+          "written": "similar to",
+          "spoken_hint": "si-mi-ler-ta ('to' débil)",
+          "phenomenon": "weak_form"
+        }
+      ],
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_normal": "/audio/es-en-traps/tr-019_normal.mp3",
+      "audio_slow": "/audio/es-en-traps/tr-019_slow.mp3",
+      "distractors": [
+        "similar than",
+        "similar with",
+        "similar of"
+      ]
+    },
+    {
+      "id": "tr-020",
+      "cefr": "B2",
+      "situation_es": "Confirmas que pueden dar soporte a Safari en iOS siempre que el audio esté en MP3.",
+      "situation_en": "You confirm your team can support Safari on iOS as long as audio is encoded as MP3.",
+      "text": "We can definitely support Safari on iOS as long as we encode audio as MP3.",
+      "cloze_prompt": "We can definitely ___ Safari on iOS as long as we encode audio as MP3.",
+      "cloze_answer": "support",
+      "accepted_answers": [
+        "support"
+      ],
+      "trap_category": "false_friends",
+      "micro_rule_es": "'Support' = dar soporte/apoyar (para 'soportar/aguantar algo molesto' se usa 'put up with / stand').",
+      "translation_es": "Definitivamente podemos dar soporte a Safari en iOS siempre y cuando codifiquemos el audio en MP3.",
+      "connected_speech": [
+        {
+          "written": "as long as",
+          "spoken_hint": "az-lon-gaz (enlace continuo)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_normal": "/audio/es-en-traps/tr-020_normal.mp3",
+      "audio_slow": "/audio/es-en-traps/tr-020_slow.mp3",
+      "distractors": [
+        "stand",
+        "bear",
+        "hold"
+      ]
+    },
+    {
+      "id": "tr-021",
+      "cefr": "B1",
+      "situation_es": "Confirmas que la explicación de tu colega sobre los reintentos de la cola tiene todo el sentido.",
+      "situation_en": "You confirm your teammate's explanation of queue retries makes total sense.",
+      "text": "Yeah, that makes total sense now that I see how the queue retries work.",
+      "cloze_prompt": "Yeah, that ___ now that I see how the queue retries work.",
+      "cloze_answer": "makes total sense",
+      "accepted_answers": [
+        "makes total sense"
+      ],
+      "trap_category": "false_friends",
+      "micro_rule_es": "En inglés siempre es 'make sense' (NO 'have sense', calco de 'tener sentido').",
+      "translation_es": "Sí, eso tiene todo el sentido ahora que veo cómo funcionan los reintentos de la cola.",
+      "connected_speech": [
+        {
+          "written": "now that I",
+          "spoken_hint": "nau-da-dai (flap t + enlace)",
+          "phenomenon": "flap_t"
+        }
+      ],
+      "voice_id": "am_michael",
+      "accent": "en-US",
+      "audio_normal": "/audio/es-en-traps/tr-021_normal.mp3",
+      "audio_slow": "/audio/es-en-traps/tr-021_slow.mp3",
+      "distractors": [
+        "has total sense",
+        "does total sense",
+        "is total sense"
+      ]
+    },
+    {
+      "id": "tr-022",
+      "cefr": "B2",
+      "situation_es": "Explicas que no puedes asistir a la demo porque tienes un vuelo.",
+      "situation_en": "You explain you can't make it to Friday's demo.",
+      "text": "I won't be able to attend Friday's demo, so I recorded a two-minute Loom.",
+      "cloze_prompt": "I won't be able to ___ Friday's demo, so I recorded a two-minute Loom.",
+      "cloze_answer": "attend",
+      "accepted_answers": [
+        "attend"
+      ],
+      "trap_category": "false_friends",
+      "micro_rule_es": "'Attend' = asistir a un evento/reunión SIN 'to' ('attend the demo', nunca 'assist to the demo').",
+      "translation_es": "No podré asistir a la demo del viernes, así que grabé un Loom de dos minutos.",
+      "connected_speech": [
+        {
+          "written": "be able to",
+          "spoken_hint": "bi-yei-bl-ta ('to' débil)",
+          "phenomenon": "weak_form"
+        },
+        {
+          "written": "recorded a",
+          "spoken_hint": "ri-ko-di-da (sin 'r' en UK + enlace d+a)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "bf_emma",
+      "accent": "en-GB",
+      "audio_normal": "/audio/es-en-traps/tr-022_normal.mp3",
+      "audio_slow": "/audio/es-en-traps/tr-022_slow.mp3",
+      "distractors": [
+        "assist",
+        "assist to",
+        "attend to"
+      ],
+      "glossary": [
+        {
+          "term": "Loom",
+          "meaning_es": "video corto grabado de pantalla para explicar algo asíncrono"
+        }
+      ]
+    },
+    {
+      "id": "tr-023",
+      "cefr": "B2",
+      "situation_es": "Hablas de un colega que te ayudó a resolver un bug de CSS.",
+      "situation_en": "You thank a teammate who helped you fix a layout bug.",
+      "text": "Elena helped me track down that sticky header glitch on Safari.",
+      "cloze_prompt": "Elena ___ that sticky header glitch on Safari.",
+      "cloze_answer": "helped me track down",
+      "accepted_answers": [
+        "helped me track down",
+        "helped me to track down"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Help someone [verbo]' suena más fluido sin 'to'; 'track down' = rastrear hasta encontrar.",
+      "translation_es": "Elena me ayudó a rastrear ese fallo del header fijo en Safari.",
+      "connected_speech": [
+        {
+          "written": "helped me",
+          "spoken_hint": "help-mi (la 't' de helped se cae)",
+          "phenomenon": "elision"
+        }
+      ],
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_normal": "/audio/es-en-traps/tr-023_normal.mp3",
+      "audio_slow": "/audio/es-en-traps/tr-023_slow.mp3"
+    },
+    {
+      "id": "tr-024",
+      "cefr": "B2",
+      "situation_es": "Aclaras que llegaste a la oficina justo a tiempo para la demo.",
+      "situation_en": "You mention arriving at the client office on time.",
+      "text": "We arrived at the client's office ten minutes early and tested the projector.",
+      "cloze_prompt": "We ___ the client's office ten minutes early and tested the projector.",
+      "cloze_answer": "arrived at",
+      "accepted_answers": [
+        "arrived at"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "Siempre es 'arrive at [lugar]' o 'arrive in [ciudad/país]' (NUNCA 'arrive to').",
+      "translation_es": "Llegamos a la oficina del cliente diez minutos antes y probamos el proyector.",
+      "connected_speech": [
+        {
+          "written": "arrived at",
+          "spoken_hint": "a-raiv-dat (d+a ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "am_adam",
+      "accent": "en-US",
+      "audio_normal": "/audio/es-en-traps/tr-024_normal.mp3",
+      "audio_slow": "/audio/es-en-traps/tr-024_slow.mp3"
+    },
+    {
+      "id": "tr-025",
+      "cefr": "B2",
+      "situation_es": "Explicas que necesitas pensar en esa propuesta antes de comprometerte.",
+      "situation_en": "You say you'll think about the offer over the weekend.",
+      "text": "Let me think about it over the weekend and get back to you on Monday.",
+      "cloze_prompt": "Let me ___ over the weekend and get back to you on Monday.",
+      "cloze_answer": "think about it",
+      "accepted_answers": [
+        "think about it"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "'Think about' (NO 'think in', calco de 'pensar en'); 'get back to you' = responderte luego.",
+      "translation_es": "Déjame pensarlo el fin de semana y te respondo el lunes.",
+      "connected_speech": [
+        {
+          "written": "Let me",
+          "spoken_hint": "le-mi (reducción rápida)",
+          "phenomenon": "reduction"
+        },
+        {
+          "written": "about it",
+          "spoken_hint": "a-bau-dit (flap t)",
+          "phenomenon": "flap_t"
+        },
+        {
+          "written": "get back to you",
+          "spoken_hint": "ge-bak-ta-yu (t suavizada + 'to' débil)",
+          "phenomenon": "weak_form"
+        }
+      ],
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_normal": "/audio/es-en-traps/tr-025_normal.mp3",
+      "audio_slow": "/audio/es-en-traps/tr-025_slow.mp3"
+    },
+    {
+      "id": "tr-026",
+      "cefr": "B2",
+      "situation_es": "Dices que te cuesta mucho entender acentos muy rápidos al teléfono.",
+      "situation_en": "You admit it's hard to catch fast speech on noisy calls.",
+      "text": "I sometimes have a hard time catching fast speakers when the line is noisy.",
+      "cloze_prompt": "I sometimes ___ catching fast speakers when the line is noisy.",
+      "cloze_answer": "have a hard time",
+      "accepted_answers": [
+        "have a hard time"
+      ],
+      "trap_category": "tenses_auxiliaries",
+      "micro_rule_es": "'Have a hard time + verbo-ing' = costarle trabajo hacer algo (evita el calco 'it costs me work').",
+      "translation_es": "A veces me cuesta trabajo captar a quienes hablan rápido cuando la línea tiene ruido.",
+      "connected_speech": [
+        {
+          "written": "have a",
+          "spoken_hint": "ha-va (v+a ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "hard time",
+          "spoken_hint": "hah-taim (en UK sin 'r' + d se funde con t)",
+          "phenomenon": "elision"
+        }
+      ],
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_normal": "/audio/es-en-traps/tr-026_normal.mp3",
+      "audio_slow": "/audio/es-en-traps/tr-026_slow.mp3",
+      "distractors": [
+        "cost me work",
+        "have difficult",
+        "make hard time"
+      ]
+    },
+    {
+      "id": "tr-027",
+      "cefr": "C1",
+      "situation_es": "Aclaras que no vas a fingir que este prototipo ya está listo para tráfico de producción.",
+      "situation_en": "You clarify that you aren't going to pretend this prototype is ready for production traffic.",
+      "text": "I'm not going to pretend this prototype is ready for production traffic yet.",
+      "cloze_prompt": "I'm not going to ___ this prototype is ready for production traffic yet.",
+      "cloze_answer": "pretend",
+      "accepted_answers": [
+        "pretend"
+      ],
+      "trap_category": "false_friends",
+      "micro_rule_es": "'Pretend' = fingir (NO 'pretender/intentar', que es 'intend / try / aim').",
+      "translation_es": "No voy a fingir que este prototipo ya está listo para tráfico de producción.",
+      "connected_speech": [
+        {
+          "written": "going to",
+          "spoken_hint": "go-na (reducción natural)",
+          "phenomenon": "reduction"
+        }
+      ],
+      "voice_id": "am_michael",
+      "accent": "en-US",
+      "audio_normal": "/audio/es-en-traps/tr-027_normal.mp3",
+      "audio_slow": "/audio/es-en-traps/tr-027_slow.mp3",
+      "distractors": [
+        "intend",
+        "attempt",
+        "aim"
+      ]
+    },
+    {
+      "id": "tr-028",
+      "cefr": "B2",
+      "situation_es": "Comentas que pasaste la mayor parte del sábado probando modelos locales de texto a voz.",
+      "situation_en": "You mention spending most of Saturday experimenting with local text-to-speech models.",
+      "text": "I spent most of Saturday experimenting with local text-to-speech models.",
+      "cloze_prompt": "I ___ Saturday experimenting with local text-to-speech models.",
+      "cloze_answer": "spent most of",
+      "accepted_answers": [
+        "spent most of"
+      ],
+      "trap_category": "tenses_auxiliaries",
+      "micro_rule_es": "Para 'pasar tiempo' usa 'spend time + -ing' (NO 'pass time' ni 'spend time to experiment').",
+      "translation_es": "Pasé la mayor parte del sábado experimentando con modelos locales de texto a voz.",
+      "connected_speech": [
+        {
+          "written": "most of",
+          "spoken_hint": "mous-tov (t+o ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "bf_emma",
+      "accent": "en-GB",
+      "audio_normal": "/audio/es-en-traps/tr-028_normal.mp3",
+      "audio_slow": "/audio/es-en-traps/tr-028_slow.mp3",
+      "distractors": [
+        "passed most of",
+        "wasted most of",
+        "took most of"
+      ]
+    },
+    {
+      "id": "tr-029",
+      "cefr": "B1",
+      "situation_es": "Avisas que estás escuchando la grabación ahora mismo para captar el mensaje de error exacto.",
+      "situation_en": "You mention listening to the recording right now to catch the exact error message.",
+      "text": "I'm listening to the recording right now to catch the exact error message.",
+      "cloze_prompt": "I'm ___ the recording right now to catch the exact error message.",
+      "cloze_answer": "listening to",
+      "accepted_answers": [
+        "listening to"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "'Listen' SIEMPRE lleva 'to' antes del objeto ('listening to the recording', nunca 'listening the recording').",
+      "translation_es": "Estoy escuchando la grabación ahorita mismo para captar el mensaje de error exacto.",
+      "connected_speech": [
+        {
+          "written": "listening to",
+          "spoken_hint": "li-sning-ta ('to' débil)",
+          "phenomenon": "weak_form"
+        },
+        {
+          "written": "right now",
+          "spoken_hint": "rai-nau (elisión de t)",
+          "phenomenon": "elision"
+        }
+      ],
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_normal": "/audio/es-en-traps/tr-029_normal.mp3",
+      "audio_slow": "/audio/es-en-traps/tr-029_slow.mp3",
+      "distractors": [
+        "listening",
+        "hearing to",
+        "listening at"
+      ]
+    },
+    {
+      "id": "tr-030",
+      "cefr": "B2",
+      "situation_es": "Cuentas que dejaste olvidado el cargador de tu laptop en casa y hoy usas uno prestado.",
+      "situation_en": "You mention you left your laptop charger at home so you're borrowing a spare today.",
+      "text": "I left my laptop charger at home, so I'm borrowing a spare one today.",
+      "cloze_prompt": "I ___ my laptop charger at home, so I'm borrowing a spare one today.",
+      "cloze_answer": "left",
+      "accepted_answers": [
+        "left"
+      ],
+      "trap_category": "false_friends",
+      "micro_rule_es": "Cuando mencionas EL LUGAR donde olvidaste algo usa 'leave' ('left it at home', NO 'forgot it at home').",
+      "translation_es": "Dejé olvidado el cargador de mi laptop en casa, así que hoy estoy usando uno prestado.",
+      "connected_speech": [
+        {
+          "written": "at home",
+          "spoken_hint": "at-houm (rápido y ligado)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "am_adam",
+      "accent": "en-US",
+      "audio_normal": "/audio/es-en-traps/tr-030_normal.mp3",
+      "audio_slow": "/audio/es-en-traps/tr-030_slow.mp3",
+      "distractors": [
+        "forgot",
+        "lost",
+        "missed"
+      ]
+    },
+    {
+      "id": "tr-031",
+      "cefr": "B2",
+      "situation_es": "Preguntas a un colega si puede prestarte un cable USB-C.",
+      "situation_en": "You ask a teammate to lend you a USB-C adapter.",
+      "text": "Hey, could you lend me your USB-C adapter for five minutes?",
+      "cloze_prompt": "Hey, could you ___ your USB-C adapter for five minutes?",
+      "cloze_answer": "lend me",
+      "accepted_answers": [
+        "lend me"
+      ],
+      "trap_category": "false_friends",
+      "micro_rule_es": "'Lend' = prestar (dar temporalmente); 'borrow' = pedir prestado (recibir). Nunca digas 'borrow me'.",
+      "translation_es": "Oye, ¿podrías prestarme tu adaptador USB-C por cinco minutos?",
+      "connected_speech": [
+        {
+          "written": "could you",
+          "spoken_hint": "ku-dju (asimilación)",
+          "phenomenon": "assimilation"
+        },
+        {
+          "written": "lend me",
+          "spoken_hint": "len-mi (la 'd' desaparece ante 'm')",
+          "phenomenon": "elision"
+        }
+      ],
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_normal": "/audio/es-en-traps/tr-031_normal.mp3",
+      "audio_slow": "/audio/es-en-traps/tr-031_slow.mp3"
+    },
+    {
+      "id": "tr-032",
+      "cefr": "B2",
+      "situation_es": "Te despides diciendo que esperas con ganas volver a hablar la próxima semana.",
+      "situation_en": "You wrap up a meeting saying you look forward to next week's demo.",
+      "text": "I'm really looking forward to seeing how the beta performs next week.",
+      "cloze_prompt": "I'm really ___ seeing how the beta performs next week.",
+      "cloze_answer": "looking forward to",
+      "accepted_answers": [
+        "looking forward to"
+      ],
+      "trap_category": "tenses_auxiliaries",
+      "micro_rule_es": "'Look forward to' SIEMPRE va con verbo-ing ('looking forward to seeing', nunca 'to see').",
+      "translation_es": "Tengo muchas ganas de ver cómo se comporta la beta la próxima semana.",
+      "connected_speech": [
+        {
+          "written": "forward to",
+          "spoken_hint": "fo-wud-ta (en UK sin 'r' + 'to' átono)",
+          "phenomenon": "weak_form"
+        },
+        {
+          "written": "next week",
+          "spoken_hint": "neks-wik (la 't' se omite)",
+          "phenomenon": "elision"
+        }
+      ],
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_normal": "/audio/es-en-traps/tr-032_normal.mp3",
+      "audio_slow": "/audio/es-en-traps/tr-032_slow.mp3",
+      "distractors": [
+        "waiting to",
+        "looking ahead",
+        "hoping to"
+      ]
+    },
+    {
+      "id": "tr-033",
+      "cefr": "C1",
+      "situation_es": "Aclaración: aunque el cambio fue pequeño, evitó muchos tickets de soporte.",
+      "situation_en": "You note that despite the small size of the fix, it saved a lot of support load.",
+      "text": "Despite being a ten-line fix, it cut our support tickets in half.",
+      "cloze_prompt": "___ being a ten-line fix, it cut our support tickets in half.",
+      "cloze_answer": "Despite",
+      "accepted_answers": [
+        "Despite"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "'Despite' NUNCA lleva 'of' ('Despite being...', nunca 'Despite of'). Solo 'In spite of' lleva 'of'.",
+      "translation_es": "A pesar de ser un arreglo de diez líneas, redujo a la mitad nuestros tickets de soporte.",
+      "connected_speech": [
+        {
+          "written": "being a",
+          "spoken_hint": "bi-in-ga (enlace fluido)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "cut our",
+          "spoken_hint": "ka-dau-er (flap t)",
+          "phenomenon": "flap_t"
+        }
+      ],
+      "voice_id": "am_michael",
+      "accent": "en-US",
+      "audio_normal": "/audio/es-en-traps/tr-033_normal.mp3",
+      "audio_slow": "/audio/es-en-traps/tr-033_slow.mp3",
+      "distractors": [
+        "Despite of",
+        "Although of",
+        "In spite"
+      ]
+    },
+    {
+      "id": "tr-034",
+      "cefr": "B2",
+      "situation_es": "Cuentas que todos en la llamada parecieron bastante contentos con la dirección del proyecto.",
+      "situation_en": "You share that everyone on the call seemed pretty happy with the direction you're taking.",
+      "text": "Everyone on the call seemed pretty happy with the direction we're taking.",
+      "cloze_prompt": "Everyone on the call seemed pretty ___ the direction we're taking.",
+      "cloze_answer": "happy with",
+      "accepted_answers": [
+        "happy with"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "'Happy with [resultado/cosa]' y 'Everyone' siempre va con verbo en singular ('seemed / is').",
+      "translation_es": "Todos en la llamada parecieron bastante contentos con la dirección que estamos tomando.",
+      "connected_speech": [
+        {
+          "written": "on the",
+          "spoken_hint": "on-da ('the' débil)",
+          "phenomenon": "weak_form"
+        }
+      ],
+      "voice_id": "bf_emma",
+      "accent": "en-GB",
+      "audio_normal": "/audio/es-en-traps/tr-034_normal.mp3",
+      "audio_slow": "/audio/es-en-traps/tr-034_slow.mp3",
+      "distractors": [
+        "happy of",
+        "happy for",
+        "happy in"
+      ]
+    },
+    {
+      "id": "tr-035",
+      "cefr": "B2",
+      "situation_es": "Mencionas que lograste entregar el proyecto a tiempo pese a los cambios.",
+      "situation_en": "You confirm you succeeded in delivering the feature before launch.",
+      "text": "Even with the last-minute spec changes, we managed to ship on time.",
+      "cloze_prompt": "Even with the last-minute spec changes, we ___ ship on time.",
+      "cloze_answer": "managed to",
+      "accepted_answers": [
+        "managed to"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "'Manage to' = lograr hacer algo difícil (más natural que 'achieve to', que es incorrecto).",
+      "translation_es": "Incluso con los cambios de especificación de último minuto, logramos lanzar a tiempo.",
+      "connected_speech": [
+        {
+          "written": "last-minute",
+          "spoken_hint": "las-mi-nit (elisión de t)",
+          "phenomenon": "elision"
+        },
+        {
+          "written": "managed to",
+          "spoken_hint": "ma-nij-ta ('to' débil)",
+          "phenomenon": "weak_form"
+        }
+      ],
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_normal": "/audio/es-en-traps/tr-035_normal.mp3",
+      "audio_slow": "/audio/es-en-traps/tr-035_slow.mp3"
+    }
+  ],
+  "track": "tech_remote"
+}

@@ -1,0 +1,878 @@
+{
+  "spec_version": "1.1",
+  "pack_id": "es-en-traps-cotidiano",
+  "title": "Universal Spanish → English Traps (Everyday)",
+  "title_es": "Calcos Universales ES→EN (Sin Jerga Tech)",
+  "description_es": "25 frases de la vida diaria para eliminar de raíz los errores clásicos del español al inglés sin vocabulario técnico.",
+  "audience": "general",
+  "track": "everyday",
+  "cefr_range": [
+    "A2",
+    "B1"
+  ],
+  "license": "CC-BY-4.0",
+  "author": "Destraba",
+  "cards": [
+    {
+      "id": "tc-001",
+      "cefr": "A2",
+      "situation_es": "Dices que si van a la playa mañana depende del clima.",
+      "situation_en": "You say whether you go to the beach tomorrow depends on the weather.",
+      "text": "Going to the beach tomorrow totally depends on the weather.",
+      "cloze_prompt": "Going to the beach tomorrow totally ___ the weather.",
+      "cloze_answer": "depends on",
+      "accepted_answers": [
+        "depends on"
+      ],
+      "distractors": [
+        "depends of",
+        "depend on",
+        "depends in"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "SIEMPRE 'depend on' (NUNCA 'depend of').",
+      "translation_es": "Ir a la playa mañana depende totalmente del clima.",
+      "connected_speech": [
+        {
+          "written": "Going to",
+          "spoken_hint": "go-na / gou-ing-ta",
+          "phenomenon": "reduction"
+        },
+        {
+          "written": "depends on",
+          "spoken_hint": "di-pen-zon (z+o ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_normal": "/audio/es-en-traps-cotidiano/tc-001_normal.mp3",
+      "audio_slow": "/audio/es-en-traps-cotidiano/tc-001_slow.mp3"
+    },
+    {
+      "id": "tc-002",
+      "cefr": "A2",
+      "situation_es": "Le dices a tu amigo que estás de acuerdo con elegir el restaurante mexicano.",
+      "situation_en": "You agree with your friend about picking the Mexican restaurant.",
+      "text": "I agree with you; the tacos at that place are unbeatable.",
+      "cloze_prompt": "___ with you; the tacos at that place are unbeatable.",
+      "cloze_answer": "I agree",
+      "accepted_answers": [
+        "I agree"
+      ],
+      "distractors": [
+        "I am agree",
+        "I'm agree",
+        "I have agree"
+      ],
+      "glossary": [
+        {
+          "term": "unbeatable",
+          "meaning_es": "insuperables / los mejores"
+        }
+      ],
+      "trap_category": "tenses_auxiliaries",
+      "micro_rule_es": "Nunca uses 'be' con 'agree': di siempre 'I agree' / 'I don't agree'.",
+      "translation_es": "Estoy de acuerdo contigo; los tacos de ese lugar son insuperables.",
+      "connected_speech": [
+        {
+          "written": "agree with",
+          "spoken_hint": "a-gri-with (fluye junto)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "am_michael",
+      "accent": "en-US",
+      "audio_normal": "/audio/es-en-traps-cotidiano/tc-002_normal.mp3",
+      "audio_slow": "/audio/es-en-traps-cotidiano/tc-002_slow.mp3"
+    },
+    {
+      "id": "tc-003",
+      "cefr": "A2",
+      "situation_es": "Le pides a una amiga que te explique cómo llegar a su casa.",
+      "situation_en": "You ask a friend to explain how to get to her place.",
+      "text": "Could you explain the directions to me again? I got a bit lost.",
+      "cloze_prompt": "Could you explain the directions ___ again? I got a bit lost.",
+      "cloze_answer": "to me",
+      "accepted_answers": [
+        "to me"
+      ],
+      "distractors": [
+        "me",
+        "for me",
+        "at me"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "Siempre es 'explain [algo] to [persona]' (NUNCA 'explain me').",
+      "translation_es": "¿Podrías explicarme las indicaciones otra vez? Me perdí un poco.",
+      "connected_speech": [
+        {
+          "written": "Could you",
+          "spoken_hint": "ku-dju (d + y se mezclan)",
+          "phenomenon": "assimilation"
+        },
+        {
+          "written": "got a",
+          "spoken_hint": "ga-da (flap t)",
+          "phenomenon": "flap_t"
+        }
+      ],
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_normal": "/audio/es-en-traps-cotidiano/tc-003_normal.mp3",
+      "audio_slow": "/audio/es-en-traps-cotidiano/tc-003_slow.mp3"
+    },
+    {
+      "id": "tc-004",
+      "cefr": "A2",
+      "situation_es": "Dices que actualmente estás viviendo cerca de la universidad.",
+      "situation_en": "You say you are currently living near the university.",
+      "text": "I'm currently living near the university with two roommates.",
+      "cloze_prompt": "I'm ___ living near the university with two roommates.",
+      "cloze_answer": "currently",
+      "accepted_answers": [
+        "currently"
+      ],
+      "distractors": [
+        "actually",
+        "nowadays",
+        "realistically"
+      ],
+      "trap_category": "false_friends",
+      "micro_rule_es": "'Actualmente' = 'currently' (NUNCA 'actually', que significa 'de hecho / en realidad').",
+      "translation_es": "Actualmente vivo cerca de la universidad con dos compañeros de piso.",
+      "connected_speech": [
+        {
+          "written": "near the",
+          "spoken_hint": "nia-da (sin 'r' final en UK + 'the' débil)",
+          "phenomenon": "weak_form"
+        }
+      ],
+      "voice_id": "bf_emma",
+      "accent": "en-GB",
+      "audio_normal": "/audio/es-en-traps-cotidiano/tc-004_normal.mp3",
+      "audio_slow": "/audio/es-en-traps-cotidiano/tc-004_slow.mp3"
+    },
+    {
+      "id": "tc-005",
+      "cefr": "A2",
+      "situation_es": "Mencionas que llevas viviendo en esta ciudad cinco años.",
+      "situation_en": "You mention how long you've lived in your current city.",
+      "text": "I've lived in this city for five years and I still discover new spots.",
+      "cloze_prompt": "I've lived in this city ___ five years and I still discover new spots.",
+      "cloze_answer": "for",
+      "accepted_answers": [
+        "for"
+      ],
+      "distractors": [
+        "since",
+        "during",
+        "from"
+      ],
+      "trap_category": "tenses_auxiliaries",
+      "micro_rule_es": "'For' va con duraciones ('for five years'); 'since' va con fechas o puntos de inicio ('since 2021').",
+      "translation_es": "Llevo cinco años viviendo en esta ciudad y todavía descubro lugares nuevos.",
+      "connected_speech": [
+        {
+          "written": "lived in",
+          "spoken_hint": "liv-din (d+i ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "for five",
+          "spoken_hint": "fer-faiv ('for' débil)",
+          "phenomenon": "weak_form"
+        }
+      ],
+      "voice_id": "am_adam",
+      "accent": "en-US",
+      "audio_normal": "/audio/es-en-traps-cotidiano/tc-005_normal.mp3",
+      "audio_slow": "/audio/es-en-traps-cotidiano/tc-005_slow.mp3"
+    },
+    {
+      "id": "tc-006",
+      "cefr": "A2",
+      "situation_es": "Dices que te mudaste en 2022 y desde entonces trabajas desde casa.",
+      "situation_en": "You say you've been working from home since 2022.",
+      "text": "I've been working from home since twenty twenty-two.",
+      "cloze_prompt": "I've been working from home ___ twenty twenty-two.",
+      "cloze_answer": "since",
+      "accepted_answers": [
+        "since"
+      ],
+      "distractors": [
+        "for",
+        "from",
+        "ago"
+      ],
+      "trap_category": "tenses_auxiliaries",
+      "micro_rule_es": "Usa 'since' + año/fecha exacta ('since 2022', 'since Monday'); nunca 'from 2022' con Present Perfect.",
+      "translation_es": "Llevo trabajando desde casa desde el 2022.",
+      "connected_speech": [
+        {
+          "written": "I've been",
+          "spoken_hint": "aiv-bin (rápido y átono)",
+          "phenomenon": "weak_form"
+        }
+      ],
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_normal": "/audio/es-en-traps-cotidiano/tc-006_normal.mp3",
+      "audio_slow": "/audio/es-en-traps-cotidiano/tc-006_slow.mp3"
+    },
+    {
+      "id": "tc-007",
+      "cefr": "A2",
+      "situation_es": "Dices que tienes hambre porque todavía no has desayunado.",
+      "situation_en": "You say you're starving because you skipped breakfast.",
+      "text": "I'm really hungry because I haven't had breakfast yet.",
+      "cloze_prompt": "___ really hungry because I haven't had breakfast yet.",
+      "cloze_answer": "I'm",
+      "accepted_answers": [
+        "I'm",
+        "I am"
+      ],
+      "distractors": [
+        "I have",
+        "I got",
+        "I feel of"
+      ],
+      "trap_category": "tenses_auxiliaries",
+      "micro_rule_es": "En inglés dices 'I'm hungry / thirsty / sleepy / cold' con 'be' (NUNCA 'I have hungry').",
+      "translation_es": "Tengo muchísima hambre porque todavía no he desayunado.",
+      "connected_speech": [
+        {
+          "written": "haven't had",
+          "spoken_hint": "ha-vn-had (la 't' final se elide)",
+          "phenomenon": "elision"
+        }
+      ],
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_normal": "/audio/es-en-traps-cotidiano/tc-007_normal.mp3",
+      "audio_slow": "/audio/es-en-traps-cotidiano/tc-007_slow.mp3"
+    },
+    {
+      "id": "tc-008",
+      "cefr": "A2",
+      "situation_es": "Comentas que cometiste un error al reservar la fecha del tren.",
+      "situation_en": "You admit you made a mistake when booking the train date.",
+      "text": "Oops, I made a mistake and booked the train for Sunday instead.",
+      "cloze_prompt": "Oops, I ___ a mistake and booked the train for Sunday instead.",
+      "cloze_answer": "made",
+      "accepted_answers": [
+        "made"
+      ],
+      "distractors": [
+        "did",
+        "committed",
+        "had"
+      ],
+      "trap_category": "false_friends",
+      "micro_rule_es": "Siempre es 'make a mistake' y 'make a decision' (NUNCA 'do a mistake').",
+      "translation_es": "Ups, cometí un error y reservé el tren para el domingo en lugar del sábado.",
+      "connected_speech": [
+        {
+          "written": "made a",
+          "spoken_hint": "mei-da (d+a ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "for Sunday",
+          "spoken_hint": "fer-san-dei ('for' átono)",
+          "phenomenon": "weak_form"
+        }
+      ],
+      "voice_id": "am_michael",
+      "accent": "en-US",
+      "audio_normal": "/audio/es-en-traps-cotidiano/tc-008_normal.mp3",
+      "audio_slow": "/audio/es-en-traps-cotidiano/tc-008_slow.mp3"
+    },
+    {
+      "id": "tc-009",
+      "cefr": "A2",
+      "situation_es": "Dices que te toca lavar los platos esta noche.",
+      "situation_en": "You say it's your turn to do the dishes tonight.",
+      "text": "Don't worry about the kitchen; I'll do the dishes tonight.",
+      "cloze_prompt": "Don't worry about the kitchen; I'll ___ the dishes tonight.",
+      "cloze_answer": "do",
+      "accepted_answers": [
+        "do"
+      ],
+      "distractors": [
+        "make",
+        "create",
+        "fix"
+      ],
+      "trap_category": "false_friends",
+      "micro_rule_es": "Para tareas domésticas usa 'do': 'do the dishes / do the laundry / do the homework' (NO 'make').",
+      "translation_es": "No te preocupes por la cocina; yo lavo los platos esta noche.",
+      "connected_speech": [
+        {
+          "written": "Don't worry",
+          "spoken_hint": "doun-wo-ri (elisión de 't')",
+          "phenomenon": "elision"
+        }
+      ],
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_normal": "/audio/es-en-traps-cotidiano/tc-009_normal.mp3",
+      "audio_slow": "/audio/es-en-traps-cotidiano/tc-009_slow.mp3"
+    },
+    {
+      "id": "tc-010",
+      "cefr": "A2",
+      "situation_es": "Dices que la gente de esa ciudad es súper amable.",
+      "situation_en": "You comment that people in that town are super friendly.",
+      "text": "People in this neighborhood are always so friendly and helpful.",
+      "cloze_prompt": "People in this neighborhood ___ always so friendly and helpful.",
+      "cloze_answer": "are",
+      "accepted_answers": [
+        "are"
+      ],
+      "distractors": [
+        "is",
+        "be",
+        "has"
+      ],
+      "trap_category": "tenses_auxiliaries",
+      "micro_rule_es": "'People' SIEMPRE es plural en inglés: 'People are / People love' (NUNCA 'People is').",
+      "translation_es": "La gente en este barrio siempre es súper amable y servicial.",
+      "connected_speech": [
+        {
+          "written": "People in",
+          "spoken_hint": "pi-pl-in (l+i ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "bf_emma",
+      "accent": "en-GB",
+      "audio_normal": "/audio/es-en-traps-cotidiano/tc-010_normal.mp3",
+      "audio_slow": "/audio/es-en-traps-cotidiano/tc-010_slow.mp3"
+    },
+    {
+      "id": "tc-011",
+      "cefr": "A2",
+      "situation_es": "Le pides a tu primo que te preste su cargador un momento.",
+      "situation_en": "You ask your cousin if you can borrow his charger.",
+      "text": "Hey, can I borrow your phone charger for ten minutes?",
+      "cloze_prompt": "Hey, can I ___ your phone charger for ten minutes?",
+      "cloze_answer": "borrow",
+      "accepted_answers": [
+        "borrow"
+      ],
+      "distractors": [
+        "lend",
+        "loan",
+        "rent"
+      ],
+      "trap_category": "false_friends",
+      "micro_rule_es": "'Borrow' = pedir prestado (recibes); 'lend' = prestar (das). Di 'Can I borrow...?' o 'Could you lend me...?'.",
+      "translation_es": "Oye, ¿me prestas tu cargador de celular diez minutos?",
+      "connected_speech": [
+        {
+          "written": "can I",
+          "spoken_hint": "ke-nai ('can' débil + enlace)",
+          "phenomenon": "weak_form"
+        }
+      ],
+      "voice_id": "am_adam",
+      "accent": "en-US",
+      "audio_normal": "/audio/es-en-traps-cotidiano/tc-011_normal.mp3",
+      "audio_slow": "/audio/es-en-traps-cotidiano/tc-011_slow.mp3"
+    },
+    {
+      "id": "tc-012",
+      "cefr": "A2",
+      "situation_es": "Cuentas que tu amiga se casó con un chef italiano el año pasado.",
+      "situation_en": "You mention your friend is married to an Italian chef.",
+      "text": "My best friend is married to a chef from Rome.",
+      "cloze_prompt": "My best friend is ___ a chef from Rome.",
+      "cloze_answer": "married to",
+      "accepted_answers": [
+        "married to"
+      ],
+      "distractors": [
+        "married with",
+        "married of",
+        "married by"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "Siempre es 'married to [persona]' (NUNCA 'married with', calco de 'casado con').",
+      "translation_es": "Mi mejor amiga está casada con un chef de Roma.",
+      "connected_speech": [
+        {
+          "written": "best friend",
+          "spoken_hint": "bes-frend (elisión de 't')",
+          "phenomenon": "elision"
+        },
+        {
+          "written": "married to a",
+          "spoken_hint": "ma-rid-tu-wa (enlace fluido)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_normal": "/audio/es-en-traps-cotidiano/tc-012_normal.mp3",
+      "audio_slow": "/audio/es-en-traps-cotidiano/tc-012_slow.mp3"
+    },
+    {
+      "id": "tc-013",
+      "cefr": "B1",
+      "situation_es": "Le pides a un amigo que te recuerde comprar los boletos del concierto antes de que se agoten.",
+      "situation_en": "You ask a friend to remind you to buy the concert tickets before they sell out.",
+      "text": "Please remind me to buy the concert tickets before they sell out.",
+      "cloze_prompt": "Please ___ me to buy the concert tickets before they sell out.",
+      "cloze_answer": "remind",
+      "accepted_answers": [
+        "remind"
+      ],
+      "distractors": [
+        "remember",
+        "recall",
+        "memorize"
+      ],
+      "glossary": [
+        {
+          "term": "sell out",
+          "meaning_es": "agotarse por completo"
+        }
+      ],
+      "trap_category": "false_friends",
+      "micro_rule_es": "'Remind someone' = recordarle a otra persona; 'remember' = recordar tú mismo (nunca 'remember me to...').",
+      "translation_es": "Por favor recuérdame comprar los boletos del concierto antes de que se agoten.",
+      "connected_speech": [
+        {
+          "written": "remind me",
+          "spoken_hint": "ri-main-mi (la 'd' desaparece ante 'm')",
+          "phenomenon": "elision"
+        },
+        {
+          "written": "sell out",
+          "spoken_hint": "se-laut (l+o ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_normal": "/audio/es-en-traps-cotidiano/tc-013_normal.mp3",
+      "audio_slow": "/audio/es-en-traps-cotidiano/tc-013_slow.mp3"
+    },
+    {
+      "id": "tc-014",
+      "cefr": "B1",
+      "situation_es": "Le cuentas a tu mamá que te enteraste de una noticia súper buena.",
+      "situation_en": "You share some great news with your family.",
+      "text": "I have some great news: my brother just got accepted to grad school!",
+      "cloze_prompt": "I have ___: my brother just got accepted to grad school!",
+      "cloze_answer": "some great news",
+      "accepted_answers": [
+        "some great news"
+      ],
+      "distractors": [
+        "a great new",
+        "a great news",
+        "many news"
+      ],
+      "glossary": [
+        {
+          "term": "grad school",
+          "meaning_es": "posgrado / maestría"
+        }
+      ],
+      "trap_category": "false_friends",
+      "micro_rule_es": "'News' SIEMPRE termina en '-s' pero es incontable y singular ('some great news', 'the news is good', nunca 'a news').",
+      "translation_es": "Tengo una gran noticia: ¡acaban de aceptar a mi hermano en la maestría!",
+      "connected_speech": [
+        {
+          "written": "got accepted",
+          "spoken_hint": "ga-dak-sep-tid (flap t)",
+          "phenomenon": "flap_t"
+        }
+      ],
+      "voice_id": "am_michael",
+      "accent": "en-US",
+      "audio_normal": "/audio/es-en-traps-cotidiano/tc-014_normal.mp3",
+      "audio_slow": "/audio/es-en-traps-cotidiano/tc-014_slow.mp3"
+    },
+    {
+      "id": "tc-015",
+      "cefr": "B1",
+      "situation_es": "Aclaración a un amigo: no te diste cuenta de que ya eran las diez de la noche.",
+      "situation_en": "You admit you didn't realize it was already ten at night.",
+      "text": "Whoa, I didn't realize it was already ten o'clock!",
+      "cloze_prompt": "Whoa, I didn't ___ it was already ten o'clock!",
+      "cloze_answer": "realize",
+      "accepted_answers": [
+        "realize",
+        "realise"
+      ],
+      "distractors": [
+        "give account",
+        "notice to",
+        "make account"
+      ],
+      "trap_category": "false_friends",
+      "micro_rule_es": "'Realize' = darse cuenta (NO 'realizar').",
+      "translation_es": "¡Uy, no me di cuenta de que ya eran las diez en punto!",
+      "connected_speech": [
+        {
+          "written": "didn't realize",
+          "spoken_hint": "di-dn-ria-laiz (elisión de 't')",
+          "phenomenon": "elision"
+        },
+        {
+          "written": "was already",
+          "spoken_hint": "wa-zol-re-di (z+a ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_normal": "/audio/es-en-traps-cotidiano/tc-015_normal.mp3",
+      "audio_slow": "/audio/es-en-traps-cotidiano/tc-015_slow.mp3"
+    },
+    {
+      "id": "tc-016",
+      "cefr": "B1",
+      "situation_es": "Le cuentas a alguien que asististe a la boda de tu prima el sábado.",
+      "situation_en": "You mention attending your cousin's wedding last Saturday.",
+      "text": "We attended my cousin's wedding last Saturday by the lake.",
+      "cloze_prompt": "We ___ my cousin's wedding last Saturday by the lake.",
+      "cloze_answer": "attended",
+      "accepted_answers": [
+        "attended"
+      ],
+      "distractors": [
+        "assisted",
+        "assisted to",
+        "attended to"
+      ],
+      "trap_category": "false_friends",
+      "micro_rule_es": "'Attend [evento]' = asistir (SIN 'to'). 'Assist' significa 'ayudar'.",
+      "translation_es": "Asistimos a la boda de mi prima el sábado pasado junto al lago.",
+      "connected_speech": [
+        {
+          "written": "last Saturday",
+          "spoken_hint": "lahs-sa-ta-dei (elisión de 't')",
+          "phenomenon": "elision"
+        }
+      ],
+      "voice_id": "bf_emma",
+      "accent": "en-GB",
+      "audio_normal": "/audio/es-en-traps-cotidiano/tc-016_normal.mp3",
+      "audio_slow": "/audio/es-en-traps-cotidiano/tc-016_slow.mp3"
+    },
+    {
+      "id": "tc-017",
+      "cefr": "B1",
+      "situation_es": "Elogias a un amigo diciendo que tomó una decisión muy sensata.",
+      "situation_en": "You tell a friend they made a very sensible decision.",
+      "text": "Saving up before quitting your job was a really sensible choice.",
+      "cloze_prompt": "Saving up before quitting your job was a really ___ choice.",
+      "cloze_answer": "sensible",
+      "accepted_answers": [
+        "sensible"
+      ],
+      "distractors": [
+        "sensitive",
+        "senseful",
+        "feeling"
+      ],
+      "glossary": [
+        {
+          "term": "Saving up",
+          "meaning_es": "ahorrar dinero para una meta"
+        }
+      ],
+      "trap_category": "false_friends",
+      "micro_rule_es": "'Sensible' = sensato / prudente (NO 'sensible', que se dice 'sensitive').",
+      "translation_es": "Ahorrar antes de renunciar a tu trabajo fue una decisión muy sensata.",
+      "connected_speech": [
+        {
+          "written": "Saving up",
+          "spoken_hint": "sei-ving-ap (enlace continuo)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "was a",
+          "spoken_hint": "wa-za (z+a ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "am_adam",
+      "accent": "en-US",
+      "audio_normal": "/audio/es-en-traps-cotidiano/tc-017_normal.mp3",
+      "audio_slow": "/audio/es-en-traps-cotidiano/tc-017_slow.mp3"
+    },
+    {
+      "id": "tc-018",
+      "cefr": "B1",
+      "situation_es": "Le cuentas a alguien lo que te dijo tu vecino ayer.",
+      "situation_en": "You mention what your neighbor told you yesterday.",
+      "text": "My neighbor told me the street market opens at eight on Sundays.",
+      "cloze_prompt": "My neighbor ___ the street market opens at eight on Sundays.",
+      "cloze_answer": "told me",
+      "accepted_answers": [
+        "told me"
+      ],
+      "distractors": [
+        "said me",
+        "told to me",
+        "spoke me"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "'Tell [persona]' va directo ('told me', nunca 'told to me'); 'say' sí lleva 'to' ('said to me', nunca 'said me').",
+      "translation_es": "Mi vecino me dijo que el mercado callejero abre a las ocho los domingos.",
+      "connected_speech": [
+        {
+          "written": "told me",
+          "spoken_hint": "toul-mi (la 'd' desaparece ante 'm')",
+          "phenomenon": "elision"
+        },
+        {
+          "written": "opens at",
+          "spoken_hint": "ou-pn-zat (z+a ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_normal": "/audio/es-en-traps-cotidiano/tc-018_normal.mp3",
+      "audio_slow": "/audio/es-en-traps-cotidiano/tc-018_slow.mp3"
+    },
+    {
+      "id": "tc-019",
+      "cefr": "B1",
+      "situation_es": "Dices que estás pensando en cambiar de gimnasio el mes que viene.",
+      "situation_en": "You say you're thinking about switching gyms next month.",
+      "text": "I'm thinking about joining the gym closer to my apartment.",
+      "cloze_prompt": "I'm ___ joining the gym closer to my apartment.",
+      "cloze_answer": "thinking about",
+      "accepted_answers": [
+        "thinking about"
+      ],
+      "distractors": [
+        "thinking in",
+        "thinking to",
+        "thinking on"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "Siempre es 'think about + verbo-ing' (NO 'think in', calco de 'pensar en').",
+      "translation_es": "Estoy pensando en inscribirme al gimnasio más cerca de mi departamento.",
+      "connected_speech": [
+        {
+          "written": "thinking about",
+          "spoken_hint": "thin-king-a-baut (enlace continuo)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_normal": "/audio/es-en-traps-cotidiano/tc-019_normal.mp3",
+      "audio_slow": "/audio/es-en-traps-cotidiano/tc-019_slow.mp3"
+    },
+    {
+      "id": "tc-020",
+      "cefr": "B1",
+      "situation_es": "Dices que te interesa aprender fotografía este año.",
+      "situation_en": "You say you're really interested in learning photography this year.",
+      "text": "I'm really interested in taking a weekend photography class this year.",
+      "cloze_prompt": "I'm really ___ taking a weekend photography class this year.",
+      "cloze_answer": "interested in",
+      "accepted_answers": [
+        "interested in"
+      ],
+      "distractors": [
+        "interested on",
+        "interested to",
+        "interested of"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "'Interested in + verbo-ing' (NUNCA 'interested on' ni 'interested to take').",
+      "translation_es": "Me interesa muchísimo tomar una clase de fotografía de fin de semana este año.",
+      "connected_speech": [
+        {
+          "written": "interested in",
+          "spoken_hint": "in-tres-ti-din (se cae una sílaba + enlace)",
+          "phenomenon": "elision"
+        },
+        {
+          "written": "taking a",
+          "spoken_hint": "tei-kin-a (enlace fluido)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "am_michael",
+      "accent": "en-US",
+      "audio_normal": "/audio/es-en-traps-cotidiano/tc-020_normal.mp3",
+      "audio_slow": "/audio/es-en-traps-cotidiano/tc-020_slow.mp3"
+    },
+    {
+      "id": "tc-021",
+      "cefr": "B1",
+      "situation_es": "Le cuentas a un amigo que antes jugabas fútbol todos los domingos.",
+      "situation_en": "You tell a friend you used to play soccer every Sunday.",
+      "text": "I used to play soccer every Sunday when I lived with my parents.",
+      "cloze_prompt": "I ___ play soccer every Sunday when I lived with my parents.",
+      "cloze_answer": "used to",
+      "accepted_answers": [
+        "used to"
+      ],
+      "distractors": [
+        "use to",
+        "was used to",
+        "usually"
+      ],
+      "trap_category": "tenses_auxiliaries",
+      "micro_rule_es": "'Used to + verbo base' = solía hacer algo en el pasado (suena 'yus-ta', nunca 'I was used to play').",
+      "translation_es": "Solía jugar fútbol todos los domingos cuando vivía con mis papás.",
+      "connected_speech": [
+        {
+          "written": "used to",
+          "spoken_hint": "yus-ta (la 'd' desaparece ante 'to')",
+          "phenomenon": "reduction"
+        }
+      ],
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_normal": "/audio/es-en-traps-cotidiano/tc-021_normal.mp3",
+      "audio_slow": "/audio/es-en-traps-cotidiano/tc-021_slow.mp3"
+    },
+    {
+      "id": "tc-022",
+      "cefr": "B1",
+      "situation_es": "Le dices a un amigo que tienes muchas ganas de verlo en las vacaciones.",
+      "situation_en": "You tell a friend you're looking forward to seeing them over the holidays.",
+      "text": "I'm really looking forward to seeing you over the holidays!",
+      "cloze_prompt": "I'm really looking forward to ___ you over the holidays!",
+      "cloze_answer": "seeing",
+      "accepted_answers": [
+        "seeing"
+      ],
+      "distractors": [
+        "see",
+        "watch",
+        "meet to"
+      ],
+      "trap_category": "tenses_auxiliaries",
+      "micro_rule_es": "Después de 'look forward to' el verbo SIEMPRE va en '-ing' ('looking forward to seeing you').",
+      "translation_es": "¡Tengo muchísimas ganas de verte en las vacaciones!",
+      "connected_speech": [
+        {
+          "written": "forward to",
+          "spoken_hint": "fo-wud-ta (en UK sin 'r' + 'to' débil)",
+          "phenomenon": "weak_form"
+        }
+      ],
+      "voice_id": "bf_emma",
+      "accent": "en-GB",
+      "audio_normal": "/audio/es-en-traps-cotidiano/tc-022_normal.mp3",
+      "audio_slow": "/audio/es-en-traps-cotidiano/tc-022_slow.mp3"
+    },
+    {
+      "id": "tc-023",
+      "cefr": "B1",
+      "situation_es": "Dices que te parece que el plan de tu amigo tiene mucho sentido.",
+      "situation_en": "You agree that your friend's idea makes complete sense.",
+      "text": "Honestly, taking the early train makes a lot of sense.",
+      "cloze_prompt": "Honestly, taking the early train ___ a lot of sense.",
+      "cloze_answer": "makes",
+      "accepted_answers": [
+        "makes"
+      ],
+      "distractors": [
+        "has",
+        "does",
+        "gives"
+      ],
+      "trap_category": "false_friends",
+      "micro_rule_es": "Siempre es 'make sense' (NUNCA 'have sense', calco de 'tener sentido').",
+      "translation_es": "Honestamente, tomar el tren temprano tiene muchísimo sentido.",
+      "connected_speech": [
+        {
+          "written": "makes a",
+          "spoken_hint": "meik-sa (s+a ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "lot of",
+          "spoken_hint": "la-da (reducción US)",
+          "phenomenon": "reduction"
+        }
+      ],
+      "voice_id": "am_adam",
+      "accent": "en-US",
+      "audio_normal": "/audio/es-en-traps-cotidiano/tc-023_normal.mp3",
+      "audio_slow": "/audio/es-en-traps-cotidiano/tc-023_slow.mp3"
+    },
+    {
+      "id": "tc-024",
+      "cefr": "B1",
+      "situation_es": "Comentas que al final del día sí encontraron entradas disponibles.",
+      "situation_en": "You tell a friend you eventually found tickets after checking twice.",
+      "text": "We checked a few sites and eventually found two seats together.",
+      "cloze_prompt": "We checked a few sites and ___ found two seats together.",
+      "cloze_answer": "eventually",
+      "accepted_answers": [
+        "eventually"
+      ],
+      "distractors": [
+        "occasionally",
+        "casually",
+        "actually"
+      ],
+      "trap_category": "false_friends",
+      "micro_rule_es": "'Eventually' = al final / finalmente tras intentar (NO 'de vez en cuando', que es 'occasionally').",
+      "translation_es": "Revisamos varios sitios y al final encontramos dos asientos juntos.",
+      "connected_speech": [
+        {
+          "written": "checked a",
+          "spoken_hint": "chek-ta (t+a ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_normal": "/audio/es-en-traps-cotidiano/tc-024_normal.mp3",
+      "audio_slow": "/audio/es-en-traps-cotidiano/tc-024_slow.mp3"
+    },
+    {
+      "id": "tc-025",
+      "cefr": "B1",
+      "situation_es": "Cuentas que te llevas súper bien con el grupo de amigos de tu hermana.",
+      "situation_en": "You say you get along really well with your sister's friend group.",
+      "text": "I get along really well with everyone in my sister's friend group.",
+      "cloze_prompt": "I ___ really well with everyone in my sister's friend group.",
+      "cloze_answer": "get along",
+      "accepted_answers": [
+        "get along"
+      ],
+      "distractors": [
+        "carry well",
+        "take well",
+        "go along to"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Get along with [persona]' = llevarse bien con alguien (NO 'carry well with').",
+      "translation_es": "Me llevo súper bien con todos en el grupo de amigos de mi hermana.",
+      "connected_speech": [
+        {
+          "written": "get along",
+          "spoken_hint": "ge-da-long (flap t en US)",
+          "phenomenon": "flap_t"
+        },
+        {
+          "written": "everyone in",
+          "spoken_hint": "ev-ri-wa-nin (n+i ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_normal": "/audio/es-en-traps-cotidiano/tc-025_normal.mp3",
+      "audio_slow": "/audio/es-en-traps-cotidiano/tc-025_slow.mp3"
+    }
+  ]
+}

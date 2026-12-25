@@ -1,0 +1,18 @@
+Destraba: Inglés al Oído
+Copyright (c) 2026 Destraba Contributors
+
+Third-Party Notices & Model Attributions:
+
+1. Kokoro-82M (via kokoro-onnx)
+   License: Apache License 2.0
+   Source: https://huggingface.co/hexgrad/Kokoro-82M
+   ONNX distribution: https://github.com/thewh1teagle/kokoro-onnx
+   Usage: Pre-generated build-time MP3 speech audio assets in frontend/public/audio/.
+
+2. ts-fsrs (Free Spaced Repetition Scheduler)
+   License: MIT
+   Source: https://github.com/open-spaced-repetition/ts-fsrs
+
+3. Dexie.js
+   License: Apache License 2.0
+   Source: https://github.com/dexie/Dexie.js

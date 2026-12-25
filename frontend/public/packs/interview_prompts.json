@@ -1,0 +1,562 @@
+{
+  "spec_version": "1.1",
+  "pack_id": "interview-sim-15",
+  "title": "Speaking & Interview Simulator (Day 1 vs Day 7)",
+  "description_es": "23 retos reales de conversación cotidiana (A2–B1) y entrevistas técnicas/conductuales (B1–C1). Graba hoy y compara Día 1 vs. Día 7 para oír tu salto en fluidez.",
+  "license": "CC-BY-4.0",
+  "author": "Destraba",
+  "prompts": [
+    {
+      "id": "evp-01",
+      "track": "everyday",
+      "category": "everyday",
+      "cefr": "A2",
+      "question": "Tell me a bit about yourself: where are you from, what do you do, and what do you enjoy in your free time?",
+      "question_es": "Cuéntame un poco sobre ti: ¿de dónde eres, a qué te dedicas y qué disfrutas hacer en tu tiempo libre?",
+      "context_es": "La presentación de 30 segundos que usarás mil veces en viajes, cursos o llamadas nuevas.",
+      "star_bullets_es": [
+        "Nombre, ciudad y a qué te dedicas en 1 frase sencilla",
+        "1 o 2 actividades que disfrutas fuera del trabajo/estudio",
+        "Cierra con algo natural (ej. por qué practicas inglés)"
+      ],
+      "connectors": [
+        "Hi, I'm...",
+        "Right now I work/study...",
+        "In my free time, I really enjoy..."
+      ],
+      "sample_opener_en": "Hi, I'm Alex from Mexico City; I study engineering and in my free time I love running and cooking.",
+      "recommended_seconds": 30,
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_url": "/audio/interview-sim-15/evp-01.mp3"
+    },
+    {
+      "id": "evp-02",
+      "track": "everyday",
+      "category": "everyday",
+      "cefr": "A2",
+      "question": "Hi! Welcome in—what can I get started for you today? For here or to go?",
+      "question_es": "¡Hola! Bienvenido, ¿qué te puedo preparar hoy? ¿Para aquí o para llevar?",
+      "context_es": "Practica ordenar comida y bebida sin trabarte con 'Could I get...' y un detalle extra.",
+      "star_bullets_es": [
+        "Saluda y pide 1 bebida (tamaño, caliente/fría o tipo de leche)",
+        "Agrega 1 comida o pregunta si tienen algo sin cierto ingrediente",
+        "Confirma si es para aquí o para llevar y agradece"
+      ],
+      "connectors": [
+        "Hi! Could I get a...",
+        "Could I also add...",
+        "To go, please, and..."
+      ],
+      "sample_opener_en": "Hi! Could I get a medium iced latte with oat milk and a croissant, to go please?",
+      "recommended_seconds": 30,
+      "voice_id": "am_michael",
+      "accent": "en-US",
+      "audio_url": "/audio/interview-sim-15/evp-02.mp3"
+    },
+    {
+      "id": "evp-03",
+      "track": "everyday",
+      "category": "social",
+      "cefr": "A2",
+      "question": "Hey! How was your weekend? Did you end up doing anything fun?",
+      "question_es": "¡Hola! ¿Qué tal tu fin de semana? ¿Terminaste haciendo algo divertido?",
+      "context_es": "Charla clásica de lunes por la mañana: practica contar 2 cosas en pasado simple con fluidez.",
+      "star_bullets_es": [
+        "Resumen general: tranquilo, movido o genial",
+        "Cuenta 1 o 2 planes concretos que hiciste (en pasado simple)",
+        "Devuelve la pregunta de vuelta al final ('How about you?')"
+      ],
+      "connectors": [
+        "It was pretty chill...",
+        "On Saturday I ended up...",
+        "How about you?"
+      ],
+      "sample_opener_en": "It was really nice! On Saturday I met up with some friends for coffee, and Sunday I just relaxed at home.",
+      "recommended_seconds": 35,
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_url": "/audio/interview-sim-15/evp-03.mp3"
+    },
+    {
+      "id": "evp-04",
+      "track": "everyday",
+      "category": "travel",
+      "cefr": "A2",
+      "question": "Good morning, welcome to the hotel! Do you have a reservation with us, and is there anything else I can help you with?",
+      "question_es": "¡Buenos días, bienvenido al hotel! ¿Tienes reservación con nosotros y hay algo más en lo que te pueda ayudar?",
+      "context_es": "Simula llegar a recepción y hacer dos preguntas prácticas sin nervios.",
+      "star_bullets_es": [
+        "Confirma tu check-in y di tu nombre con claridad",
+        "Pregunta 1 dato práctico (desayuno, Wi-Fi o guardar maletas)",
+        "Pregunta si hay opción de late check-out o recomendación cercana"
+      ],
+      "connectors": [
+        "Hi, I'm checking in under...",
+        "Quick question: is breakfast...",
+        "Would it be possible to..."
+      ],
+      "sample_opener_en": "Hi, I'm checking in under my name; quick question, what time does breakfast start tomorrow?",
+      "recommended_seconds": 35,
+      "voice_id": "bf_emma",
+      "accent": "en-GB",
+      "audio_url": "/audio/interview-sim-15/evp-04.mp3"
+    },
+    {
+      "id": "evp-05",
+      "track": "everyday",
+      "category": "travel",
+      "cefr": "B1",
+      "question": "Excuse me, it looks like your connecting flight was delayed. How can we help rebook you today?",
+      "question_es": "Disculpa, parece que tu vuelo de conexión se retrasó. ¿Cómo podemos ayudarte a reacomodarlo hoy?",
+      "context_es": "Resolver un imprevisto en el aeropuerto con calma: explicar tu destino y pedir opciones.",
+      "star_bullets_es": [
+        "Explica tu situación y a qué ciudad necesitas llegar hoy",
+        "Pregunta cuál es el siguiente vuelo disponible y si tu maleta pasa sola",
+        "Pregunta si hay asiento de pasillo o vale de comida"
+      ],
+      "connectors": [
+        "Thanks for helping—my flight to...",
+        "Is there an earlier flight...",
+        "Will my checked bag transfer...?"
+      ],
+      "sample_opener_en": "Thanks for helping—I'm trying to get to Chicago tonight; is there any chance I can hop on the next direct flight?",
+      "recommended_seconds": 40,
+      "voice_id": "am_adam",
+      "accent": "en-US",
+      "audio_url": "/audio/interview-sim-15/evp-05.mp3"
+    },
+    {
+      "id": "evp-06",
+      "track": "everyday",
+      "category": "social",
+      "cefr": "B1",
+      "question": "What's a hobby, series, or book you've been really into lately, and why do you like it?",
+      "question_es": "¿Qué hobby, serie o libro te ha tenido súper enganchado últimamente y por qué te gusta?",
+      "context_es": "Perfecto para soltar la lengua hablando de algo que de verdad te gusta (sin guiones rígidos).",
+      "star_bullets_es": [
+        "Nombra el hobby, serie o libro y desde cuándo te atrapó",
+        "Da 2 razones concretas de por qué te gusta o te relaja",
+        "Di si se lo recomendarías a alguien más"
+      ],
+      "connectors": [
+        "Lately I've been really into...",
+        "What I love about it is...",
+        "It's totally worth checking out if..."
+      ],
+      "sample_opener_en": "Lately I've been really into cooking quick weeknight recipes because it helps me unwind after work.",
+      "recommended_seconds": 45,
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_url": "/audio/interview-sim-15/evp-06.mp3"
+    },
+    {
+      "id": "evp-07",
+      "track": "everyday",
+      "category": "social",
+      "cefr": "A2",
+      "question": "Hey, it's been ages! Are you free sometime this weekend to grab coffee or dinner?",
+      "question_es": "¡Oye, hace mil años! ¿Tienes tiempo este fin de semana para ir por un café o cenar?",
+      "context_es": "Practica proponer día, hora y lugar de forma natural por nota de voz.",
+      "star_bullets_es": [
+        "Responde con entusiasmo y di qué día tienes libre",
+        "Propón hora aproximada y tipo de lugar (café, comida o caminar)",
+        "Cierra dejando flexibilidad ('Let me know what works for you')"
+      ],
+      "connectors": [
+        "I'd love to! I'm free on...",
+        "How about we meet up around...",
+        "Let me know what works best..."
+      ],
+      "sample_opener_en": "I'd love to catch up! I'm free Saturday afternoon—how about we meet up around four near the park?",
+      "recommended_seconds": 30,
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_url": "/audio/interview-sim-15/evp-07.mp3"
+    },
+    {
+      "id": "evp-08",
+      "track": "everyday",
+      "category": "everyday",
+      "cefr": "A2",
+      "question": "Sorry, I spoke super fast earlier—did you catch the address and time for tomorrow, or should I repeat it?",
+      "question_es": "Perdón, hablé rapidísimo hace rato; ¿alcanzaste a captar la dirección y hora de mañana o te lo repito?",
+      "context_es": "La habilidad más liberadora del inglés real: pedir que repitan o confirmen sin pena ni disculpas excesivas.",
+      "star_bullets_es": [
+        "Agradece con calma y di qué parte sí captaste",
+        "Pide que repitan más lento el dato que se te escapó (calle o número)",
+        "Pide que te lo manden por mensaje para estar seguro"
+      ],
+      "connectors": [
+        "No worries at all, I caught...",
+        "Could you say the street name...",
+        "Would you mind texting it to me?"
+      ],
+      "sample_opener_en": "Thanks for asking! I caught the time, ten thirty, but could you repeat the street name a little slower?",
+      "recommended_seconds": 30,
+      "voice_id": "am_michael",
+      "accent": "en-US",
+      "audio_url": "/audio/interview-sim-15/evp-08.mp3"
+    },
+    {
+      "id": "int-01",
+      "track": "tech_remote",
+      "category": "behavioral",
+      "cefr": "B1",
+      "question": "Walk me through your background and what kind of engineering problems you enjoy solving most.",
+      "question_es": "Cuéntame sobre tu trayectoria y qué tipo de problemas de ingeniería disfrutas más resolver.",
+      "context_es": "Buscan una historia clara de 60 segundos, sin recitar tu CV cronológicamente.",
+      "star_bullets_es": [
+        "Presente: rol actual o proyecto más fuerte en 1 frase",
+        "Pasado relevante: 1 logro concreto con impacto medible",
+        "Futuro: por qué este tipo de equipo o reto te motiva"
+      ],
+      "connectors": [
+        "Currently, I focus on...",
+        "A highlight for me was...",
+        "What excites me next is..."
+      ],
+      "sample_opener_en": "I'm a software engineer focused on building reliable web systems, and lately I've been digging deep into performance.",
+      "recommended_seconds": 60,
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_url": "/audio/interview-sim-15/int-01.mp3"
+    },
+    {
+      "id": "int-02",
+      "track": "tech_remote",
+      "category": "technical",
+      "cefr": "B2",
+      "question": "Tell me about a really tricky bug you tracked down recently and how you isolated the root cause.",
+      "question_es": "Cuéntame sobre un bug muy complicado que hayas rastreado recientemente y cómo aislaste la causa raíz.",
+      "context_es": "Evalúan tu método de debugging sistemático, no solo suerte o prueba y error.",
+      "star_bullets_es": [
+        "Síntoma y contexto: qué fallaba en producción o staging",
+        "Hipótesis y pruebas: logs, métricas o reproducción mínima que usaste",
+        "Solución y prevención: fix final + test o alerta que agregaste"
+      ],
+      "connectors": [
+        "At first it looked like...",
+        "To narrow it down, I...",
+        "To keep it from happening again..."
+      ],
+      "sample_opener_en": "A few months ago, we ran into an intermittent timeout that only showed up under peak traffic.",
+      "recommended_seconds": 60,
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_url": "/audio/interview-sim-15/int-02.mp3"
+    },
+    {
+      "id": "int-03",
+      "track": "tech_remote",
+      "category": "architecture",
+      "cefr": "B2",
+      "question": "Walk me through a technical decision or trade-off you had to make when there wasn't an obvious right answer.",
+      "question_es": "Explícame una decisión técnica o trade-off que tuviste que tomar cuando no había una respuesta obvia.",
+      "context_es": "Quieren ver que piensas en costos, tiempos, mantenibilidad y no solo en tecnología de moda.",
+      "star_bullets_es": [
+        "Opciones sobre la mesa: compara 2 alternativas reales",
+        "Criterio de decisión: qué restricción pesó más (tiempo, escala, complejidad)",
+        "Resultado y aprendizaje: qué salió bien y qué cambiarías hoy"
+      ],
+      "connectors": [
+        "We weighed two options...",
+        "The main trade-off came down to...",
+        "Looking back, I'd still..."
+      ],
+      "sample_opener_en": "When we redesigned our notification pipeline, we had to choose between polling and adding a message queue.",
+      "recommended_seconds": 60,
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_url": "/audio/interview-sim-15/int-03.mp3"
+    },
+    {
+      "id": "int-04",
+      "track": "tech_remote",
+      "category": "collaboration",
+      "cefr": "B2",
+      "question": "Tell me about a time you disagreed with a teammate or manager on an engineering approach.",
+      "question_es": "Cuéntame de una ocasión en la que no estuviste de acuerdo con un compañero o manager sobre un enfoque técnico.",
+      "context_es": "Evalúan madurez emocional, comunicación asertiva y foco en datos en lugar de ego.",
+      "star_bullets_es": [
+        "El desacuerdo objetivo: qué proponía cada parte sin culpar",
+        "Cómo destrabaste la charla: prototipo, benchmark o criterios compartidos",
+        "Acuerdo final: qué decidieron y cómo quedó la relación"
+      ],
+      "connectors": [
+        "We had different takes on...",
+        "Instead of debating in the abstract...",
+        "In the end, we aligned on..."
+      ],
+      "sample_opener_en": "On a past sprint, a senior teammate wanted to rewrite a module from scratch while I pushed for an incremental refactor.",
+      "recommended_seconds": 60,
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_url": "/audio/interview-sim-15/int-04.mp3"
+    },
+    {
+      "id": "int-05",
+      "track": "tech_remote",
+      "category": "behavioral",
+      "cefr": "B2",
+      "question": "Describe a time you missed a deadline or had to push back on unrealistic scope.",
+      "question_es": "Describe una vez en que no alcanzaste una fecha límite o tuviste que negociar un alcance poco realista.",
+      "context_es": "Buscan comunicación temprana de riesgos, honestidad y capacidad de priorizar.",
+      "star_bullets_es": [
+        "Cuándo notaste el riesgo: no esperaste al último día",
+        "Propuesta concreta: qué cortaste para entregar valor a tiempo",
+        "Resultado: cómo reaccionó el equipo o stakeholder"
+      ],
+      "connectors": [
+        "Halfway through the sprint, I realized...",
+        "Rather than silently slipping...",
+        "We agreed to ship the core flow first..."
+      ],
+      "sample_opener_en": "Early in a release cycle, an external API turned out to be much less documented than we expected.",
+      "recommended_seconds": 60,
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_url": "/audio/interview-sim-15/int-05.mp3"
+    },
+    {
+      "id": "int-06",
+      "track": "tech_remote",
+      "category": "technical",
+      "cefr": "B2",
+      "question": "How do you decide what to test when you're moving fast under a tight deadline?",
+      "question_es": "¿Cómo decides qué probar con tests cuando tienes que avanzar rápido bajo una fecha límite ajustada?",
+      "context_es": "Quieren pragmatismo: probar rutas críticas y contratos, no perseguir 100% de cobertura ciega.",
+      "star_bullets_es": [
+        "Prioridad #1: lógica de negocio crítica y regresiones costosas",
+        "Nivel de test: unitarios rápidos vs. integración en puntos de fallo",
+        "Seguimiento: cómo evitas que la deuda de tests se quede olvidada"
+      ],
+      "connectors": [
+        "When time is tight, I prioritize...",
+        "I focus less on coverage numbers and more on...",
+        "After launch, I make sure to..."
+      ],
+      "sample_opener_en": "Under tight deadlines, I focus my tests on the paths where a silent bug would actually hurt users or data.",
+      "recommended_seconds": 45,
+      "voice_id": "am_michael",
+      "accent": "en-US",
+      "audio_url": "/audio/interview-sim-15/int-06.mp3"
+    },
+    {
+      "id": "int-07",
+      "track": "tech_remote",
+      "category": "technical",
+      "cefr": "B2",
+      "question": "Tell me about a performance bottleneck you found and how you measured the improvement.",
+      "question_es": "Cuéntame sobre un cuello de botella de rendimiento que encontraste y cómo mediste la mejora.",
+      "context_es": "Clave en entrevistas tech: medir antes y después con números reales.",
+      "star_bullets_es": [
+        "Cómo lo detectaste: profiler, query lento o queja de usuarios",
+        "Causa real y cambio aplicado: índice, caché, batching o render",
+        "Impacto medido: de X ms a Y ms o porcentaje de mejora"
+      ],
+      "connectors": [
+        "Before touching any code, I profiled...",
+        "The bottleneck turned out to be...",
+        "That cut the response time from..."
+      ],
+      "sample_opener_en": "Our dashboard was taking over four seconds to load, so I started by profiling the database queries.",
+      "recommended_seconds": 60,
+      "voice_id": "bf_emma",
+      "accent": "en-GB",
+      "audio_url": "/audio/interview-sim-15/int-07.mp3"
+    },
+    {
+      "id": "int-08",
+      "track": "tech_remote",
+      "category": "collaboration",
+      "cefr": "B1",
+      "question": "How do you stay effective and keep teammates unblocked when working asynchronously across time zones?",
+      "question_es": "¿Cómo te mantienes efectivo y evitas bloquear a tu equipo trabajando de forma asíncrona entre zonas horarias?",
+      "context_es": "Pregunta estrella en empresas remotas de EE. UU. y Europa.",
+      "star_bullets_es": [
+        "Escritura clara: PRs pequeños, contexto completo y decisiones por escrito",
+        "Anticipar bloqueos: dejar preguntas concretas con tu propuesta por defecto",
+        "Visibilidad: updates breves antes de cerrar tu jornada"
+      ],
+      "connectors": [
+        "In async teams, I try to over-communicate context...",
+        "Whenever I'm blocked, I share...",
+        "Before logging off, I usually..."
+      ],
+      "sample_opener_en": "For me, good async work comes down to writing updates that don't require three follow-up messages.",
+      "recommended_seconds": 45,
+      "voice_id": "af_bella",
+      "accent": "en-US",
+      "audio_url": "/audio/interview-sim-15/int-08.mp3"
+    },
+    {
+      "id": "int-09",
+      "track": "tech_remote",
+      "category": "behavioral",
+      "cefr": "B2",
+      "question": "Tell me about a mistake you made in production and what you took away from it.",
+      "question_es": "Cuéntame sobre un error que cometiste en producción y qué aprendiste de ello.",
+      "context_es": "No temas admitir un error real; evalúan ownership (cero excusas) y mejoras de proceso.",
+      "star_bullets_es": [
+        "Qué pasó exactamente y cuál fue el impacto real",
+        "Respuesta inmediata: rollback, comunicación y mitigación",
+        "Mejora sistémica: qué cambio de proceso o CI previene repetirlo"
+      ],
+      "connectors": [
+        "I owned the mistake right away...",
+        "First, we focused on mitigating...",
+        "The biggest takeaway for me was..."
+      ],
+      "sample_opener_en": "I once shipped a database migration without a fallback check, and it locked a table for a few minutes.",
+      "recommended_seconds": 60,
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_url": "/audio/interview-sim-15/int-09.mp3"
+    },
+    {
+      "id": "int-10",
+      "track": "tech_remote",
+      "category": "architecture",
+      "cefr": "C1",
+      "question": "Imagine you're joining an unfamiliar legacy codebase with almost no documentation. How do you ramp up in your first two weeks?",
+      "question_es": "Imagina que entras a un codebase legacy desconocido y casi sin documentación. ¿Cómo arrancas en tus primeras dos semanas?",
+      "context_es": "Muestra autonomía, curiosidad práctica y hábito de dejar las cosas mejor de como las encontraste.",
+      "star_bullets_es": [
+        "Correr el sistema local y seguir el flujo desde los tests o logs",
+        "Hacer un primer PR pequeño (bug o test) para entender el ciclo de deploy",
+        "Documentar lo aprendido y hacer preguntas agrupadas al equipo"
+      ],
+      "connectors": [
+        "The first thing I'd do is...",
+        "Once I can trace one request end to end...",
+        "As I learn, I like to leave behind..."
+      ],
+      "sample_opener_en": "I'd start by getting the app running locally and tracing a single critical user flow from entry point to database.",
+      "recommended_seconds": 60,
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_url": "/audio/interview-sim-15/int-10.mp3"
+    },
+    {
+      "id": "int-11",
+      "track": "tech_remote",
+      "category": "collaboration",
+      "cefr": "B2",
+      "question": "How do you approach giving tough feedback in a code review without sounding overly critical?",
+      "question_es": "¿Cómo abordas dar feedback difícil en un code review sin sonar demasiado crítico?",
+      "context_es": "Quieren ver empatía, foco en el código (no en la persona) y distinguir bloqueantes de sugerencias.",
+      "star_bullets_es": [
+        "Separar nitpicks de riesgos reales de seguridad o mantenibilidad",
+        "Hacer preguntas abiertas y explicar el 'por qué' con alternativas",
+        "Saltar a una llamada corta si el hilo pasa de 3 respuestas"
+      ],
+      "connectors": [
+        "I always separate blocking issues from nitpicks...",
+        "Instead of saying 'this is wrong', I ask...",
+        "If a thread gets tense or long..."
+      ],
+      "sample_opener_en": "I try to make code reviews feel collaborative by focusing on trade-offs rather than personal style.",
+      "recommended_seconds": 45,
+      "voice_id": "am_adam",
+      "accent": "en-US",
+      "audio_url": "/audio/interview-sim-15/int-11.mp3"
+    },
+    {
+      "id": "int-12",
+      "track": "tech_remote",
+      "category": "leadership",
+      "cefr": "B2",
+      "question": "Tell me about a project you took ownership of from vague requirements all the way to launch.",
+      "question_es": "Cuéntame sobre un proyecto del que tomaste ownership desde requisitos vagos hasta el lanzamiento.",
+      "context_es": "Valoran iniciativa: convertir ambigüedad en un plan claro y entregar resultados.",
+      "star_bullets_es": [
+        "La ambigüedad inicial: qué faltaba definir con producto o usuarios",
+        "Cómo estructuraste el plan: hitos, riesgos y validaciones tempranas",
+        "Lanzamiento e impacto: qué cambió para los usuarios o el negocio"
+      ],
+      "connectors": [
+        "The initial brief was pretty open-ended...",
+        "To bring clarity, I broke it down into...",
+        "After shipping, we saw..."
+      ],
+      "sample_opener_en": "Last year, I led a small initiative where the only goal we had was cutting onboarding drop-off.",
+      "recommended_seconds": 60,
+      "voice_id": "bf_emma",
+      "accent": "en-GB",
+      "audio_url": "/audio/interview-sim-15/int-12.mp3"
+    },
+    {
+      "id": "int-13",
+      "track": "tech_remote",
+      "category": "technical",
+      "cefr": "B2",
+      "question": "How do you explain a complex technical constraint to a non-technical stakeholder who wants a feature yesterday?",
+      "question_es": "¿Cómo le explicas una limitación técnica compleja a un stakeholder no técnico que quiere una función para ayer?",
+      "context_es": "Clave para pasar de mid a senior: traducir jerga técnica a impacto de negocio y opciones.",
+      "star_bullets_es": [
+        "Validar primero el objetivo de negocio detrás de la urgencia",
+        "Traducir el riesgo técnico a consecuencias visibles (tiempo, bugs, costo)",
+        "Presentar 2 opciones claras: versión rápida segura vs. versión completa"
+      ],
+      "connectors": [
+        "I avoid diving into low-level jargon and instead...",
+        "I frame it around user impact...",
+        "Usually I lay out two paths..."
+      ],
+      "sample_opener_en": "I start by aligning on the business goal, then frame the technical constraint in terms of risk and timeline options.",
+      "recommended_seconds": 60,
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_url": "/audio/interview-sim-15/int-13.mp3"
+    },
+    {
+      "id": "int-14",
+      "track": "tech_remote",
+      "category": "behavioral",
+      "cefr": "B1",
+      "question": "Tell me about a time you had to pick up a brand-new stack or tool quickly to unblock a project.",
+      "question_es": "Cuéntame de una vez que tuviste que aprender una tecnología o herramienta nueva rápidamente para destrabar un proyecto.",
+      "context_es": "Muestra velocidad de aprendizaje y foco práctico (aprender lo necesario para entregar bien).",
+      "star_bullets_es": [
+        "Por qué hacía falta esa tecnología en ese momento",
+        "Tu método para aprender rápido (docs oficiales, prototipo pequeño, pares)",
+        "Qué lograste entregar y en cuánto tiempo"
+      ],
+      "connectors": [
+        "I hadn't used it in production before, so...",
+        "I built a tiny spike first to...",
+        "Within a week, I was able to..."
+      ],
+      "sample_opener_en": "When our team needed to automate builds with a tool I'd never touched, I spent a day building a minimal prototype.",
+      "recommended_seconds": 45,
+      "voice_id": "bm_george",
+      "accent": "en-GB",
+      "audio_url": "/audio/interview-sim-15/int-14.mp3"
+    },
+    {
+      "id": "int-15",
+      "track": "tech_remote",
+      "category": "leadership",
+      "cefr": "B2",
+      "question": "Why are you interested in this role, and what are you hoping to learn or grow into over the next year?",
+      "question_es": "¿Por qué te interesa este rol y qué esperas aprender o desarrollar durante el próximo año?",
+      "context_es": "Cierre de entrevista: conecta tus fortalezas actuales con el valor que aportas y tu curiosidad real.",
+      "star_bullets_es": [
+        "Qué te atrae del producto, reto técnico o cultura del equipo",
+        "Qué fortaleza concreta traes desde la semana uno",
+        "En qué dimensión técnica o de impacto quieres crecer este año"
+      ],
+      "connectors": [
+        "What stood out to me about this role is...",
+        "I can contribute right away in...",
+        "Over the next year, I'd love to sharpen..."
+      ],
+      "sample_opener_en": "I'm looking for a team where engineering quality connects directly to real users, and this role caught my eye right away.",
+      "recommended_seconds": 60,
+      "voice_id": "af_heart",
+      "accent": "en-US",
+      "audio_url": "/audio/interview-sim-15/int-15.mp3"
+    }
+  ]
+}

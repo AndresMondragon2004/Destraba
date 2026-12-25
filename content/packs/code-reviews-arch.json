@@ -1,0 +1,1232 @@
+{
+  "spec_version": "1.1",
+  "pack_id": "code-reviews-arch",
+  "title": "Code Reviews, Trade-offs & Incidents",
+  "title_es": "Code Reviews, Arquitectura e Incidentes",
+  "description_es": "35 frases prácticas para revisar PRs con tacto, debatir arquitectura y coordinar incidentes en producción sin sonar brusco.",
+  "audience": "tech_remote",
+  "cefr_range": [
+    "B2",
+    "C1"
+  ],
+  "license": "CC-BY-4.0",
+  "author": "Destraba",
+  "cards": [
+    {
+      "id": "cr-001",
+      "cefr": "B2",
+      "situation_es": "Dejas un comentario menor de estilo aclarando que no bloquea el merge.",
+      "situation_en": "You leave a minor style suggestion while clarifying it shouldn't block merging.",
+      "text": "Small nitpick: we could pull out this validation logic into a pure helper.",
+      "cloze_prompt": "Small nitpick: we could ___ this validation logic into a pure helper.",
+      "cloze_answer": "pull out",
+      "accepted_answers": [
+        "pull out"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Nitpick' suaviza comentarios no bloqueantes; 'pull [algo] out into' = extraer lógica a otra función.",
+      "translation_es": "Detalle menor: podríamos extraer esta lógica de validación a un helper puro.",
+      "connected_speech": [
+        {
+          "written": "pull out",
+          "spoken_hint": "pu-laut (l+o ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "into a",
+          "spoken_hint": "in-tu-wa (enlace suave con 'w')",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "am_adam",
+      "accent": "en-US",
+      "audio_normal": "/audio/code-reviews-arch/cr-001_normal.mp3",
+      "audio_slow": "/audio/code-reviews-arch/cr-001_slow.mp3",
+      "distractors": [
+        "pull off",
+        "take off",
+        "extract out"
+      ],
+      "glossary": [
+        {
+          "term": "nitpick",
+          "meaning_es": "sugerencia menor de estilo que no bloquea aprobar el PR"
+        }
+      ]
+    },
+    {
+      "id": "cr-002",
+      "cefr": "B2",
+      "situation_es": "Señalas un posible bug en un PR haciendo una pregunta constructiva.",
+      "situation_en": "You flag a potential bug in a PR with a collaborative question.",
+      "text": "What happens if the token expires right in the middle of a retry?",
+      "cloze_prompt": "What happens if the token expires right ___ of a retry?",
+      "cloze_answer": "in the middle",
+      "accepted_answers": [
+        "in the middle"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "En PRs, preguntar 'What happens if...?' suena colaborativo en vez de acusatorio ('This is broken').",
+      "translation_es": "¿Qué pasa si el token expira justo en medio de un reintento?",
+      "connected_speech": [
+        {
+          "written": "What happens",
+          "spoken_hint": "wa-tha-pnz (fluye junto)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "right in",
+          "spoken_hint": "rai-din (flap t)",
+          "phenomenon": "flap_t"
+        },
+        {
+          "written": "middle of a",
+          "spoken_hint": "mi-dl-o-va (enlace triple)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "am_adam",
+      "accent": "en-US",
+      "audio_normal": "/audio/code-reviews-arch/cr-002_normal.mp3",
+      "audio_slow": "/audio/code-reviews-arch/cr-002_slow.mp3",
+      "distractors": [
+        "on the middle",
+        "at the middle",
+        "between"
+      ]
+    },
+    {
+      "id": "cr-003",
+      "cefr": "B2",
+      "situation_es": "Sugieres evitar una optimización prematura en un PR.",
+      "situation_en": "You suggest keeping the code simple instead of adding caching too early.",
+      "text": "I'm not sure the extra complexity pays off at our current request volume.",
+      "cloze_prompt": "I'm not sure the extra complexity ___ at our current request volume.",
+      "cloze_answer": "pays off",
+      "accepted_answers": [
+        "pays off"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Pay off' = valer la pena el esfuerzo/costo invertido.",
+      "translation_es": "No estoy seguro de que la complejidad extra valga la pena con nuestro volumen actual de peticiones.",
+      "connected_speech": [
+        {
+          "written": "pays off",
+          "spoken_hint": "pei-zof (z+o ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "at our",
+          "spoken_hint": "a-dau-er (flap t en US)",
+          "phenomenon": "flap_t"
+        }
+      ],
+      "voice_id": "am_adam",
+      "accent": "en-US",
+      "audio_normal": "/audio/code-reviews-arch/cr-003_normal.mp3",
+      "audio_slow": "/audio/code-reviews-arch/cr-003_slow.mp3"
+    },
+    {
+      "id": "cr-004",
+      "cefr": "C1",
+      "situation_es": "En un incidente en producción, propones revertir primero y depurar después.",
+      "situation_en": "During an outage, you recommend rolling back before debugging.",
+      "text": "Let's roll back the latest deploy first and investigate once error rates settle down.",
+      "cloze_prompt": "Let's ___ the latest deploy first and investigate once error rates settle down.",
+      "cloze_answer": "roll back",
+      "accepted_answers": [
+        "roll back"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Roll back' = revertir un despliegue; 'settle down' = estabilizarse/bajar el ruido.",
+      "translation_es": "Revirtamos primero el último despliegue e investiguemos cuando las tasas de error se estabilicen.",
+      "connected_speech": [
+        {
+          "written": "first and",
+          "spoken_hint": "fuhs-tn (en UK sin 'r' + elisión de 't')",
+          "phenomenon": "elision"
+        },
+        {
+          "written": "settle down",
+          "spoken_hint": "se-tl-daun (sin pausa)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "bf_emma",
+      "accent": "en-GB",
+      "audio_normal": "/audio/code-reviews-arch/cr-004_normal.mp3",
+      "audio_slow": "/audio/code-reviews-arch/cr-004_slow.mp3",
+      "distractors": [
+        "roll off",
+        "turn back",
+        "go back"
+      ]
+    },
+    {
+      "id": "cr-005",
+      "cefr": "B2",
+      "situation_es": "Apruebas un PR confiando en que el autor hará un pequeño ajuste después.",
+      "situation_en": "You approve a PR with one tiny non-blocking comment.",
+      "text": "Overall this looks super clean; I'm approving it with one tiny suggestion.",
+      "cloze_prompt": "___ this looks super clean; I'm approving it with one tiny suggestion.",
+      "cloze_answer": "Overall",
+      "accepted_answers": [
+        "Overall"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "'Overall' = en general / en conjunto (mucho más natural en reviews que 'In general terms').",
+      "translation_es": "En general esto se ve súper limpio; lo apruebo con una pequeña sugerencia.",
+      "connected_speech": [
+        {
+          "written": "approving it",
+          "spoken_hint": "a-pru-vin-it (enlace continuo)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "am_adam",
+      "accent": "en-US",
+      "audio_normal": "/audio/code-reviews-arch/cr-005_normal.mp3",
+      "audio_slow": "/audio/code-reviews-arch/cr-005_slow.mp3"
+    },
+    {
+      "id": "cr-006",
+      "cefr": "B2",
+      "situation_es": "Explicas que ese servicio es consistente con el resto del esquema.",
+      "situation_en": "You check whether an API response matches existing conventions.",
+      "text": "Let's keep the payload naming consistent with our other public endpoints.",
+      "cloze_prompt": "Let's keep the payload naming ___ our other public endpoints.",
+      "cloze_answer": "consistent with",
+      "accepted_answers": [
+        "consistent with"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "Siempre se dice 'consistent with' (y también 'compatible with'), nunca 'consistent to'.",
+      "translation_es": "Mantengamos los nombres del payload consistentes con nuestros otros endpoints públicos.",
+      "connected_speech": [
+        {
+          "written": "consistent with",
+          "spoken_hint": "kn-sis-tn-with (elisión de t)",
+          "phenomenon": "elision"
+        }
+      ],
+      "voice_id": "bf_emma",
+      "accent": "en-GB",
+      "audio_normal": "/audio/code-reviews-arch/cr-006_normal.mp3",
+      "audio_slow": "/audio/code-reviews-arch/cr-006_slow.mp3",
+      "glossary": [
+        {
+          "term": "payload",
+          "meaning_es": "datos enviados en una petición o respuesta de API"
+        }
+      ]
+    },
+    {
+      "id": "cr-007",
+      "cefr": "C1",
+      "situation_es": "Adviertes que cambiar un campo puede romper clientes viejos.",
+      "situation_en": "You warn that renaming a field breaks backwards compatibility.",
+      "text": "Renaming that field directly will break older clients unless we keep an alias.",
+      "cloze_prompt": "Renaming that field directly will break older clients ___ we keep an alias.",
+      "cloze_answer": "unless",
+      "accepted_answers": [
+        "unless"
+      ],
+      "trap_category": "tenses_auxiliaries",
+      "micro_rule_es": "'Unless' = a menos que (siempre va con verbo en positivo: 'unless we keep', nunca 'unless we don't keep').",
+      "translation_es": "Renombrar ese campo directamente romperá clientes antiguos a menos que mantengamos un alias.",
+      "connected_speech": [
+        {
+          "written": "keep an alias",
+          "spoken_hint": "ki-pa-nei-lias (enlace triple)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "am_adam",
+      "accent": "en-US",
+      "audio_normal": "/audio/code-reviews-arch/cr-007_normal.mp3",
+      "audio_slow": "/audio/code-reviews-arch/cr-007_slow.mp3"
+    },
+    {
+      "id": "cr-008",
+      "cefr": "B2",
+      "situation_es": "Agradeces a un revisor por haber encontrado un bug sutil antes del merge.",
+      "situation_en": "You thank a reviewer for catching a subtle bug before merging.",
+      "text": "Good catch, I completely missed that null check on the fallback path.",
+      "cloze_prompt": "___, I completely missed that null check on the fallback path.",
+      "cloze_answer": "Good catch",
+      "accepted_answers": [
+        "Good catch"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "'Good catch!' es la expresión universal de ingeniería para decir '¡buen ojo / qué bien que lo viste!'.",
+      "translation_es": "¡Buen ojo!, se me pasó por completo esa validación de nulo en la ruta de respaldo.",
+      "connected_speech": [
+        {
+          "written": "Good catch",
+          "spoken_hint": "gu-kach (la 'd' se funde antes de 'k')",
+          "phenomenon": "elision"
+        },
+        {
+          "written": "on the",
+          "spoken_hint": "on-da ('the' débil)",
+          "phenomenon": "weak_form"
+        }
+      ],
+      "voice_id": "bf_emma",
+      "accent": "en-GB",
+      "audio_normal": "/audio/code-reviews-arch/cr-008_normal.mp3",
+      "audio_slow": "/audio/code-reviews-arch/cr-008_slow.mp3",
+      "distractors": [
+        "Good trap",
+        "Good grab",
+        "Nice hunt"
+      ]
+    },
+    {
+      "id": "cr-009",
+      "cefr": "B2",
+      "situation_es": "Explicas que un endpoint sensible requiere pruebas de integración.",
+      "situation_en": "You argue that a critical endpoint needs an integration test.",
+      "text": "Since this touches billing, we really ought to add an integration test before merging.",
+      "cloze_prompt": "Since this touches billing, we really ___ add an integration test before merging.",
+      "cloze_answer": "ought to",
+      "accepted_answers": [
+        "ought to"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "'Ought to' (= deberíamos) suena 'o-da / o-ta' en habla rápida; es una forma cortés de insistir en un PR.",
+      "translation_es": "Como esto toca facturación, realmente deberíamos agregar un test de integración antes de mergear.",
+      "connected_speech": [
+        {
+          "written": "ought to",
+          "spoken_hint": "o-da / o-ta (reducción clásica)",
+          "phenomenon": "reduction"
+        },
+        {
+          "written": "add an",
+          "spoken_hint": "a-dn (d+a ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "am_adam",
+      "accent": "en-US",
+      "audio_normal": "/audio/code-reviews-arch/cr-009_normal.mp3",
+      "audio_slow": "/audio/code-reviews-arch/cr-009_slow.mp3",
+      "distractors": [
+        "must to",
+        "should to",
+        "have for"
+      ]
+    },
+    {
+      "id": "cr-010",
+      "cefr": "B2",
+      "situation_es": "Informas en un canal de incidentes que el servicio ya se está recuperando.",
+      "situation_en": "You post a live status update in an incident channel.",
+      "text": "The spike is tapering off now, and latency is almost back to normal.",
+      "cloze_prompt": "The spike is ___ now, and latency is almost back to normal.",
+      "cloze_answer": "tapering off",
+      "accepted_answers": [
+        "tapering off"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Taper off' = ir disminuyendo gradualmente (muy común para tráfico, errores o latencia).",
+      "translation_es": "El pico está bajando gradualmente ahora y la latencia casi vuelve a la normalidad.",
+      "connected_speech": [
+        {
+          "written": "tapering off",
+          "spoken_hint": "tei-pe-ring-of (enlace continuo)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "back to",
+          "spoken_hint": "bak-ta ('to' débil)",
+          "phenomenon": "weak_form"
+        }
+      ],
+      "voice_id": "bf_emma",
+      "accent": "en-GB",
+      "audio_normal": "/audio/code-reviews-arch/cr-010_normal.mp3",
+      "audio_slow": "/audio/code-reviews-arch/cr-010_slow.mp3",
+      "distractors": [
+        "tapering down",
+        "falling off",
+        "cutting off"
+      ]
+    },
+    {
+      "id": "cr-011",
+      "cefr": "B2",
+      "situation_es": "Preguntas si tiene sentido esconder el cambio detrás de un feature flag.",
+      "situation_en": "You ask if a risky change should sit behind a feature flag.",
+      "text": "Would it make sense to put this behind a feature flag for the first rollout?",
+      "cloze_prompt": "___ to put this behind a feature flag for the first rollout?",
+      "cloze_answer": "Would it make sense",
+      "accepted_answers": [
+        "Would it make sense"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "'Would it make sense to...?' es la frase reina para proponer mejoras técnicas sin sonar mandón.",
+      "translation_es": "¿Tendría sentido poner esto detrás de un feature flag para el primer despliegue?",
+      "connected_speech": [
+        {
+          "written": "Would it",
+          "spoken_hint": "wu-dit (d+i ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "behind a",
+          "spoken_hint": "bi-hain-da (d+a ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "am_adam",
+      "accent": "en-US",
+      "audio_normal": "/audio/code-reviews-arch/cr-011_normal.mp3",
+      "audio_slow": "/audio/code-reviews-arch/cr-011_slow.mp3",
+      "glossary": [
+        {
+          "term": "rollout",
+          "meaning_es": "despliegue progresivo a producción"
+        },
+        {
+          "term": "feature flag",
+          "meaning_es": "interruptor para activar/apagar funciones sin redesplegar"
+        }
+      ]
+    },
+    {
+      "id": "cr-012",
+      "cefr": "C1",
+      "situation_es": "Mencionas un compromiso entre consistencia inmediata y disponibilidad.",
+      "situation_en": "You explain a classic distributed systems trade-off.",
+      "text": "We're trading strict consistency for lower write latency on mobile devices.",
+      "cloze_prompt": "We're trading strict consistency ___ lower write latency on mobile devices.",
+      "cloze_answer": "for",
+      "accepted_answers": [
+        "for"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "'Trade A for B' = sacrificar A a cambio de obtener B.",
+      "translation_es": "Estamos intercambiando consistencia estricta por menor latencia de escritura en dispositivos móviles.",
+      "connected_speech": [
+        {
+          "written": "for lower",
+          "spoken_hint": "fa-lou-wa ('for' débil sin 'r' en UK)",
+          "phenomenon": "weak_form"
+        }
+      ],
+      "voice_id": "bf_emma",
+      "accent": "en-GB",
+      "audio_normal": "/audio/code-reviews-arch/cr-012_normal.mp3",
+      "audio_slow": "/audio/code-reviews-arch/cr-012_slow.mp3",
+      "distractors": [
+        "by",
+        "to",
+        "with"
+      ]
+    },
+    {
+      "id": "cr-013",
+      "cefr": "B2",
+      "situation_es": "En un post-mortem, confirmas que el parche sí resolvió el cuello de botella.",
+      "situation_en": "You confirm the patch fixed the bottleneck without side effects.",
+      "text": "The patch actually reduced CPU usage more than we expected.",
+      "cloze_prompt": "The patch ___ reduced CPU usage more than we expected.",
+      "cloze_answer": "actually",
+      "accepted_answers": [
+        "actually"
+      ],
+      "trap_category": "false_friends",
+      "micro_rule_es": "'Actually' = de hecho / en realidad (sirve para señalar un resultado sorprendente, no 'actualmente').",
+      "translation_es": "El parche de hecho redujo el uso de CPU más de lo que esperábamos.",
+      "connected_speech": [
+        {
+          "written": "more than",
+          "spoken_hint": "mor-dn ('than' átono)",
+          "phenomenon": "weak_form"
+        }
+      ],
+      "voice_id": "am_adam",
+      "accent": "en-US",
+      "audio_normal": "/audio/code-reviews-arch/cr-013_normal.mp3",
+      "audio_slow": "/audio/code-reviews-arch/cr-013_slow.mp3"
+    },
+    {
+      "id": "cr-014",
+      "cefr": "B2",
+      "situation_es": "Pides aclarar un bloque confuso agregando un breve comentario del 'por qué'.",
+      "situation_en": "You ask the author to add a short comment explaining a non-obvious hack.",
+      "text": "Could we leave a short comment explaining why we need this timeout workaround?",
+      "cloze_prompt": "Could we leave a short comment ___ why we need this timeout workaround?",
+      "cloze_answer": "explaining",
+      "accepted_answers": [
+        "explaining"
+      ],
+      "trap_category": "tenses_auxiliaries",
+      "micro_rule_es": "Después de sustantivo + cláusula participial usa '-ing': 'a comment explaining why...' (no 'for explain').",
+      "translation_es": "¿Podríamos dejar un comentario breve explicando por qué necesitamos este workaround del timeout?",
+      "connected_speech": [
+        {
+          "written": "leave a",
+          "spoken_hint": "li-va (v+a ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "Could we",
+          "spoken_hint": "kud-wi (suave y rápido)",
+          "phenomenon": "weak_form"
+        }
+      ],
+      "voice_id": "bf_emma",
+      "accent": "en-GB",
+      "audio_normal": "/audio/code-reviews-arch/cr-014_normal.mp3",
+      "audio_slow": "/audio/code-reviews-arch/cr-014_slow.mp3",
+      "glossary": [
+        {
+          "term": "workaround",
+          "meaning_es": "solución temporal práctica mientras llega el arreglo definitivo"
+        }
+      ]
+    },
+    {
+      "id": "cr-015",
+      "cefr": "B2",
+      "situation_es": "Durante un incidente, preguntas quién está llevando las notas del timeline.",
+      "situation_en": "During an incident call, you check who is keeping the incident timeline.",
+      "text": "Is anyone keeping track of the timeline so we have clean notes for the post-mortem?",
+      "cloze_prompt": "Is anyone ___ the timeline so we have clean notes for the post-mortem?",
+      "cloze_answer": "keeping track of",
+      "accepted_answers": [
+        "keeping track of"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "'Keep track of' = llevar registro/seguimiento continuo de algo.",
+      "translation_es": "¿Alguien está llevando registro de la línea de tiempo para tener notas limpias para el post-mortem?",
+      "connected_speech": [
+        {
+          "written": "track of the",
+          "spoken_hint": "tra-ko-da ('of' muy reducido)",
+          "phenomenon": "reduction"
+        }
+      ],
+      "voice_id": "am_adam",
+      "accent": "en-US",
+      "audio_normal": "/audio/code-reviews-arch/cr-015_normal.mp3",
+      "audio_slow": "/audio/code-reviews-arch/cr-015_slow.mp3",
+      "glossary": [
+        {
+          "term": "post-mortem",
+          "meaning_es": "análisis sin culpas tras un incidente para prevenirlo"
+        }
+      ]
+    },
+    {
+      "id": "cr-016",
+      "cefr": "C1",
+      "situation_es": "Adviertes que dos servicios quedaron demasiado acoplados.",
+      "situation_en": "You point out tight coupling between two microservices.",
+      "text": "If those two services share a database table, we'll end up tightly coupled.",
+      "cloze_prompt": "If those two services share a database table, we'll ___ tightly coupled.",
+      "cloze_answer": "end up",
+      "accepted_answers": [
+        "end up"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'End up + adjetivo/participio' = terminar en cierto estado no deseado ('end up coupled').",
+      "translation_es": "Si esos dos servicios comparten una tabla de base de datos, terminaremos fuertemente acoplados.",
+      "connected_speech": [
+        {
+          "written": "share a",
+          "spoken_hint": "she-ra (r+a ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "end up",
+          "spoken_hint": "en-dap (d+u ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "bf_emma",
+      "accent": "en-GB",
+      "audio_normal": "/audio/code-reviews-arch/cr-016_normal.mp3",
+      "audio_slow": "/audio/code-reviews-arch/cr-016_slow.mp3"
+    },
+    {
+      "id": "cr-017",
+      "cefr": "B2",
+      "situation_es": "Comentas que un cambio de dependencia está causando el fallo del build.",
+      "situation_en": "You report that a recent dependency bump triggered the build failure.",
+      "text": "It looks like the failure stems from the bundler upgrade we merged last night.",
+      "cloze_prompt": "It looks like the failure ___ the bundler upgrade we merged last night.",
+      "cloze_answer": "stems from",
+      "accepted_answers": [
+        "stems from"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "'Stem from' = originarse/derivarse de (muy preciso en reportes técnicos).",
+      "translation_es": "Parece que el fallo se origina en la actualización del bundler que mergeamos anoche.",
+      "connected_speech": [
+        {
+          "written": "looks like",
+          "spoken_hint": "luks-laik (sin pausa)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "last night",
+          "spoken_hint": "las-nait (la 't' de last desaparece)",
+          "phenomenon": "elision"
+        }
+      ],
+      "voice_id": "am_adam",
+      "accent": "en-US",
+      "audio_normal": "/audio/code-reviews-arch/cr-017_normal.mp3",
+      "audio_slow": "/audio/code-reviews-arch/cr-017_slow.mp3",
+      "distractors": [
+        "stems of",
+        "derives of",
+        "comes of"
+      ]
+    },
+    {
+      "id": "cr-018",
+      "cefr": "B2",
+      "situation_es": "Pides dividir una discusión larga de PR en una llamada rápida de 5 minutos.",
+      "situation_en": "A PR comment thread is getting long and you suggest a quick huddle.",
+      "text": "This thread is getting pretty long; want to jump on a five-minute huddle?",
+      "cloze_prompt": "This thread is getting pretty long; ___ jump on a five-minute huddle?",
+      "cloze_answer": "want to",
+      "accepted_answers": [
+        "want to",
+        "wanna"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "En inglés hablado informal se omite 'Do you' y 'want to' se reduce a 'wanna' ('wanna jump on...?').",
+      "translation_es": "Este hilo se está poniendo bastante largo; ¿quieres entrar a un huddle de cinco minutos?",
+      "connected_speech": [
+        {
+          "written": "want to",
+          "spoken_hint": "wa-na (reducción clásica)",
+          "phenomenon": "reduction"
+        },
+        {
+          "written": "jump on a",
+          "spoken_hint": "jam-po-na (enlace triple)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "bf_emma",
+      "accent": "en-GB",
+      "audio_normal": "/audio/code-reviews-arch/cr-018_normal.mp3",
+      "audio_slow": "/audio/code-reviews-arch/cr-018_slow.mp3",
+      "glossary": [
+        {
+          "term": "huddle",
+          "meaning_es": "llamada rápida e informal (como en Slack)"
+        }
+      ]
+    },
+    {
+      "id": "cr-019",
+      "cefr": "B2",
+      "situation_es": "Aclaras que la arquitectura soporta picos sin necesidad de reescribirla.",
+      "situation_en": "You reassure the team that the current design can handle growth.",
+      "text": "Our current setup should hold up fine until we hit ten times this load.",
+      "cloze_prompt": "Our current setup should ___ fine until we hit ten times this load.",
+      "cloze_answer": "hold up",
+      "accepted_answers": [
+        "hold up"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Hold up' = aguantar / resistir bien bajo presión o carga.",
+      "translation_es": "Nuestra configuración actual debería aguantar bien hasta que lleguemos a diez veces esta carga.",
+      "connected_speech": [
+        {
+          "written": "hold up",
+          "spoken_hint": "houl-dap (d+u ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "am_adam",
+      "accent": "en-US",
+      "audio_normal": "/audio/code-reviews-arch/cr-019_normal.mp3",
+      "audio_slow": "/audio/code-reviews-arch/cr-019_slow.mp3"
+    },
+    {
+      "id": "cr-020",
+      "cefr": "C1",
+      "situation_es": "Explicas que una librería externa resultó demasiado sensible a actualizaciones.",
+      "situation_en": "You note that a third-party package is fragile across Node upgrades.",
+      "text": "That library is too sensitive to runtime updates, so I'd rather drop it.",
+      "cloze_prompt": "That library is too ___ runtime updates, so I'd rather drop it.",
+      "cloze_answer": "sensitive to",
+      "accepted_answers": [
+        "sensitive to"
+      ],
+      "trap_category": "false_friends",
+      "micro_rule_es": "'Sensitive to' = sensible a (NO 'sensible', que en inglés significa 'sensato/razonable'!).",
+      "translation_es": "Esa librería es demasiado sensible a actualizaciones del runtime, así que preferiría quitarla.",
+      "connected_speech": [
+        {
+          "written": "I'd rather",
+          "spoken_hint": "aid-rah-da (en UK 'rather' con vocal larga y sin 'r' final)",
+          "phenomenon": "contraction"
+        },
+        {
+          "written": "drop it",
+          "spoken_hint": "dro-pit (p+i ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "bf_emma",
+      "accent": "en-GB",
+      "audio_normal": "/audio/code-reviews-arch/cr-020_normal.mp3",
+      "audio_slow": "/audio/code-reviews-arch/cr-020_slow.mp3",
+      "distractors": [
+        "sensible to",
+        "sensitive of",
+        "sensitive with"
+      ]
+    },
+    {
+      "id": "cr-021",
+      "cefr": "B2",
+      "situation_es": "Propones una alternativa más sensata para manejar archivos grandes.",
+      "situation_en": "You propose a sensible default for upload size limits.",
+      "text": "Capping uploads at ten megabytes sounds like a sensible default for v1.",
+      "cloze_prompt": "Capping uploads at ten megabytes sounds like a ___ default for v1.",
+      "cloze_answer": "sensible",
+      "accepted_answers": [
+        "sensible"
+      ],
+      "trap_category": "false_friends",
+      "micro_rule_es": "'Sensible' = sensato/razonable/prudente (NO 'sensible', que es 'sensitive').",
+      "translation_es": "Limitar las subidas a diez megabytes suena como un valor por defecto sensato para v1.",
+      "connected_speech": [
+        {
+          "written": "sounds like a",
+          "spoken_hint": "saunz-lai-ka (d elidida + enlace)",
+          "phenomenon": "elision"
+        }
+      ],
+      "voice_id": "am_adam",
+      "accent": "en-US",
+      "audio_normal": "/audio/code-reviews-arch/cr-021_normal.mp3",
+      "audio_slow": "/audio/code-reviews-arch/cr-021_slow.mp3",
+      "distractors": [
+        "sensitive",
+        "senseful",
+        "reasonable of"
+      ]
+    },
+    {
+      "id": "cr-022",
+      "cefr": "B2",
+      "situation_es": "Revisas un PR y señalas código muerto que ya se puede borrar.",
+      "situation_en": "You spot dead code in a PR that can safely be removed.",
+      "text": "Since we retired the old endpoint, we can safely get rid of this adapter.",
+      "cloze_prompt": "Since we retired the old endpoint, we can safely ___ this adapter.",
+      "cloze_answer": "get rid of",
+      "accepted_answers": [
+        "get rid of"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Get rid of' = deshacerse de / eliminar código o dependencias obsoletas.",
+      "translation_es": "Como ya retiramos el endpoint viejo, podemos deshacernos de este adaptador sin riesgo.",
+      "connected_speech": [
+        {
+          "written": "get rid of",
+          "spoken_hint": "ge-tri-dov (d+o ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "bf_emma",
+      "accent": "en-GB",
+      "audio_normal": "/audio/code-reviews-arch/cr-022_normal.mp3",
+      "audio_slow": "/audio/code-reviews-arch/cr-022_slow.mp3",
+      "distractors": [
+        "get rid from",
+        "rid off",
+        "get off of"
+      ]
+    },
+    {
+      "id": "cr-023",
+      "cefr": "B2",
+      "situation_es": "Adviertes que el caché podría devolver datos desactualizados.",
+      "situation_en": "You flag a potential stale-cache bug in an architecture review.",
+      "text": "If we don't invalidate this key on updates, users will see stale data.",
+      "cloze_prompt": "If we ___ this key on updates, users will see stale data.",
+      "cloze_answer": "don't invalidate",
+      "accepted_answers": [
+        "don't invalidate",
+        "do not invalidate"
+      ],
+      "trap_category": "tenses_auxiliaries",
+      "micro_rule_es": "En primer condicional: 'If + presente, will + verbo' (nunca 'If we won't invalidate').",
+      "translation_es": "Si no invalidamos esta llave al actualizar, los usuarios verán datos desactualizados.",
+      "connected_speech": [
+        {
+          "written": "don't invalidate",
+          "spoken_hint": "doun-in-va-li-deit (t suavizada)",
+          "phenomenon": "elision"
+        },
+        {
+          "written": "on updates",
+          "spoken_hint": "o-nap-deits (n+u ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "am_adam",
+      "accent": "en-US",
+      "audio_normal": "/audio/code-reviews-arch/cr-023_normal.mp3",
+      "audio_slow": "/audio/code-reviews-arch/cr-023_slow.mp3",
+      "glossary": [
+        {
+          "term": "stale",
+          "meaning_es": "desactualizado o vencido en caché"
+        }
+      ]
+    },
+    {
+      "id": "cr-024",
+      "cefr": "C1",
+      "situation_es": "En un incidente, descartas que la base de datos sea el problema.",
+      "situation_en": "During triage, you rule out the database as the cause.",
+      "text": "Query times look totally flat, so we can rule out the database for now.",
+      "cloze_prompt": "Query times look totally flat, so we can ___ the database for now.",
+      "cloze_answer": "rule out",
+      "accepted_answers": [
+        "rule out"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Rule out' = descartar una hipótesis durante debugging o triage.",
+      "translation_es": "Los tiempos de consulta se ven totalmente planos, así que podemos descartar la base de datos por ahora.",
+      "connected_speech": [
+        {
+          "written": "rule out",
+          "spoken_hint": "ru-laut (l+o ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "for now",
+          "spoken_hint": "fa-nau ('for' débil sin 'r' en UK)",
+          "phenomenon": "weak_form"
+        }
+      ],
+      "voice_id": "bf_emma",
+      "accent": "en-GB",
+      "audio_normal": "/audio/code-reviews-arch/cr-024_normal.mp3",
+      "audio_slow": "/audio/code-reviews-arch/cr-024_slow.mp3",
+      "distractors": [
+        "rule off",
+        "take out",
+        "cross off"
+      ]
+    },
+    {
+      "id": "cr-025",
+      "cefr": "B2",
+      "situation_es": "Respondes a un comentario de PR diciendo que ya subiste el cambio.",
+      "situation_en": "You reply to a review comment saying you've pushed the fix.",
+      "text": "Good point, I've updated the retry backoff and pushed a fresh commit.",
+      "cloze_prompt": "Good point, ___ the retry backoff and pushed a fresh commit.",
+      "cloze_answer": "I've updated",
+      "accepted_answers": [
+        "I've updated",
+        "I have updated"
+      ],
+      "trap_category": "tenses_auxiliaries",
+      "micro_rule_es": "Para anunciar un cambio recién hecho con efecto presente usa Present Perfect: 'I've updated...'.",
+      "translation_es": "Buen punto, ya actualicé el backoff de reintentos y subí un nuevo commit.",
+      "connected_speech": [
+        {
+          "written": "I've updated",
+          "spoken_hint": "ai-vap-dei-did (v+u ligados + flap t)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "pushed a",
+          "spoken_hint": "push-ta (t+a ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "am_adam",
+      "accent": "en-US",
+      "audio_normal": "/audio/code-reviews-arch/cr-025_normal.mp3",
+      "audio_slow": "/audio/code-reviews-arch/cr-025_slow.mp3",
+      "glossary": [
+        {
+          "term": "backoff",
+          "meaning_es": "espera creciente entre reintentos automáticos"
+        }
+      ]
+    },
+    {
+      "id": "cr-026",
+      "cefr": "B2",
+      "situation_es": "Aclaración en diseño: prefieres evitar dependencias nuevas innecesarias.",
+      "situation_en": "You suggest avoiding an extra npm package for a tiny helper.",
+      "text": "Is it worth pulling in a whole new dependency just for date formatting?",
+      "cloze_prompt": "Is it ___ a whole new dependency just for date formatting?",
+      "cloze_answer": "worth pulling in",
+      "accepted_answers": [
+        "worth pulling in"
+      ],
+      "trap_category": "tenses_auxiliaries",
+      "micro_rule_es": "'Worth' SIEMPRE va seguido de verbo-ing: 'Is it worth pulling in...?' (nunca 'worth to pull in').",
+      "translation_es": "¿Vale la pena meter una dependencia nueva entera solo para formatear fechas?",
+      "connected_speech": [
+        {
+          "written": "Is it",
+          "spoken_hint": "i-zit (z+i ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "pulling in a",
+          "spoken_hint": "pu-lin-i-na (enlace continuo)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "bf_emma",
+      "accent": "en-GB",
+      "audio_normal": "/audio/code-reviews-arch/cr-026_normal.mp3",
+      "audio_slow": "/audio/code-reviews-arch/cr-026_slow.mp3"
+    },
+    {
+      "id": "cr-027",
+      "cefr": "C1",
+      "situation_es": "Explicas que la solución actual puede fallar si se reintenta la misma petición dos veces.",
+      "situation_en": "You point out a missing idempotency check in a webhook handler.",
+      "text": "What if Stripe sends this webhook twice? We should make sure it's idempotent.",
+      "cloze_prompt": "What if Stripe sends this webhook twice? We should ___ it's idempotent.",
+      "cloze_answer": "make sure",
+      "accepted_answers": [
+        "make sure"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "'What if...?' abre escenarios hipotéticos al instante; 'make sure' = asegurarse (no 'assure that').",
+      "translation_es": "¿Qué pasa si Stripe envía este webhook dos veces? Deberíamos asegurarnos de que sea idempotente.",
+      "connected_speech": [
+        {
+          "written": "What if",
+          "spoken_hint": "wa-dif (flap t + enlace)",
+          "phenomenon": "flap_t"
+        },
+        {
+          "written": "it's idempotent",
+          "spoken_hint": "it-sai-dem-pou-tnt (s+i ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "am_adam",
+      "accent": "en-US",
+      "audio_normal": "/audio/code-reviews-arch/cr-027_normal.mp3",
+      "audio_slow": "/audio/code-reviews-arch/cr-027_slow.mp3",
+      "glossary": [
+        {
+          "term": "idempotent",
+          "meaning_es": "que puede repetirse varias veces con el mismo resultado seguro"
+        }
+      ]
+    },
+    {
+      "id": "cr-028",
+      "cefr": "B2",
+      "situation_es": "Propones dejar un TODO vinculado a un ticket para no alargar el PR.",
+      "situation_en": "You suggest tracking a follow-up refactor in a separate issue.",
+      "text": "Let's spin off a follow-up ticket for the cleanup so this PR can land today.",
+      "cloze_prompt": "Let's ___ a follow-up ticket for the cleanup so this PR can land today.",
+      "cloze_answer": "spin off",
+      "accepted_answers": [
+        "spin off"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Spin off a ticket' = separar un trabajo derivado a otro ticket; 'land a PR' = mergear un PR.",
+      "translation_es": "Abramos un ticket de seguimiento para la limpieza y así este PR puede entrar hoy.",
+      "connected_speech": [
+        {
+          "written": "spin off a",
+          "spoken_hint": "spi-no-fa (enlace triple)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "bf_emma",
+      "accent": "en-GB",
+      "audio_normal": "/audio/code-reviews-arch/cr-028_normal.mp3",
+      "audio_slow": "/audio/code-reviews-arch/cr-028_slow.mp3",
+      "distractors": [
+        "spin out",
+        "split off",
+        "turn off"
+      ]
+    },
+    {
+      "id": "cr-029",
+      "cefr": "B2",
+      "situation_es": "En un incidente, avisas que estás mirando las gráficas de errores en vivo.",
+      "situation_en": "During an incident, you check dashboards while a fix rolls out.",
+      "text": "I'm keeping an eye on the error dashboard while the canary deploy rolls out.",
+      "cloze_prompt": "I'm ___ the error dashboard while the canary deploy rolls out.",
+      "cloze_answer": "keeping an eye on",
+      "accepted_answers": [
+        "keeping an eye on"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "'Keep an eye on' = vigilar/monitorear de cerca (con 'on', nunca 'in').",
+      "translation_es": "Estoy vigilando el dashboard de errores mientras se despliega el canary.",
+      "connected_speech": [
+        {
+          "written": "an eye on",
+          "spoken_hint": "a-nai-yon (enlace continuo)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "rolls out",
+          "spoken_hint": "roul-zaut (z+o ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "am_adam",
+      "accent": "en-US",
+      "audio_normal": "/audio/code-reviews-arch/cr-029_normal.mp3",
+      "audio_slow": "/audio/code-reviews-arch/cr-029_slow.mp3",
+      "glossary": [
+        {
+          "term": "rolls out",
+          "meaning_es": "se despliega gradualmente a usuarios"
+        },
+        {
+          "term": "canary deploy",
+          "meaning_es": "despliegue primero a un pequeño porcentaje de usuarios"
+        }
+      ]
+    },
+    {
+      "id": "cr-030",
+      "cefr": "C1",
+      "situation_es": "Comentas que el cambio introduce un riesgo sutil de concurrencia.",
+      "situation_en": "You spot a race condition during a review.",
+      "text": "Could two requests hit this check at the same time and trigger a race condition?",
+      "cloze_prompt": "Could two requests hit this check ___ and trigger a race condition?",
+      "cloze_answer": "at the same time",
+      "accepted_answers": [
+        "at the same time"
+      ],
+      "trap_category": "prepositions_es_en",
+      "micro_rule_es": "Siempre es 'at the same time' (con 'at', nunca 'in the same time').",
+      "translation_es": "¿Podrían dos peticiones llegar a esta validación al mismo tiempo y disparar una condición de carrera?",
+      "connected_speech": [
+        {
+          "written": "at the",
+          "spoken_hint": "at-da (rápido y átono)",
+          "phenomenon": "weak_form"
+        },
+        {
+          "written": "trigger a",
+          "spoken_hint": "tri-ge-ra (r+a ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "bf_emma",
+      "accent": "en-GB",
+      "audio_normal": "/audio/code-reviews-arch/cr-030_normal.mp3",
+      "audio_slow": "/audio/code-reviews-arch/cr-030_slow.mp3",
+      "glossary": [
+        {
+          "term": "race condition",
+          "meaning_es": "fallo cuando dos procesos compiten al mismo tiempo"
+        }
+      ]
+    },
+    {
+      "id": "cr-031",
+      "cefr": "B2",
+      "situation_es": "Confirmas que no tienes opinión fuerte sobre el nombre de una variable.",
+      "situation_en": "You signal low ego on a minor naming discussion.",
+      "text": "I don't feel strongly about the naming here, so I'm fine either way.",
+      "cloze_prompt": "I don't ___ about the naming here, so I'm fine either way.",
+      "cloze_answer": "feel strongly",
+      "accepted_answers": [
+        "feel strongly"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "'I don't feel strongly about X' / 'I'm fine either way' = frase clave para destrabar debates menores.",
+      "translation_es": "No tengo una postura fuerte sobre el nombre aquí, así que me parece bien de cualquier forma.",
+      "connected_speech": [
+        {
+          "written": "don't feel",
+          "spoken_hint": "doun-fil (la 't' se omite)",
+          "phenomenon": "elision"
+        },
+        {
+          "written": "fine either",
+          "spoken_hint": "fai-ni-der (n+e ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "am_adam",
+      "accent": "en-US",
+      "audio_normal": "/audio/code-reviews-arch/cr-031_normal.mp3",
+      "audio_slow": "/audio/code-reviews-arch/cr-031_slow.mp3"
+    },
+    {
+      "id": "cr-032",
+      "cefr": "B2",
+      "situation_es": "Explicas cómo agrupar escrituras en lotes reduce bastante la sobrecarga de red.",
+      "situation_en": "You explain how batching writes significantly cuts down on network overhead.",
+      "text": "Batching these writes cuts down on network overhead quite a bit.",
+      "cloze_prompt": "Batching these writes ___ network overhead quite a bit.",
+      "cloze_answer": "cuts down on",
+      "accepted_answers": [
+        "cuts down on"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Cut down on' = reducir el consumo/cantidad de algo; 'quite a bit' = bastante.",
+      "translation_es": "Agrupar estas escrituras reduce bastante la sobrecarga de red.",
+      "connected_speech": [
+        {
+          "written": "down on",
+          "spoken_hint": "dau-non (n+o ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "quite a bit",
+          "spoken_hint": "kwai-ta-bit (enlace continuo)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "bf_emma",
+      "accent": "en-GB",
+      "audio_normal": "/audio/code-reviews-arch/cr-032_normal.mp3",
+      "audio_slow": "/audio/code-reviews-arch/cr-032_slow.mp3",
+      "distractors": [
+        "cuts off on",
+        "cuts down of",
+        "lowers on"
+      ]
+    },
+    {
+      "id": "cr-033",
+      "cefr": "B2",
+      "situation_es": "Durante un incidente, pides no reiniciar los pods todavía hasta capturar un snapshot del heap.",
+      "situation_en": "During an incident, you ask teammates not to restart the pods yet until you grab a heap snapshot.",
+      "text": "Hold off on restarting the pods until we grab a heap snapshot.",
+      "cloze_prompt": "___ restarting the pods until we grab a heap snapshot.",
+      "cloze_answer": "Hold off on",
+      "accepted_answers": [
+        "Hold off on"
+      ],
+      "trap_category": "phrasal_verbs",
+      "micro_rule_es": "'Hold off on + -ing' = esperar/detener momentáneamente una acción antes de ejecutarla.",
+      "translation_es": "Esperen un poco antes de reiniciar los pods hasta que tomemos un snapshot del heap.",
+      "connected_speech": [
+        {
+          "written": "Hold off on",
+          "spoken_hint": "houl-do-fon (tres palabras ligadas)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "grab a",
+          "spoken_hint": "gra-ba (b+a ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "am_adam",
+      "accent": "en-US",
+      "audio_normal": "/audio/code-reviews-arch/cr-033_normal.mp3",
+      "audio_slow": "/audio/code-reviews-arch/cr-033_slow.mp3",
+      "distractors": [
+        "Hold out on",
+        "Wait off on",
+        "Hold on to"
+      ],
+      "glossary": [
+        {
+          "term": "heap snapshot",
+          "meaning_es": "captura de la memoria usada para detectar fugas"
+        }
+      ]
+    },
+    {
+      "id": "cr-034",
+      "cefr": "C1",
+      "situation_es": "En un RFC, explicas qué parte del plan puede fallar primero.",
+      "situation_en": "In an architecture review, you call out the single point of failure.",
+      "text": "My main concern is that the worker queue could become a bottleneck under load.",
+      "cloze_prompt": "My main ___ is that the worker queue could become a bottleneck under load.",
+      "cloze_answer": "concern",
+      "accepted_answers": [
+        "concern"
+      ],
+      "trap_category": "false_friends",
+      "micro_rule_es": "'Concern' = preocupación/inquietud técnica (más profesional en reviews que 'worry' o 'preoccupation').",
+      "translation_es": "Mi principal preocupación es que la cola de workers pueda volverse un cuello de botella bajo carga.",
+      "connected_speech": [
+        {
+          "written": "concern is",
+          "spoken_hint": "kn-suh-niz (sin 'r' en UK + enlace n+i)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "become a",
+          "spoken_hint": "bi-ka-ma (m+a ligados)",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "bf_emma",
+      "accent": "en-GB",
+      "audio_normal": "/audio/code-reviews-arch/cr-034_normal.mp3",
+      "audio_slow": "/audio/code-reviews-arch/cr-034_slow.mp3",
+      "distractors": [
+        "preoccupation",
+        "worry about",
+        "issue of"
+      ],
+      "glossary": [
+        {
+          "term": "bottleneck",
+          "meaning_es": "cuello de botella que frena todo el sistema"
+        }
+      ]
+    },
+    {
+      "id": "cr-035",
+      "cefr": "B2",
+      "situation_es": "Cierras un post-mortem proponiendo una acción concreta con dueño y fecha.",
+      "situation_en": "You wrap up a post-mortem with a concrete preventive action item.",
+      "text": "I'll take the action item to add rate limiting before next week's promo.",
+      "cloze_prompt": "I'll take the ___ to add rate limiting before next week's promo.",
+      "cloze_answer": "action item",
+      "accepted_answers": [
+        "action item"
+      ],
+      "trap_category": "connected_speech",
+      "micro_rule_es": "'Take the action item' = asumir el compromiso concreto de ejecutar un seguimiento tras una reunión.",
+      "translation_es": "Yo tomo el pendiente de agregar rate limiting antes de la promoción de la próxima semana.",
+      "connected_speech": [
+        {
+          "written": "action item",
+          "spoken_hint": "ak-sha-nai-dem (n+i ligados + flap t)",
+          "phenomenon": "flap_t"
+        },
+        {
+          "written": "to add",
+          "spoken_hint": "tu-wad (enlace con 'w')",
+          "phenomenon": "linking"
+        }
+      ],
+      "voice_id": "am_adam",
+      "accent": "en-US",
+      "audio_normal": "/audio/code-reviews-arch/cr-035_normal.mp3",
+      "audio_slow": "/audio/code-reviews-arch/cr-035_slow.mp3",
+      "glossary": [
+        {
+          "term": "rate limiting",
+          "meaning_es": "límite de peticiones permitidas por segundo/minuto"
+        }
+      ]
+    }
+  ],
+  "track": "tech_remote"
+}
