@@ -8,7 +8,7 @@
     {
       "pack_id": "diagnostic-oido",
       "title": "60-Second Real Ear Challenge",
-      "title_es": "Reto Oído Real vs. Inglés de Escuela (60s)",
+      "title_es": "Reto: oído real vs. inglés de escuela (60s)",
       "description_es": "5 frases cotidianas habladas a ritmo natural para descubrir si tu oído ya entiende el inglés real de la calle.",
       "audience": "diagnostic",
       "track": "diagnostic",
@@ -37,7 +37,7 @@
     {
       "pack_id": "diagnostic-calcos",
       "title": "60-Second Spanish Traps Challenge",
-      "title_es": "Reto Calcos ES→EN (60s)",
+      "title_es": "Reto: calcos ES→EN (60s)",
       "description_es": "5 trampas clásicas del español al inglés que casi todos cometemos al hablar, incluso en nivel B2.",
       "audience": "diagnostic",
       "track": "diagnostic",
@@ -66,7 +66,7 @@
     {
       "pack_id": "diagnostic-5",
       "title": "60-Second Remote Tech Challenge",
-      "title_es": "Reto Tech y Trabajo Remoto (60s)",
+      "title_es": "Reto: trabajo remoto y tech (60s)",
       "description_es": "5 frases reales de entrevistas técnicas, standups y equipos remotos para detectar tus puntos ciegos de oído y calcos ES→EN.",
       "audience": "diagnostic",
       "track": "diagnostic",
@@ -95,7 +95,7 @@
     {
       "pack_id": "basics-everyday-a2",
       "title": "Everyday Foundations & Real Ear (A2–B1)",
-      "title_es": "Día a Día y Oído Básico (A2–B1)",
+      "title_es": "Día a día y oído básico (A2–B1)",
       "description_es": "30 frases cotidianas claras y reales: café, saludos, horas, precios, pedir que hablen más lento y charlas de todos los días.",
       "audience": "general",
       "track": "foundations",
@@ -172,7 +172,7 @@
     {
       "pack_id": "travel-conversation-a2",
       "title": "Travel, Restaurants & Social Plans (A2–B1)",
-      "title_es": "Viajes, Restaurantes y Planes (A2–B1)",
+      "title_es": "Viajes, restaurantes y planes (A2–B1)",
       "description_es": "30 frases reales para sobrevivir con calma en aeropuertos, hoteles, restaurantes, transporte y salidas con amigos.",
       "audience": "general",
       "track": "everyday",
@@ -249,7 +249,7 @@
     {
       "pack_id": "es-en-traps-cotidiano",
       "title": "Universal Spanish → English Traps (Everyday)",
-      "title_es": "Calcos Universales ES→EN (Sin Jerga Tech)",
+      "title_es": "Calcos universales ES→EN (sin jerga tech)",
       "description_es": "25 frases de la vida diaria para eliminar de raíz los errores clásicos del español al inglés sin vocabulario técnico.",
       "audience": "general",
       "track": "everyday",
@@ -316,7 +316,7 @@
     {
       "pack_id": "everyday-connected",
       "title": "Everyday Spoken English & Connected Speech",
-      "title_es": "Inglés Cotidiano y Connected Speech",
+      "title_es": "Inglés cotidiano y connected speech",
       "description_es": "30 frases reales de conversaciones diarias, viajes, cafeterías y charlas casuales para destrabar el oído con inglés hablado rápido.",
       "audience": "general",
       "track": "everyday",
@@ -393,7 +393,7 @@
     {
       "pack_id": "remote-standups",
       "title": "Daily Standups & Async Updates",
-      "title_es": "Daily Standups y Updates Remotos",
+      "title_es": "Daily standups y updates remotos",
       "description_es": "35 frases naturales para reportar avances, bloqueos, prioridades y seguimientos en equipos remotos de ingeniería.",
       "audience": "tech_remote",
       "track": "tech_remote",
@@ -480,7 +480,7 @@
     {
       "pack_id": "tech-interviews",
       "title": "Behavioral & Technical Interviews",
-      "title_es": "Entrevistas Técnicas y Conductuales (STAR)",
+      "title_es": "Entrevistas técnicas y conductuales (STAR)",
       "description_es": "45 frases de alto impacto para contar logros, explicar decisiones técnicas, negociar trade-offs y sonar seguro en entrevistas en inglés.",
       "audience": "tech_remote",
       "track": "tech_remote",
@@ -587,7 +587,7 @@
     {
       "pack_id": "code-reviews-arch",
       "title": "Code Reviews, Trade-offs & Incidents",
-      "title_es": "Code Reviews, Arquitectura e Incidentes",
+      "title_es": "Code reviews, arquitectura e incidentes",
       "description_es": "35 frases prácticas para revisar PRs con tacto, debatir arquitectura y coordinar incidentes en producción sin sonar brusco.",
       "audience": "tech_remote",
       "track": "tech_remote",
@@ -674,7 +674,7 @@
     {
       "pack_id": "es-en-traps",
       "title": "Tech & Remote ES→EN Traps",
-      "title_es": "Trampas ES→EN en Trabajo Remoto",
+      "title_es": "Trampas ES→EN en trabajo remoto",
       "description_es": "35 frases diseñadas específicamente para erradicar los errores clásicos que cometen los hispanohablantes B1–B2 al hablar inglés.",
       "audience": "tech_remote",
       "track": "tech_remote",

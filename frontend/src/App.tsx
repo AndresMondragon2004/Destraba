@@ -1,7 +1,6 @@
 import { Suspense, lazy, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   AlertTriangle,
-  AudioWaveform,
   Compass,
   Flame,
   Headphones,
@@ -13,12 +12,19 @@ import {
   Sparkles,
   WifiOff,
 } from 'lucide-react';
-import { DiagnosticQuiz } from './components/DiagnosticQuiz';
+import { DailyProgressBento } from './components/DailyProgressBento';
+import { DestrabaLogoMark, TierIllustration, TrackIllustration } from './components/DestrabaIcons';
 import { OnboardingFlow } from './components/OnboardingFlow';
-import { RoutesCatalog } from './components/RoutesCatalog';
 import { SessionRunner } from './components/SessionRunner';
 import { WeaknessRadar } from './components/WeaknessRadar';
+import { soundEffects } from './engine/soundEffects';
 
+const DiagnosticQuiz = lazy(() =>
+  import('./components/DiagnosticQuiz').then((m) => ({ default: m.DiagnosticQuiz })),
+);
+const RoutesCatalog = lazy(() =>
+  import('./components/RoutesCatalog').then((m) => ({ default: m.RoutesCatalog })),
+);
 const InterviewSimulator = lazy(() =>
   import('./components/InterviewSimulator').then((m) => ({ default: m.InterviewSimulator })),
 );
@@ -117,6 +123,7 @@ export function App() {
   const [preferredMode, setPreferredMode] = useState<'cloze' | 'dictation'>('cloze');
   const [classicRatings, setClassicRatings] = useState(false);
   const [showTechnicalLabels, setShowTechnicalLabels] = useState(false);
+  const [soundEffectsEnabled, setSoundEffectsEnabled] = useState(true);
   const [theme, setTheme] = useState<'dark' | 'light'>(() => {
     try {
       return localStorage.getItem('destraba_theme') === 'light' ? 'light' : 'dark';
@@ -149,6 +156,7 @@ export function App() {
       savedTheme,
       classic,
       techLabels,
+      soundFx,
       onboardingDone,
       remind,
     ] = await Promise.all([
@@ -162,6 +170,7 @@ export function App() {
       getMeta<'dark' | 'light'>('theme', 'dark', db),
       getMeta<boolean>('classicRatings', false, db),
       getMeta<boolean>('showTechnicalLabels', false, db),
+      getMeta<boolean>('soundEffectsEnabled', true, db),
       getMeta<boolean>('onboardingDone', false, db),
       shouldRemindBackup(db),
     ]);
@@ -180,6 +189,8 @@ export function App() {
     setTheme(savedTheme);
     setClassicRatings(classic);
     setShowTechnicalLabels(techLabels);
+    setSoundEffectsEnabled(soundFx);
+    soundEffects.setEnabled(soundFx);
     setBackupReminder(remind);
 
     try {
@@ -193,12 +204,15 @@ export function App() {
 
   useEffect(() => {
     const root = document.documentElement;
+    const metaTheme = document.querySelector('meta[name="theme-color"]');
     if (theme === 'light') {
       root.classList.add('light');
       root.classList.remove('dark');
+      metaTheme?.setAttribute('content', '#FAF7F2');
     } else {
       root.classList.add('dark');
       root.classList.remove('light');
+      metaTheme?.setAttribute('content', '#121118');
     }
     try {
       localStorage.setItem('destraba_theme', theme);
@@ -296,19 +310,19 @@ export function App() {
       {
         slug: 'oido',
         packId: 'diagnostic-oido',
-        badgeEs: '🎧 Oído Real (A2–B1)',
+        badgeEs: 'Oído real (A2–B1)',
         hookEs: '¿Entiendes inglés real o solo inglés de escuela?',
       },
       {
         slug: 'calcos',
         packId: 'diagnostic-calcos',
-        badgeEs: '🇪🇸→🇺🇸 Trampas Clásicas (A2–B1)',
+        badgeEs: 'Trampas clásicas ES→EN (A2–B1)',
         hookEs: '5 frases en inglés que casi todos los hispanohablantes decimos mal',
       },
       {
         slug: 'tech',
         packId: 'diagnostic-5',
-        badgeEs: '💼 Remoto y Tech (B2–C1)',
+        badgeEs: 'Remoto y tech (B2–C1)',
         hookEs: '¿Sobrevives a una entrevista técnica remota en inglés?',
       },
     ];
@@ -433,6 +447,14 @@ export function App() {
     await setMeta('showTechnicalLabels', next, db);
   }, [showTechnicalLabels]);
 
+  const handleToggleSoundEffects = useCallback(async () => {
+    const next = !soundEffectsEnabled;
+    setSoundEffectsEnabled(next);
+    soundEffects.setEnabled(next);
+    await setMeta('soundEffectsEnabled', next, db);
+    if (next) soundEffects.playCorrect();
+  }, [soundEffectsEnabled]);
+
   if (loadError) {
     return (
       <div className="flex min-h-dvh flex-col items-center justify-center p-6 text-center">
@@ -451,9 +473,9 @@ export function App() {
 
   if (!content) {
     return (
-      <div className="flex min-h-dvh flex-col items-center justify-center gap-3">
-        <AudioWaveform className="h-9 w-9 animate-pulse text-emerald-400" />
-        <p className="text-sm text-slate-400">Preparando Destraba...</p>
+      <div className="destraba-canvas flex min-h-dvh flex-col items-center justify-center gap-3">
+        <DestrabaLogoMark className="h-9 w-9 animate-pulse text-emerald-400 light:text-emerald-700" />
+        <p className="text-sm text-[var(--ink-secondary)]">Preparando Destraba...</p>
       </div>
     );
   }
@@ -465,25 +487,35 @@ export function App() {
     activeTrackPackIds.includes(st.packId),
   ).length;
 
+  const trackHeroAccent =
+    activeTrack === 'foundations'
+      ? 'border-amber-500/35 light:border-amber-300'
+      : activeTrack === 'everyday'
+        ? 'border-sky-500/35 light:border-sky-300'
+        : 'border-emerald-500/35 light:border-emerald-300';
+
   return (
-    <div className="min-h-dvh pb-[calc(5rem+env(safe-area-inset-bottom))] sm:pb-10">
+    <div
+      data-track={activeTrack}
+      className="destraba-canvas min-h-dvh pb-[calc(5rem+env(safe-area-inset-bottom))] sm:pb-10"
+    >
       {/* Top Bar */}
-      <header className="sticky top-0 z-30 border-b border-slate-800/80 bg-slate-950/85 backdrop-blur-md light:border-slate-200 light:bg-white/85">
+      <header className="sticky top-0 z-30 border-b border-[var(--border-surface)] bg-[#121118]/85 backdrop-blur-md light:bg-[#FAF7F2]/90">
         <div className="mx-auto flex h-14 max-w-5xl items-center justify-between px-4">
           <button
             type="button"
             onClick={() => setTab('today')}
-            className="flex items-center gap-2 text-left"
+            className="flex items-center gap-2.5 text-left"
           >
-            <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-emerald-500 text-slate-950 shadow-sm shadow-emerald-500/30">
-              <AudioWaveform className="h-5 w-5" />
+            <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-emerald-500 text-stone-950 shadow-sm shadow-emerald-500/30">
+              <DestrabaLogoMark className="h-5 w-5" />
             </div>
             <div>
-              <span className="text-base font-extrabold tracking-tight text-white light:text-slate-950">
+              <span className="font-display text-base font-extrabold tracking-tight text-[var(--ink-primary)]">
                 Destraba
               </span>
-              <span className="ml-1.5 hidden text-xs font-medium text-slate-400 sm:inline light:text-slate-600">
-                Inglés al Oído
+              <span className="ml-1.5 hidden text-xs font-medium text-[var(--ink-muted)] sm:inline">
+                Inglés al oído
               </span>
             </div>
           </button>
@@ -507,8 +539,8 @@ export function App() {
                 }}
                 className={`inline-flex min-h-9 items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition ${
                   tab === id
-                    ? 'bg-emerald-500/15 text-emerald-300 light:bg-emerald-50 light:text-emerald-700'
-                    : 'text-slate-400 hover:bg-slate-800/80 hover:text-slate-200 light:text-slate-600 light:hover:bg-slate-100'
+                    ? 'bg-emerald-500/15 text-emerald-300 light:bg-emerald-100/80 light:text-emerald-900'
+                    : 'text-[var(--ink-secondary)] hover:bg-[var(--bg-subtle)] hover:text-[var(--ink-primary)]'
                 }`}
               >
                 <Icon className="h-3.5 w-3.5" />
@@ -522,16 +554,16 @@ export function App() {
             {isOffline && (
               <span
                 title="Sin conexión — funcionando con packs guardados"
-                className="inline-flex items-center gap-1 rounded-full bg-amber-500/15 px-2.5 py-1 text-[11px] font-semibold text-amber-300 light:text-amber-700"
+                className="inline-flex items-center gap-1 rounded-full bg-amber-500/15 px-2.5 py-1 text-[11px] font-semibold text-amber-300 light:bg-amber-100 light:text-amber-900"
               >
                 <WifiOff className="h-3 w-3" />
-                Offline
+                Sin conexión
               </span>
             )}
 
             {streak > 0 && (
-              <span className="inline-flex items-center gap-1 rounded-full bg-emerald-500/15 px-2.5 py-1 text-xs font-bold text-emerald-300 light:bg-emerald-100 light:text-emerald-800">
-                <Flame className="h-3.5 w-3.5 text-amber-400" />
+              <span className="inline-flex items-center gap-1 rounded-full bg-emerald-500/15 px-2.5 py-1 text-xs font-bold text-emerald-300 light:bg-emerald-100 light:text-emerald-900">
+                <Flame className="h-3.5 w-3.5 text-amber-400 light:text-amber-600" />
                 {streak}d
               </span>
             )}
@@ -539,8 +571,8 @@ export function App() {
             <button
               type="button"
               onClick={() => setSettingsOpen(true)}
-              aria-label="Ajustes, Offline y Respaldo"
-              className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-slate-800 text-slate-300 hover:bg-slate-800 light:border-slate-200 light:text-slate-700 light:hover:bg-slate-100"
+              aria-label="Ajustes, modo sin conexión y respaldo"
+              className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-[var(--border-surface)] bg-[var(--bg-surface)] text-[var(--ink-secondary)] hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)]"
             >
               <Settings className="h-4 w-4" />
             </button>
@@ -549,7 +581,7 @@ export function App() {
       </header>
 
       {/* Main Content */}
-      <main className="mx-auto max-w-5xl px-4 pt-4">
+      <main className="relative z-10 mx-auto max-w-5xl px-4 pt-4">
         {/* 7-day backup reminder */}
         {backupReminder && tab === 'today' && (
           <div className="mb-4 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-amber-500/35 bg-amber-500/10 px-4 py-3 text-xs text-amber-200 light:bg-amber-50 light:text-amber-900">
@@ -581,41 +613,57 @@ export function App() {
 
         {/* TAB: RETOS 60s */}
         {tab === 'challenges' && (
-          <DiagnosticQuiz
-            challenges={viralChallenges}
-            initialSlug={deepLinkChallenge}
-            savedResults={allDiagnostics}
-            onComplete={handleDiagnosticComplete}
-            onStartDaily={() =>
-              launchSession({
-                title: `5 min · ${trackMeta.shortLabel}`,
-                packIds: activeTrackPackIds,
-                limit: 6,
-              })
+          <Suspense
+            fallback={
+              <div className="py-12 text-center text-sm text-[var(--ink-secondary)]">
+                Cargando retos de 60s...
+              </div>
             }
-            onGoHome={() => setTab('today')}
-          />
+          >
+            <DiagnosticQuiz
+              challenges={viralChallenges}
+              initialSlug={deepLinkChallenge}
+              savedResults={allDiagnostics}
+              onComplete={handleDiagnosticComplete}
+              onStartDaily={() =>
+                launchSession({
+                  title: `5 min · ${trackMeta.shortLabel}`,
+                  packIds: activeTrackPackIds,
+                  limit: 6,
+                })
+              }
+              onGoHome={() => setTab('today')}
+            />
+          </Suspense>
         )}
 
         {/* TAB: RUTAS */}
         {tab === 'routes' && (
-          <RoutesCatalog
-            packs={studyPackEntries}
-            unavailablePackIds={content.unavailablePackIds}
-            activeTrack={activeTrack}
-            cardStates={cardStates}
-            offlineVersion={offlineVersion}
-            onStartPack={(pack) =>
-              launchSession({
-                title: pack.title_es,
-                packId: pack.pack_id,
-                limit: 6,
-              })
+          <Suspense
+            fallback={
+              <div className="py-12 text-center text-sm text-[var(--ink-secondary)]">
+                Cargando catálogo de rutas...
+              </div>
             }
-            onRetryLoadPack={handleRetryLoadPack}
-            onSelectTrack={handleSelectTrack}
-            onOfflineChanged={() => setOfflineVersion((v) => v + 1)}
-          />
+          >
+            <RoutesCatalog
+              packs={studyPackEntries}
+              unavailablePackIds={content.unavailablePackIds}
+              activeTrack={activeTrack}
+              cardStates={cardStates}
+              offlineVersion={offlineVersion}
+              onStartPack={(pack) =>
+                launchSession({
+                  title: pack.title_es,
+                  packId: pack.pack_id,
+                  limit: 6,
+                })
+              }
+              onRetryLoadPack={handleRetryLoadPack}
+              onSelectTrack={handleSelectTrack}
+              onOfflineChanged={() => setOfflineVersion((v) => v + 1)}
+            />
+          </Suspense>
         )}
 
         {/* TAB: HABLAR (Everyday A2-B1 + Tech/Remote Interviews B1-C1) */}
@@ -659,24 +707,26 @@ export function App() {
           />
         )}
 
-        {/* TAB: HOY (Warm, Route-Filtered Home) */}
+        {/* TAB: HOY (Editorial Bento Home with Daily Goal Ring + 7-day Calendar) */}
         {tab === 'today' && (
-          <div className="space-y-6 py-2">
-            {/* Quick 1-tap Route & Comfort Tier Pill Bar */}
-            <div className="rounded-2xl border border-slate-800 bg-slate-900/70 p-3.5 light:border-slate-200 light:bg-white">
+          <div className="space-y-5 py-2">
+            {/* Quick 1-tap Route & Comfort Tier Bar */}
+            <div className="surface-card rounded-2xl p-3.5">
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div className="flex flex-wrap items-center gap-2 text-xs">
-                  <span className="rounded-full bg-emerald-500/15 px-3 py-1 font-semibold text-emerald-300 light:bg-emerald-100 light:text-emerald-800">
-                    {trackMeta.emoji} {trackMeta.label}
+                  <span className="inline-flex items-center gap-2 rounded-full bg-emerald-500/12 py-1 pr-3 pl-1.5 font-semibold text-emerald-300 light:bg-emerald-100 light:text-emerald-900">
+                    <TrackIllustration track={activeTrack} active className="h-5 w-5" />
+                    {trackMeta.label}
                   </span>
-                  <span className="rounded-full bg-slate-800 px-3 py-1 font-medium text-slate-200 light:bg-slate-100 light:text-slate-700">
-                    {tierMeta.emoji} {tierMeta.label}
+                  <span className="inline-flex items-center gap-1.5 rounded-full bg-[var(--bg-subtle)] py-1 pr-3 pl-1.5 font-medium text-[var(--ink-primary)]">
+                    <TierIllustration tier={comfortTier} active className="h-5 w-5" />
+                    {tierMeta.label}
                   </span>
                 </div>
                 <button
                   type="button"
                   onClick={() => setRouteQuickPickerOpen((v) => !v)}
-                  className="inline-flex min-h-9 items-center gap-1.5 rounded-lg border border-slate-700 px-3 text-xs font-medium text-slate-300 hover:bg-slate-800 light:border-slate-300 light:text-slate-700"
+                  className="inline-flex min-h-9 items-center gap-1.5 rounded-lg border border-[var(--border-strong)] bg-[var(--bg-subtle)] px-3 text-xs font-medium text-[var(--ink-primary)] hover:border-emerald-400/50"
                 >
                   <SlidersHorizontal className="h-3.5 w-3.5" />
                   {routeQuickPickerOpen ? 'Cerrar' : 'Cambiar ruta o apoyo'}
@@ -684,41 +734,55 @@ export function App() {
               </div>
 
               {routeQuickPickerOpen && (
-                <div className="mt-3.5 grid gap-3 border-t border-slate-800 pt-3.5 sm:grid-cols-2 light:border-slate-200">
+                <div className="animate-card-enter mt-3.5 grid gap-3 border-t border-[var(--border-surface)] pt-3.5 sm:grid-cols-2">
                   <div className="space-y-1.5">
-                    <p className="text-[11px] font-semibold text-slate-400 uppercase">Ruta activa</p>
+                    <p className="text-[11px] font-semibold text-[var(--ink-muted)] uppercase">
+                      Ruta activa
+                    </p>
                     <div className="flex flex-wrap gap-1.5">
                       {(['foundations', 'everyday', 'tech_remote'] as const).map((t) => (
                         <button
                           key={t}
                           type="button"
                           onClick={() => handleSelectTrack(t)}
-                          className={`min-h-10 rounded-xl px-3 text-xs font-semibold transition ${
+                          className={`group inline-flex min-h-10 items-center gap-1.5 rounded-xl px-2.5 text-xs font-semibold transition ${
                             activeTrack === t
-                              ? 'bg-emerald-500 text-slate-950'
-                              : 'border border-slate-700 text-slate-300 light:border-slate-300 light:text-slate-700'
+                              ? 'bg-emerald-500 text-stone-950'
+                              : 'border border-[var(--border-surface)] bg-[var(--bg-subtle)] text-[var(--ink-primary)]'
                           }`}
                         >
-                          {TRACK_META[t].emoji} {TRACK_META[t].shortLabel}
+                          <TrackIllustration
+                            track={t}
+                            active={activeTrack === t}
+                            className="h-5 w-5"
+                          />
+                          {TRACK_META[t].shortLabel}
                         </button>
                       ))}
                     </div>
                   </div>
                   <div className="space-y-1.5">
-                    <p className="text-[11px] font-semibold text-slate-400 uppercase">Nivel de apoyo</p>
+                    <p className="text-[11px] font-semibold text-[var(--ink-muted)] uppercase">
+                      Nivel de apoyo
+                    </p>
                     <div className="flex flex-wrap gap-1.5">
                       {(['guided', 'assisted', 'pro'] as const).map((tier) => (
                         <button
                           key={tier}
                           type="button"
                           onClick={() => handleSelectComfortTier(tier)}
-                          className={`min-h-10 rounded-xl px-3 text-xs font-semibold transition ${
+                          className={`group inline-flex min-h-10 items-center gap-1.5 rounded-xl px-2.5 text-xs font-semibold transition ${
                             comfortTier === tier
-                              ? 'bg-emerald-500 text-slate-950'
-                              : 'border border-slate-700 text-slate-300 light:border-slate-300 light:text-slate-700'
+                              ? 'bg-emerald-500 text-stone-950'
+                              : 'border border-[var(--border-surface)] bg-[var(--bg-subtle)] text-[var(--ink-primary)]'
                           }`}
                         >
-                          {COMFORT_TIER_META[tier].emoji} {COMFORT_TIER_META[tier].shortLabel}
+                          <TierIllustration
+                            tier={tier}
+                            active={comfortTier === tier}
+                            className="h-5 w-5"
+                          />
+                          {COMFORT_TIER_META[tier].shortLabel}
                         </button>
                       ))}
                     </div>
@@ -727,20 +791,29 @@ export function App() {
               )}
             </div>
 
-            {/* Hero Daily 5-min Action + Speaking Spotlight */}
+            {/* Bento Row 1: Daily 5-min Hero (7 cols) + Daily Goal Ring & 7-day Calendar (5 cols) */}
             <div className="grid gap-4 lg:grid-cols-12">
-              <div className="flex flex-col justify-between rounded-3xl border border-emerald-500/30 bg-gradient-to-br from-slate-900 via-slate-900 to-emerald-950/40 p-6 shadow-xl lg:col-span-7 light:border-emerald-300 light:from-white light:via-white light:to-emerald-50">
-                <div>
-                  <div className="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/15 px-3 py-1 text-xs font-semibold text-emerald-300 light:text-emerald-700">
-                    <Sparkles className="h-3.5 w-3.5" />
-                    <span>5 minutos al día · Audio Natural y Claro · 100% Gratis</span>
+              <div
+                className={`surface-card flex flex-col justify-between rounded-3xl p-6 lg:col-span-7 ${trackHeroAccent}`}
+              >
+                <div className="flex items-start justify-between gap-4">
+                  <div>
+                    <div className="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/12 px-3 py-1 text-xs font-semibold text-emerald-300 light:bg-emerald-100 light:text-emerald-900">
+                      <Sparkles className="h-3.5 w-3.5" />
+                      <span>5 minutos al día · audio natural y claro · gratis</span>
+                    </div>
+                    <h1 className="mt-3 text-2xl font-extrabold tracking-tight text-[var(--ink-primary)] sm:text-3xl">
+                      Tu entrenamiento de hoy
+                    </h1>
+                    <p className="mt-2 text-sm leading-relaxed text-[var(--ink-secondary)]">
+                      {trackMeta.subtitle}
+                    </p>
                   </div>
-                  <h1 className="mt-3 text-2xl font-extrabold tracking-tight text-white sm:text-3xl light:text-slate-950">
-                    Tu entrenamiento de hoy
-                  </h1>
-                  <p className="mt-2 text-sm text-slate-300 light:text-slate-600">
-                    {trackMeta.subtitle}
-                  </p>
+                  <TrackIllustration
+                    track={activeTrack}
+                    active
+                    className="hidden h-14 w-14 shrink-0 sm:block"
+                  />
                 </div>
 
                 <div className="mt-6 flex flex-wrap items-center gap-3">
@@ -753,7 +826,7 @@ export function App() {
                         limit: 6,
                       })
                     }
-                    className="inline-flex min-h-12 items-center gap-2 rounded-xl bg-emerald-500 px-5 py-3 text-sm font-bold text-slate-950 shadow-lg shadow-emerald-500/20 transition hover:bg-emerald-400"
+                    className="btn-tactile inline-flex min-h-12 items-center gap-2 rounded-xl bg-emerald-500 px-5 py-3 text-sm font-bold text-stone-950 hover:bg-emerald-400"
                   >
                     <Play className="h-4 w-4 fill-current" />
                     {dueCountInTrack > 0
@@ -767,44 +840,59 @@ export function App() {
                       setDeepLinkChallenge(null);
                       setTab('challenges');
                     }}
-                    className="inline-flex min-h-12 items-center gap-2 rounded-xl border border-slate-700 px-4 py-3 text-xs font-semibold text-slate-200 hover:bg-slate-800 light:border-slate-300 light:text-slate-700"
+                    className="btn-tactile inline-flex min-h-12 items-center gap-2 rounded-xl border border-[var(--border-strong)] bg-[var(--bg-subtle)] px-4 py-3 text-xs font-semibold text-[var(--ink-primary)]"
                   >
-                    <Headphones className="h-4 w-4 text-emerald-400" />
+                    <Headphones className="h-4 w-4 text-emerald-400 light:text-emerald-700" />
                     Retos de 60s
                   </button>
                 </div>
 
-                <div className="mt-5 flex flex-wrap gap-4 border-t border-slate-800/80 pt-4 text-xs text-slate-400 light:border-slate-200">
+                <div className="mt-5 flex flex-wrap gap-4 border-t border-[var(--border-surface)] pt-4 text-xs text-[var(--ink-secondary)]">
                   <span>
-                    <strong className="text-slate-100 light:text-slate-900">
-                      {seenInActiveTrack}
-                    </strong>{' '}
-                    / {activeTrackCards.length} frases en esta ruta
+                    <strong className="text-[var(--ink-primary)]">{seenInActiveTrack}</strong> /{' '}
+                    {activeTrackCards.length} frases en esta ruta
                   </span>
                   <span>
-                    <strong className="text-slate-100 light:text-slate-900">
-                      {reviewLogs.length}
-                    </strong>{' '}
+                    <strong className="text-[var(--ink-primary)]">{reviewLogs.length}</strong>{' '}
                     repasos totales
-                  </span>
-                  <span>
-                    <strong className="text-slate-100 light:text-slate-900">{streak}</strong> días de
-                    racha
                   </span>
                 </div>
               </div>
 
-              {/* Speaking Day 1 vs Day 7 Spotlight */}
-              <div className="flex flex-col justify-between rounded-3xl border border-violet-500/30 bg-slate-900/80 p-6 lg:col-span-5 light:border-violet-200 light:bg-white">
+              <div className="lg:col-span-5">
+                <DailyProgressBento reviewLogs={reviewLogs} streak={streak} dailyGoal={6} />
+              </div>
+            </div>
+
+            {/* Bento Row 2: Weakness Radar (7 cols) + Speaking Day 1 vs Day 7 Spotlight (5 cols) */}
+            <div className="grid gap-4 lg:grid-cols-12">
+              <div className="lg:col-span-7">
+                <WeaknessRadar
+                  stats={radar.stats}
+                  weakestCategory={radar.weakestCategory}
+                  sprintFallbackCategory={radar.sprintFallbackCategory}
+                  hasData={radar.hasData}
+                  onStartSprint={(category: TrapCategory) =>
+                    launchSession({
+                      title: `Sprint 3 min · ${TRAP_CATEGORY_LABELS[category].shortLabel}`,
+                      packIds: activeTrackPackIds,
+                      trapCategory: category,
+                      limit: 4,
+                    })
+                  }
+                />
+              </div>
+
+              <div className="surface-card flex flex-col justify-between rounded-3xl p-6 lg:col-span-5">
                 <div>
-                  <span className="inline-flex items-center gap-1.5 rounded-full bg-violet-500/15 px-3 py-1 text-xs font-semibold text-violet-300 light:text-violet-700">
+                  <span className="inline-flex items-center gap-1.5 rounded-full bg-indigo-500/15 px-3 py-1 text-xs font-semibold text-indigo-300 light:bg-indigo-100 light:text-indigo-900">
                     <Mic className="h-3.5 w-3.5" />
-                    Hablar · Día 1 vs. Día 7
+                    Hablar · día 1 vs. día 7
                   </span>
-                  <h2 className="mt-3 text-xl font-bold text-white light:text-slate-950">
+                  <h2 className="mt-3 text-xl font-extrabold tracking-tight text-[var(--ink-primary)]">
                     Suelta la lengua sin miedo ni juicios
                   </h2>
-                  <p className="mt-2 text-sm text-slate-300 light:text-slate-600">
+                  <p className="mt-2 text-sm leading-relaxed text-[var(--ink-secondary)]">
                     Practica 8 situaciones cotidianas (café, viajes, presentarte) o 15 preguntas de
                     entrevistas remotas. Graba hoy y compara tu fluidez en 7 días.
                   </p>
@@ -813,7 +901,7 @@ export function App() {
                 <button
                   type="button"
                   onClick={() => setTab('speak')}
-                  className="mt-5 inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-xl bg-violet-500/20 px-4 py-2.5 text-sm font-semibold text-violet-200 ring-1 ring-violet-500/40 transition hover:bg-violet-500/30 light:bg-violet-50 light:text-violet-800"
+                  className="btn-tactile mt-5 inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-xl bg-indigo-500/20 px-4 py-2.5 text-sm font-semibold text-indigo-200 ring-1 ring-indigo-400/40 hover:bg-indigo-500/28 light:bg-indigo-50 light:text-indigo-900"
                 >
                   <Mic className="h-4 w-4" />
                   Ir a practicar voz
@@ -821,36 +909,20 @@ export function App() {
               </div>
             </div>
 
-            {/* Weakness Radar (Sprints filtered by activeTrack!) */}
-            <WeaknessRadar
-              stats={radar.stats}
-              weakestCategory={radar.weakestCategory}
-              sprintFallbackCategory={radar.sprintFallbackCategory}
-              hasData={radar.hasData}
-              onStartSprint={(category: TrapCategory) =>
-                launchSession({
-                  title: `Sprint 3 min · ${TRAP_CATEGORY_LABELS[category].shortLabel}`,
-                  packIds: activeTrackPackIds,
-                  trapCategory: category,
-                  limit: 4,
-                })
-              }
-            />
-
             {/* Quick link to full Routes catalog */}
-            <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-slate-800 bg-slate-900/60 p-4 light:border-slate-200 light:bg-white">
+            <div className="surface-card flex flex-wrap items-center justify-between gap-3 rounded-2xl p-4">
               <div>
-                <p className="text-sm font-bold text-white light:text-slate-950">
+                <p className="text-sm font-bold text-[var(--ink-primary)]">
                   Explora los {studyPackEntries.length} packs y descárgalos para modo avión
                 </p>
-                <p className="text-xs text-slate-400 light:text-slate-600">
-                  Desde Día a Día A2 y Viajes hasta Entrevistas Técnicas y Code Reviews.
+                <p className="text-xs text-[var(--ink-secondary)]">
+                  Desde día a día A2 y viajes hasta entrevistas técnicas y code reviews.
                 </p>
               </div>
               <button
                 type="button"
                 onClick={() => setTab('routes')}
-                className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-emerald-500/40 bg-emerald-500/10 px-4 py-2 text-xs font-semibold text-emerald-300 hover:bg-emerald-500/20 light:bg-emerald-50 light:text-emerald-800"
+                className="btn-tactile inline-flex min-h-11 items-center gap-2 rounded-xl border border-emerald-500/40 bg-emerald-500/12 px-4 py-2 text-xs font-semibold text-emerald-300 hover:bg-emerald-500/20 light:bg-emerald-50 light:text-emerald-900"
               >
                 <Compass className="h-4 w-4" />
                 Ver todas las rutas →
@@ -861,7 +933,7 @@ export function App() {
       </main>
 
       {/* Mobile Bottom 4-Tab Navigation with safe-area-inset-bottom */}
-      <nav className="fixed inset-x-0 bottom-0 z-30 border-t border-slate-800 bg-slate-950/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-md sm:hidden light:border-slate-200 light:bg-white/95">
+      <nav className="fixed inset-x-0 bottom-0 z-30 border-t border-[var(--border-surface)] bg-[#121118]/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-md sm:hidden light:bg-[#FAF7F2]/95">
         <div className="flex h-16 items-center justify-around px-2">
           {(
             [
@@ -879,7 +951,9 @@ export function App() {
                 setTab(id);
               }}
               className={`flex min-h-12 flex-col items-center justify-center gap-0.5 rounded-xl px-3 py-1 text-[11px] font-semibold ${
-                tab === id ? 'text-emerald-400 light:text-emerald-700' : 'text-slate-400'
+                tab === id
+                  ? 'text-emerald-400 light:text-emerald-800'
+                  : 'text-[var(--ink-muted)]'
               }`}
             >
               <Icon className="h-5 w-5" />
@@ -897,10 +971,12 @@ export function App() {
             theme={theme}
             classicRatings={classicRatings}
             showTechnicalLabels={showTechnicalLabels}
+            soundEffectsEnabled={soundEffectsEnabled}
             storagePersisted={storagePersisted}
             onToggleTheme={handleToggleTheme}
             onToggleClassicRatings={handleToggleClassicRatings}
             onToggleTechnicalLabels={handleToggleTechnicalLabels}
+            onToggleSoundEffects={handleToggleSoundEffects}
             onProgressImported={async () => {
               await refreshDbState();
             }}

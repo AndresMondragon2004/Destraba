@@ -7,15 +7,14 @@ import {
   Copy,
   Download,
   Headphones,
-  Play,
   RotateCcw,
   Share2,
   Sparkles,
-  Turtle,
   XCircle,
 } from 'lucide-react';
 import { audioPlayer } from '../engine/audioPlayer';
 import { buildChoiceOptions, evaluateCloze, type ClozeResult } from '../engine/diff';
+import { soundEffects } from '../engine/soundEffects';
 import {
   buildDiagnosticSummary,
   type DiagnosticAnswerRecord,
@@ -27,7 +26,9 @@ import {
   type CadencePack,
   type ChallengeSlug,
 } from '../types/content';
+import { ConfettiBurst } from './DestrabaIcons';
 import { GlossaryPopover, GlossaryText, useGlossaryPopover } from './GlossaryText';
+import { LiveAudioControls } from './LiveAudioControls';
 import { renderDiagnosticSharePng } from './ShareCardCanvas';
 
 interface ChallengeEntry {
@@ -177,6 +178,9 @@ export function DiagnosticQuiz({
       allowNearMiss: !fromChoice,
     });
     setChecked(res);
+    if (res.status === 'exact') soundEffects.playCorrect();
+    else if (res.status === 'near_miss') soundEffects.playNearMiss();
+    else soundEffects.playSoftNudge();
   };
 
   const handleSubmit = (e?: React.FormEvent) => {
@@ -222,6 +226,7 @@ export function DiagnosticQuiz({
       });
       setSummary(result);
       setPhase('result');
+      soundEffects.playComplete();
       await onComplete(result);
     }
   };
@@ -301,8 +306,8 @@ export function DiagnosticQuiz({
           <h1 className="mt-2 text-2xl font-extrabold tracking-tight text-white sm:text-3xl light:text-slate-950">
             Pon a prueba tu oído en 5 frases reales
           </h1>
-          <p className="mt-1 text-sm text-slate-400 light:text-slate-600">
-            Elige un reto, descubre tu Arquetipo de Oído y comparte tu tarjeta en redes o con tus
+          <p className="mt-1 text-sm text-[var(--ink-secondary)]">
+            Elige un reto, descubre tu arquetipo de oído y comparte tu tarjeta en redes o con tus
             amigos.
           </p>
         </div>
@@ -418,7 +423,8 @@ export function DiagnosticQuiz({
   if (phase === 'result' && summary) {
     return (
       <section className="mx-auto max-w-2xl space-y-5 py-4">
-        <div className="rounded-3xl border border-emerald-500/30 bg-slate-900/90 p-6 shadow-xl sm:p-8 light:border-emerald-300 light:bg-white">
+        <div className="surface-card animate-card-enter relative overflow-hidden rounded-3xl p-6 sm:p-8">
+          <ConfettiBurst />
           <div className="flex items-start justify-between gap-4">
             <div>
               <p className="text-xs font-semibold tracking-wider text-emerald-400 uppercase light:text-emerald-700">
@@ -567,44 +573,24 @@ export function DiagnosticQuiz({
         </div>
       </div>
 
-      <div className="rounded-2xl border border-slate-800 bg-slate-900/90 p-5 shadow-xl sm:p-6 light:border-slate-200 light:bg-white">
-        <p className="text-xs font-medium text-slate-400 light:text-slate-600">{card.situation_es}</p>
+      <div className="surface-card animate-card-enter rounded-2xl p-5 sm:p-6">
+        <p className="mb-3.5 text-xs font-medium text-[var(--ink-secondary)]">
+          {card.situation_es}
+        </p>
 
-        {/* Clean Natural / Claro audio buttons */}
-        <div className="mt-4 flex flex-wrap items-center gap-2.5">
-          <button
-            type="button"
-            onClick={() => playTrack(card.audio_normal, 'normal')}
-            className={`inline-flex min-h-11 items-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition ${
-              playingTrack === 'normal'
-                ? 'bg-emerald-400 text-slate-950 ring-2 ring-emerald-300/60'
-                : 'bg-emerald-500 text-slate-950 hover:bg-emerald-400'
-            }`}
-          >
-            <Play className="h-4 w-4 fill-current" />
-            Natural
-          </button>
-
-          <button
-            type="button"
-            onClick={() => playTrack(card.audio_slow, 'slow')}
-            className={`inline-flex min-h-11 items-center gap-2 rounded-xl border px-4 py-2.5 text-sm font-medium transition ${
-              playingTrack === 'slow'
-                ? 'border-sky-400 bg-sky-500/20 text-sky-200'
-                : 'border-slate-700 text-slate-200 hover:bg-slate-800 light:border-slate-300 light:text-slate-700'
-            }`}
-          >
-            <Turtle className="h-4 w-4" />
-            Claro
-          </button>
-
-          <span className="ml-auto rounded-full bg-slate-800 px-2.5 py-1 text-xs text-slate-300 light:bg-slate-100 light:text-slate-600">
-            {voiceMeta.name} · {voiceMeta.accent}
-          </span>
-        </div>
+        {/* Live Waveform Natural / Claro audio controls */}
+        <LiveAudioControls
+          seedId={card.id}
+          normalUrl={card.audio_normal}
+          slowUrl={card.audio_slow}
+          playingTrack={playingTrack}
+          voiceLabel={`${voiceMeta.name} · ${voiceMeta.accent}`}
+          onPlayNormal={() => void playTrack(card.audio_normal, 'normal')}
+          onPlaySlow={() => void playTrack(card.audio_slow, 'slow')}
+        />
 
         {audioError && (
-          <p className="mt-3 rounded-lg bg-amber-500/10 px-3 py-2 text-xs text-amber-300 light:text-amber-800">
+          <p className="mt-3 rounded-lg bg-amber-500/10 px-3 py-2 text-xs text-amber-300 light:bg-amber-50 light:text-amber-900">
             {audioError}
           </p>
         )}

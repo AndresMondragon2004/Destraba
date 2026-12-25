@@ -1,9 +1,51 @@
 import { describe, expect, it, vi } from 'vitest';
+import { buildWeeklyCalendar } from '../components/DailyProgressBento';
 import { hasVisibleGlossaryTerm } from '../components/GlossaryText';
 import { renderDiagnosticSharePng } from '../components/ShareCardCanvas';
-import { buildDiagnosticSummary } from '../engine/weakness';
+import { buildDiagnosticSummary, type ReviewLogEntry } from '../engine/weakness';
 
-describe('UI helpers — Glossary visibility & ShareCardCanvas vertical budget', () => {
+describe('UI helpers — Glossary visibility, Weekly Bento & ShareCardCanvas', () => {
+  it('computes Mon-Sun weekly calendar and today count accurately', () => {
+    // 2026-06-10 is a Wednesday (index 2 in L M X J V S D)
+    const now = new Date('2026-06-10T15:00:00');
+    const logs: ReviewLogEntry[] = [
+      {
+        cardId: 'ba-001',
+        packId: 'basics-everyday-a2',
+        trapCategory: 'connected_speech',
+        rating: 3,
+        mode: 'choices',
+        wasCorrect: true,
+        reviewedAt: '2026-06-08T11:00:00', // Monday
+      },
+      {
+        cardId: 'ba-002',
+        packId: 'basics-everyday-a2',
+        trapCategory: 'connected_speech',
+        rating: 3,
+        mode: 'choices',
+        wasCorrect: true,
+        reviewedAt: '2026-06-10T09:00:00', // Wednesday (today)
+      },
+      {
+        cardId: 'ba-003',
+        packId: 'basics-everyday-a2',
+        trapCategory: 'connected_speech',
+        rating: 3,
+        mode: 'choices',
+        wasCorrect: true,
+        reviewedAt: '2026-06-10T09:05:00', // Wednesday (today)
+      },
+    ];
+
+    const week = buildWeeklyCalendar(logs, now);
+    expect(week.todayCount).toBe(2);
+    expect(week.days.map((d) => d.letter)).toEqual(['L', 'M', 'X', 'J', 'V', 'S', 'D']);
+    expect(week.days[0]!.count).toBe(1);
+    expect(week.days[2]!.isToday).toBe(true);
+    expect(week.days[2]!.count).toBe(2);
+    expect(week.days[3]!.isFuture).toBe(true);
+  });
   it('hides glossary tip when all glossary terms sit inside the blank (e.g. ba-016)', () => {
     const ba016Prompt = 'Could you ___ with these bags for a second?';
     const [beforeBlank = '', afterBlank = ''] = ba016Prompt.split('___');

@@ -362,29 +362,29 @@ export function InterviewSimulator({ interviewPack, activeTrack }: InterviewSimu
   return (
     <section className="space-y-5 py-2">
       {/* Header + Sub-tabs + Storage Meter */}
-      <div className="space-y-4 rounded-2xl border border-slate-800 bg-slate-900/80 p-5 light:border-slate-200 light:bg-white">
+      <div className="surface-card space-y-4 rounded-2xl p-5">
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div>
-            <p className="text-xs font-semibold tracking-wide text-violet-400 uppercase light:text-violet-700">
-              Simulador de Voz · Día 1 vs. Día 7
+            <p className="text-xs font-semibold tracking-wide text-indigo-400 uppercase light:text-indigo-700">
+              Simulador de voz · día 1 vs. día 7
             </p>
-            <h2 className="mt-1 text-xl font-bold text-white light:text-slate-950">
+            <h2 className="mt-1 text-xl font-extrabold text-[var(--ink-primary)]">
               Escucha tu propio salto en fluidez en 7 días
             </h2>
-            <p className="mt-1 text-xs text-slate-400 light:text-slate-600">
-              Graba tu respuesta hoy (30–60s) solo en tu dispositivo. Vuelve en una semana y compara
-              Día 1 vs. Día 7 lado a lado.
+            <p className="mt-1 text-xs text-[var(--ink-secondary)]">
+              Graba tu respuesta hoy (30–60 s) solo en tu dispositivo. Vuelve en una semana y
+              compara día 1 vs. día 7 lado a lado.
             </p>
           </div>
 
           <div className="flex flex-wrap items-center gap-3">
-            <div className="flex items-center gap-2 rounded-xl border border-slate-800 bg-slate-950/70 px-3.5 py-2 text-xs light:border-slate-200 light:bg-slate-50">
-              <HardDrive className="h-4 w-4 text-violet-400" />
+            <div className="surface-subtle flex items-center gap-2 rounded-xl px-3.5 py-2 text-xs">
+              <HardDrive className="h-4 w-4 text-indigo-400 light:text-indigo-700" />
               <div>
-                <p className="font-semibold text-slate-200 light:text-slate-800">
+                <p className="font-semibold text-[var(--ink-primary)]">
                   {storage.totalMegabytes.toFixed(2)} MB usados
                 </p>
-                <p className="text-[11px] text-slate-400">
+                <p className="text-[11px] text-[var(--ink-muted)]">
                   {storage.clipCount} grabaciones · {storage.promptsAttempted}/
                   {interviewPack.prompts.length} retos
                 </p>
@@ -427,24 +427,24 @@ export function InterviewSimulator({ interviewPack, activeTrack }: InterviewSimu
           <button
             type="button"
             onClick={() => handleSwitchSubTab('everyday')}
-            className={`min-h-11 rounded-xl px-4 py-2 text-xs font-semibold transition ${
+            className={`btn-tactile min-h-11 rounded-xl px-4 py-2 text-xs font-semibold transition ${
               subTab === 'everyday'
-                ? 'bg-emerald-500 text-slate-950'
-                : 'border border-slate-700 text-slate-300 hover:bg-slate-800 light:border-slate-300 light:text-slate-700'
+                ? 'bg-emerald-500 text-stone-950'
+                : 'border border-[var(--border-surface)] bg-[var(--bg-subtle)] text-[var(--ink-secondary)] hover:text-[var(--ink-primary)]'
             }`}
           >
-            💬 Conversación Real (A2–B1 · 8 retos)
+            Conversación real (A2–B1 · 8 retos)
           </button>
           <button
             type="button"
             onClick={() => handleSwitchSubTab('tech_remote')}
-            className={`min-h-11 rounded-xl px-4 py-2 text-xs font-semibold transition ${
+            className={`btn-tactile min-h-11 rounded-xl px-4 py-2 text-xs font-semibold transition ${
               subTab === 'tech_remote'
-                ? 'bg-violet-500 text-white'
-                : 'border border-slate-700 text-slate-300 hover:bg-slate-800 light:border-slate-300 light:text-slate-700'
+                ? 'bg-indigo-500 text-white'
+                : 'border border-[var(--border-surface)] bg-[var(--bg-subtle)] text-[var(--ink-secondary)] hover:text-[var(--ink-primary)]'
             }`}
           >
-            💼 Entrevistas Remotas & Tech (B1–C1 · 15 retos)
+            Entrevistas remotas y tech (B1–C1 · 15 retos)
           </button>
         </div>
       </div>

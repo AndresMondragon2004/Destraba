@@ -167,10 +167,10 @@ export function buildDiagnosticSummary(
   const challengeTitleEs =
     options.challengeTitleEs ??
     (challengeSlug === 'oido'
-      ? 'Reto Oído Real (60s)'
+      ? 'Reto: oído real (60s)'
       : challengeSlug === 'calcos'
-        ? 'Reto Calcos ES→EN (60s)'
-        : 'Reto Tech Remoto (60s)');
+        ? 'Reto: calcos ES→EN (60s)'
+        : 'Reto: trabajo remoto y tech (60s)');
 
   const total = answers.length;
   const score = answers.filter((a) => a.isCorrect).length;
@@ -190,17 +190,17 @@ export function buildDiagnosticSummary(
   let diagnosisEs = '';
 
   if (score === total) {
-    archetypeTitleEs = 'Oído de Radar';
+    archetypeTitleEs = 'Oído de radar';
     headlineEs = 'Oído afilado para inglés real';
     diagnosisEs =
       'Captaste las reducciones y trampas ES→EN sin caer en calcos. Tu mayor ganancia ahora está en entrenar fluidez y soltura al hablar.';
   } else if (score >= 3) {
-    archetypeTitleEs = 'Lector en Despegue';
+    archetypeTitleEs = 'Lector en despegue';
     headlineEs = 'Buena base, pero hay fugas puntuales';
     const weakNames = weakCategories.map((c) => TRAP_CATEGORY_LABELS[c].label).join(' y ');
     diagnosisEs = `Entiendes la idea general, pero se te escaparon detalles en ${weakNames}. 5 minutos al día atacando esos patrones cierran la brecha rápido.`;
   } else if (score >= 1) {
-    archetypeTitleEs = 'Oído de Libro de Texto';
+    archetypeTitleEs = 'Oído de libro de texto';
     headlineEs = 'Lees bien, pero tu oído aún busca palabras separadas';
     const weakNames = weakCategories
       .slice(0, 3)
@@ -208,10 +208,10 @@ export function buildDiagnosticSummary(
       .join(', ');
     diagnosisEs = `Es lo más común cuando aprendiste leyendo: en la vida real las palabras se unen y se acortan. Tus prioridades hoy: ${weakNames}.`;
   } else {
-    archetypeTitleEs = 'Modo Calentamiento';
+    archetypeTitleEs = 'Modo calentamiento';
     headlineEs = '¡Punto de partida perfecto para destrabar el oído!';
     diagnosisEs =
-      'Arranca en el nivel "Paso a paso" con audio Claro y opciones guiadas: en pocos días notarás cómo las frases dejan de sonar como un bloque rápido.';
+      'Arranca en el nivel "Paso a paso" con audio claro y opciones guiadas: en pocos días notarás cómo las frases dejan de sonar como un bloque rápido.';
   }
 
   const weakShort =

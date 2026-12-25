@@ -88,26 +88,26 @@ export async function renderDiagnosticSharePng(
   const ctx = canvas.getContext('2d');
   if (!ctx) return null;
 
-  // Background gradient
+  // Warm audio-studio background gradient matching Destraba #121118 identity
   const bg = ctx.createLinearGradient(0, 0, size, size);
-  bg.addColorStop(0, '#020617');
-  bg.addColorStop(0.6, '#0f172a');
-  bg.addColorStop(1, '#064e3b');
+  bg.addColorStop(0, '#121118');
+  bg.addColorStop(0.55, '#1a1923');
+  bg.addColorStop(1, '#0c3b2e');
   ctx.fillStyle = bg;
   ctx.fillRect(0, 0, size, size);
 
   // Outer card frame (y = 56..1024)
   drawRoundRect(ctx, 56, 56, size - 112, size - 112, 44);
-  ctx.fillStyle = 'rgba(15, 23, 42, 0.88)';
+  ctx.fillStyle = 'rgba(26, 25, 35, 0.92)';
   ctx.fill();
   ctx.lineWidth = 3;
   ctx.strokeStyle = 'rgba(16, 185, 129, 0.45)';
   ctx.stroke();
 
-  // Brand header
+  // Brand header (RAE sentence case with clean Plus Jakarta Sans / Inter font)
   ctx.fillStyle = '#34d399';
-  ctx.font = '700 30px Inter, system-ui, sans-serif';
-  ctx.fillText('DESTRABA · INGLÉS AL OÍDO', 112, 134);
+  ctx.font = '700 30px "Plus Jakarta Sans Variable", "Plus Jakarta Sans", Inter, system-ui, sans-serif';
+  ctx.fillText('Destraba · Inglés al oído', 112, 134);
 
   ctx.fillStyle = '#94a3b8';
   ctx.font = '500 26px Inter, system-ui, sans-serif';
@@ -146,11 +146,11 @@ export async function renderDiagnosticSharePng(
 
   // Archetype
   ctx.fillStyle = '#fbbf24';
-  ctx.font = '700 24px Inter, system-ui, sans-serif';
-  ctx.fillText('TU ARQUETIPO DE OÍDO', 112, 342);
+  ctx.font = '700 24px "Plus Jakarta Sans Variable", "Plus Jakarta Sans", Inter, system-ui, sans-serif';
+  ctx.fillText('Tu arquetipo de oído', 112, 342);
 
-  ctx.fillStyle = '#f8fafc';
-  ctx.font = '800 52px Inter, system-ui, sans-serif';
+  ctx.fillStyle = '#f7f5f0';
+  ctx.font = '800 52px "Plus Jakarta Sans Variable", "Plus Jakarta Sans", Inter, system-ui, sans-serif';
   ctx.fillText(summary.archetypeTitleEs, 112, 404, size - 224);
 
   ctx.fillStyle = '#cbd5e1';

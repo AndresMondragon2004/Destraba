@@ -5,6 +5,22 @@ export interface PlayResult {
   cancelled: boolean;
 }
 
+export interface AudioProgressState {
+  url: string | null;
+  progress: number; // 0..1
+  currentTime: number;
+  duration: number;
+  playing: boolean;
+}
+
+const IDLE_PROGRESS: AudioProgressState = {
+  url: null,
+  progress: 0,
+  currentTime: 0,
+  duration: 0,
+  playing: false,
+};
+
 /**
  * Hardened HTMLAudio playback controller for iOS Safari, Android, and Desktop.
  *
@@ -22,6 +38,62 @@ export class DestrabaAudioPlayer {
   private pendingCancel: (() => void) | null = null;
   private preloadedUrls = new Set<string>();
   private inFlightPreloads = new Set<string>();
+  private progressListeners = new Set<(state: AudioProgressState) => void>();
+  private rafId: number | null = null;
+  private activePlaybackUrl: string | null = null;
+
+  subscribeProgress(listener: (state: AudioProgressState) => void): () => void {
+    this.progressListeners.add(listener);
+    listener(this.readProgressSnapshot());
+    return () => {
+      this.progressListeners.delete(listener);
+    };
+  }
+
+  private readProgressSnapshot(): AudioProgressState {
+    if (!this.audio || !this.activePlaybackUrl) return IDLE_PROGRESS;
+    const duration = Number.isFinite(this.audio.duration) && this.audio.duration > 0 ? this.audio.duration : 0;
+    const currentTime = Number.isFinite(this.audio.currentTime) ? this.audio.currentTime : 0;
+    const progress = duration > 0 ? Math.max(0, Math.min(1, currentTime / duration)) : 0;
+    return {
+      url: this.activePlaybackUrl,
+      progress,
+      currentTime,
+      duration,
+      playing: true,
+    };
+  }
+
+  private emitProgress(state: AudioProgressState): void {
+    for (const listener of this.progressListeners) {
+      listener(state);
+    }
+  }
+
+  private startProgressLoop(): void {
+    this.stopProgressLoop();
+    const tick = () => {
+      if (!this.activePlaybackUrl) {
+        this.rafId = null;
+        return;
+      }
+      this.emitProgress(this.readProgressSnapshot());
+      if (typeof requestAnimationFrame === 'function') {
+        this.rafId = requestAnimationFrame(tick);
+      }
+    };
+    this.emitProgress(this.readProgressSnapshot());
+    if (typeof requestAnimationFrame === 'function') {
+      this.rafId = requestAnimationFrame(tick);
+    }
+  }
+
+  private stopProgressLoop(): void {
+    if (this.rafId !== null && typeof cancelAnimationFrame === 'function') {
+      cancelAnimationFrame(this.rafId);
+    }
+    this.rafId = null;
+  }
 
   private ensureAudio(): HTMLAudioElement {
     if (!this.audio) {
@@ -52,6 +124,15 @@ export class DestrabaAudioPlayer {
         if (this.pendingCancel === cancelThis) {
           this.pendingCancel = null;
         }
+        if (token === this.playSeq) {
+          this.activePlaybackUrl = null;
+          this.stopProgressLoop();
+          this.emitProgress(
+            outcome.completed
+              ? { url, progress: 1, currentTime: 0, duration: 0, playing: false }
+              : IDLE_PROGRESS,
+          );
+        }
         resolve(outcome);
       };
 
@@ -63,6 +144,11 @@ export class DestrabaAudioPlayer {
         this.currentUrl = null;
         if (this.pendingCancel === cancelThis) {
           this.pendingCancel = null;
+        }
+        if (token === this.playSeq) {
+          this.activePlaybackUrl = null;
+          this.stopProgressLoop();
+          this.emitProgress(IDLE_PROGRESS);
         }
         reject(err);
       };
@@ -96,6 +182,9 @@ export class DestrabaAudioPlayer {
       } catch {
         // Ignore InvalidStateError before media metadata is ready
       }
+
+      this.activePlaybackUrl = url;
+      this.startProgressLoop();
 
       const playPromise = audio.play();
       if (playPromise) {
@@ -140,9 +229,12 @@ export class DestrabaAudioPlayer {
 
   stop(): void {
     this.playSeq++;
+    this.activePlaybackUrl = null;
+    this.stopProgressLoop();
     const cancel = this.pendingCancel;
     this.pendingCancel = null;
     if (cancel) cancel();
+    this.emitProgress(IDLE_PROGRESS);
 
     if (!this.audio) return;
     this.audio.onended = null;

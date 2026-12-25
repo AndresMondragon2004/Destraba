@@ -5,12 +5,10 @@ import {
   BookOpen,
   CheckCircle2,
   Eye,
+  Flame,
   Keyboard,
   Lightbulb,
-  Play,
   Sparkles,
-  Turtle,
-  Volume2,
   XCircle,
 } from 'lucide-react';
 import { audioPlayer } from '../engine/audioPlayer';
@@ -31,6 +29,7 @@ import {
   type SessionCardItem,
   type StoredCardState,
 } from '../engine/fsrs';
+import { soundEffects } from '../engine/soundEffects';
 import type { ReviewLogEntry } from '../engine/weakness';
 import {
   COMFORT_TIER_META,
@@ -41,12 +40,14 @@ import {
   type TrapCategory,
 } from '../types/content';
 import { ConnectedSpeechMap } from './ConnectedSpeechMap';
+import { ConfettiBurst, TierIllustration } from './DestrabaIcons';
 import {
   GlossaryPopover,
   GlossaryText,
   hasVisibleGlossaryTerm,
   useGlossaryPopover,
 } from './GlossaryText';
+import { LiveAudioControls } from './LiveAudioControls';
 import { VoiceCompareAB } from './VoiceCompareAB';
 
 interface SessionRunnerProps {
@@ -118,6 +119,8 @@ export function SessionRunner({
   const [playingTrack, setPlayingTrack] = useState<'normal' | 'slow' | 'unlock' | null>(null);
   const [audioError, setAudioError] = useState<string | null>(null);
   const [sessionStats, setSessionStats] = useState({ reviewed: 0, correct: 0 });
+  const [sessionStreak, setSessionStreak] = useState(0);
+  const [feedbackPulse, setFeedbackPulse] = useState<'correct' | 'wrong' | null>(null);
   const [finished, setFinished] = useState(false);
 
   const playSeqRef = useRef(0);
@@ -214,6 +217,7 @@ export function SessionRunner({
     setAssistLevel('none');
     setAudioError(null);
     setActiveTerm(null);
+    setFeedbackPulse(null);
 
     const startSlow = comfortTier === 'guided';
     void playAudio(
@@ -284,16 +288,26 @@ export function SessionRunner({
       setClozeResult(res);
       setDictationResult(null);
       setRevealed(true);
+      setFeedbackPulse('correct');
+      setSessionStreak((s) => (wrongChoiceAttempts.length === 0 ? s + 1 : 1));
+      soundEffects.playCorrect();
     } else if (comfortTier === 'guided') {
       // Guided mode: gentle 1-line nudge without spoiling the answer and let learner retry until green
       if (!wrongChoiceAttempts.includes(opt)) {
         setWrongChoiceAttempts((prev) => [...prev, opt]);
       }
+      setSessionStreak(0);
+      setFeedbackPulse('wrong');
+      setTimeout(() => setFeedbackPulse(null), 260);
+      soundEffects.playSoftNudge();
     } else {
       setInput(opt);
       setClozeResult(res);
       setDictationResult(null);
       setRevealed(true);
+      setSessionStreak(0);
+      setFeedbackPulse('wrong');
+      soundEffects.playSoftNudge();
     }
   };
 
@@ -305,12 +319,34 @@ export function SessionRunner({
       const res = evaluateDictation(input, item.card.text);
       setDictationResult(res);
       setClozeResult(null);
+      if (res.status === 'exact') {
+        setSessionStreak((s) => s + 1);
+        setFeedbackPulse('correct');
+        soundEffects.playCorrect();
+      } else if (res.status === 'near_miss') {
+        soundEffects.playNearMiss();
+      } else {
+        setSessionStreak(0);
+        setFeedbackPulse('wrong');
+        soundEffects.playSoftNudge();
+      }
     } else {
       const res = evaluateCloze(input, item.card.accepted_answers, {
         distractors: item.card.distractors,
       });
       setClozeResult(res);
       setDictationResult(null);
+      if (res.status === 'exact') {
+        setSessionStreak((s) => s + 1);
+        setFeedbackPulse('correct');
+        soundEffects.playCorrect();
+      } else if (res.status === 'near_miss') {
+        soundEffects.playNearMiss();
+      } else {
+        setSessionStreak(0);
+        setFeedbackPulse('wrong');
+        soundEffects.playSoftNudge();
+      }
     }
     setRevealed(true);
   };
@@ -318,6 +354,7 @@ export function SessionRunner({
   const handleRevealDirectly = () => {
     if (!item || revealed) return;
     setAssistLevel('revealed');
+    setSessionStreak(0);
     if (activeInputMode === 'dictation') {
       setDictationResult(evaluateDictation('', item.card.text));
     } else {
@@ -377,6 +414,7 @@ export function SessionRunner({
           setIndex(index + 1);
         } else {
           setFinished(true);
+          soundEffects.playComplete();
         }
       } finally {
         isSubmittingRef.current = false;
@@ -463,29 +501,30 @@ export function SessionRunner({
         : 0;
     return (
       <section className="mx-auto max-w-xl py-6">
-        <div className="rounded-3xl border border-emerald-500/30 bg-slate-900/90 p-6 text-center shadow-xl sm:p-8 light:border-emerald-300 light:bg-white">
-          <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-emerald-500/15 text-emerald-400">
+        <div className="surface-card animate-card-enter relative overflow-hidden rounded-3xl p-6 text-center sm:p-8">
+          <ConfettiBurst />
+          <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-emerald-500/15 text-emerald-400 light:bg-emerald-100 light:text-emerald-700">
             <Sparkles className="h-7 w-7" />
           </div>
-          <h2 className="mt-4 text-2xl font-bold text-white light:text-slate-950">
+          <h2 className="mt-4 text-2xl font-extrabold text-[var(--ink-primary)]">
             ¡Ronda completada!
           </h2>
-          <p className="mt-1 text-sm text-slate-400 light:text-slate-600">{title}</p>
+          <p className="mt-1 text-sm text-[var(--ink-secondary)]">{title}</p>
 
           <div className="mt-6 grid grid-cols-2 gap-3">
-            <div className="rounded-xl border border-slate-800 bg-slate-950/60 p-4 light:border-slate-200 light:bg-slate-50">
+            <div className="surface-subtle rounded-xl p-4">
               <p className="text-2xl font-extrabold text-emerald-400 light:text-emerald-700">
                 {sessionStats.reviewed}
               </p>
-              <p className="text-xs text-slate-400">Frases entrenadas</p>
+              <p className="text-xs text-[var(--ink-secondary)]">Frases entrenadas</p>
             </div>
-            <div className="rounded-xl border border-slate-800 bg-slate-950/60 p-4 light:border-slate-200 light:bg-slate-50">
+            <div className="surface-subtle rounded-xl p-4">
               <p className="text-2xl font-extrabold text-sky-400 light:text-sky-700">{pct}%</p>
-              <p className="text-xs text-slate-400">Captadas con soltura</p>
+              <p className="text-xs text-[var(--ink-secondary)]">Captadas con soltura</p>
             </div>
           </div>
 
-          <p className="mt-4 text-xs text-slate-400 light:text-slate-600">
+          <p className="mt-4 text-xs text-[var(--ink-secondary)]">
             Tu progreso y tus próximos repasos inteligentes quedaron guardados en tu dispositivo.
           </p>
 
@@ -493,14 +532,14 @@ export function SessionRunner({
             <button
               type="button"
               onClick={onRestartAnother}
-              className="min-h-12 flex-1 rounded-xl bg-emerald-500 px-4 py-2.5 text-sm font-semibold text-slate-950 hover:bg-emerald-400"
+              className="btn-tactile min-h-12 flex-1 rounded-xl bg-emerald-500 px-4 py-2.5 text-sm font-bold text-stone-950 hover:bg-emerald-400"
             >
               Hacer otra ronda de 5 min
             </button>
             <button
               type="button"
               onClick={onExit}
-              className="min-h-12 flex-1 rounded-xl border border-slate-700 px-4 py-2.5 text-sm font-medium text-slate-200 hover:bg-slate-800 light:border-slate-300 light:text-slate-700"
+              className="btn-tactile min-h-12 flex-1 rounded-xl border border-[var(--border-strong)] bg-[var(--bg-subtle)] px-4 py-2.5 text-sm font-semibold text-[var(--ink-primary)]"
             >
               Volver a Hoy
             </button>
@@ -518,6 +557,7 @@ export function SessionRunner({
   const wordHintCount = card.cloze_answer.trim().split(/\s+/).length;
   const voiceMeta = VOICE_LABELS[card.voice_id];
   const visibleRatings = classicRatings ? ratings : ratings.slice(0, 3);
+  const remainingCards = Math.max(0, queue.length - index - 1);
 
   return (
     <section className="mx-auto max-w-2xl space-y-4 py-2">
@@ -526,23 +566,31 @@ export function SessionRunner({
         <button
           type="button"
           onClick={onExit}
-          className="inline-flex min-h-10 items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs font-medium text-slate-400 hover:bg-slate-800 hover:text-slate-200 light:hover:bg-slate-200 light:hover:text-slate-900"
+          className="inline-flex min-h-10 items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs font-medium text-[var(--ink-secondary)] hover:bg-[var(--bg-subtle)] hover:text-[var(--ink-primary)]"
         >
           <ArrowLeft className="h-4 w-4" />
           Salir
         </button>
 
         <div className="text-center">
-          <p className="text-xs font-semibold text-slate-200 light:text-slate-800">{title}</p>
-          <p className="text-[11px] text-slate-400">
+          <div className="flex items-center justify-center gap-2">
+            <p className="text-xs font-semibold text-[var(--ink-primary)]">{title}</p>
+            {sessionStreak >= 2 && (
+              <span className="animate-success-pop inline-flex items-center gap-1 rounded-full bg-amber-500/18 px-2 py-0.5 text-[11px] font-bold text-amber-300 light:bg-amber-100 light:text-amber-900">
+                <Flame className="h-3 w-3 text-amber-400 light:text-amber-600" />
+                {sessionStreak} seguidas
+              </span>
+            )}
+          </div>
+          <p className="text-[11px] text-[var(--ink-muted)]">
             Frase {index + 1} de {queue.length} · {card.cefr} ·{' '}
             {TRAP_CATEGORY_LABELS[card.trap_category].shortLabel}
           </p>
         </div>
 
-        {/* 3-Tier Support Ladder Switcher (accessible anytime!) */}
+        {/* 3-Tier Support Ladder Switcher (animated custom SVG icons, 40x40+ mobile targets) */}
         <div
-          className="inline-flex rounded-xl border border-slate-800 bg-slate-900 p-0.5 text-xs light:border-slate-200 light:bg-slate-100"
+          className="surface-subtle inline-flex rounded-xl p-0.5 text-xs"
           role="group"
           aria-label="Nivel de apoyo"
         >
@@ -557,13 +605,13 @@ export function SessionRunner({
                 aria-label={`Nivel de apoyo: ${meta.label}`}
                 aria-pressed={active}
                 title={meta.label}
-                className={`inline-flex min-h-10 min-w-10 items-center justify-center gap-1 rounded-lg px-2.5 py-1.5 font-semibold transition ${
+                className={`group inline-flex min-h-10 min-w-10 items-center justify-center gap-1.5 rounded-lg px-2 py-1 font-semibold transition duration-150 ${
                   active
-                    ? 'bg-emerald-500 text-slate-950'
-                    : 'text-slate-400 hover:text-slate-200 light:text-slate-600'
+                    ? 'bg-emerald-500 text-stone-950 shadow-sm'
+                    : 'text-[var(--ink-secondary)] hover:text-[var(--ink-primary)]'
                 }`}
               >
-                <span aria-hidden="true">{meta.emoji}</span>
+                <TierIllustration tier={tier} active={active} className="h-6 w-6 shrink-0" />
                 <span className="hidden sm:inline">{meta.shortLabel}</span>
               </button>
             );
@@ -572,112 +620,96 @@ export function SessionRunner({
       </div>
 
       {/* Progress bar */}
-      <div className="h-1.5 w-full overflow-hidden rounded-full bg-slate-800 light:bg-slate-200">
+      <div className="h-1.5 w-full overflow-hidden rounded-full bg-[var(--bg-subtle)]">
         <div
-          className="h-full rounded-full bg-emerald-400 transition-all duration-300"
+          className="h-full rounded-full bg-emerald-400 transition-all duration-200 light:bg-emerald-600"
           style={{ width: `${((index + (revealed ? 0.5 : 0)) / queue.length) * 100}%` }}
         />
       </div>
 
-      {/* Main Card */}
-      <div className="space-y-5 rounded-2xl border border-slate-800 bg-slate-900/90 p-5 shadow-xl sm:p-6 light:border-slate-200 light:bg-white">
-        {/* Situation + Clean Audio Controls */}
-        <div>
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <span className="inline-block rounded-md bg-slate-800 px-2 py-0.5 text-[11px] font-medium text-slate-300 light:bg-slate-100 light:text-slate-600">
-              Situación real
-            </span>
-            {comfortTier === 'pro' && !revealed && (
-              <div className="inline-flex rounded-lg border border-slate-800 bg-slate-950 p-0.5 text-xs light:border-slate-200 light:bg-slate-100">
-                <button
-                  type="button"
-                  onClick={() => handleToggleProMode('cloze')}
-                  className={`min-h-10 rounded-md px-3 font-medium ${
-                    proMode === 'cloze'
-                      ? 'bg-emerald-500 text-slate-950'
-                      : 'text-slate-400 light:text-slate-600'
-                  }`}
-                >
-                  Hueco
-                </button>
-                <button
-                  type="button"
-                  onClick={() => handleToggleProMode('dictation')}
-                  className={`min-h-10 rounded-md px-3 font-medium ${
-                    proMode === 'dictation'
-                      ? 'bg-emerald-500 text-slate-950'
-                      : 'text-slate-400 light:text-slate-600'
-                  }`}
-                >
-                  Dictado
-                </button>
-              </div>
-            )}
-          </div>
+      {/* Physical Card Deck Stack (2 subtle stacked layers behind active card that thin down) */}
+      <div className="relative pb-3">
+        {remainingCards >= 2 && (
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-x-5 top-3 bottom-0 rounded-2xl border border-[var(--border-surface)] bg-[var(--bg-surface)] opacity-45 transition-all duration-200"
+          />
+        )}
+        {remainingCards >= 1 && (
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-x-2.5 top-1.5 bottom-1.5 rounded-2xl border border-[var(--border-surface)] bg-[var(--bg-surface)] opacity-75 transition-all duration-200"
+          />
+        )}
 
-          <p className="mt-2 text-sm text-slate-200 sm:text-base light:text-slate-800">
-            {card.situation_es}
-          </p>
+        {/* Active Card */}
+        <div
+          key={`${card.id}-${index}`}
+          className={`surface-card animate-card-enter relative z-10 space-y-5 rounded-2xl p-5 sm:p-6 ${
+            feedbackPulse === 'wrong'
+              ? 'animate-gentle-shake'
+              : feedbackPulse === 'correct'
+                ? 'animate-success-pop'
+                : ''
+          }`}
+        >
+          {/* Situation + Live Waveform Audio Controls */}
+          <div className="space-y-3.5">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <span className="inline-block rounded-md bg-[var(--bg-subtle)] px-2.5 py-0.5 text-[11px] font-semibold text-[var(--ink-secondary)]">
+                Situación real
+              </span>
+              {comfortTier === 'pro' && !revealed && (
+                <div className="surface-subtle inline-flex rounded-lg p-0.5 text-xs">
+                  <button
+                    type="button"
+                    onClick={() => handleToggleProMode('cloze')}
+                    className={`min-h-10 rounded-md px-3 font-semibold transition ${
+                      proMode === 'cloze'
+                        ? 'bg-emerald-500 text-stone-950'
+                        : 'text-[var(--ink-secondary)]'
+                    }`}
+                  >
+                    Hueco
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => handleToggleProMode('dictation')}
+                    className={`min-h-10 rounded-md px-3 font-semibold transition ${
+                      proMode === 'dictation'
+                        ? 'bg-emerald-500 text-stone-950'
+                        : 'text-[var(--ink-secondary)]'
+                    }`}
+                  >
+                    Dictado
+                  </button>
+                </div>
+              )}
+            </div>
 
-          <div className="mt-4 flex flex-wrap items-center gap-2.5">
-            <button
-              type="button"
-              onClick={() => playAudio(card.audio_normal, 'normal')}
-              className={`inline-flex min-h-11 items-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition ${
-                playingTrack === 'normal'
-                  ? 'bg-emerald-400 text-slate-950 ring-2 ring-emerald-300/60'
-                  : 'bg-emerald-500 text-slate-950 hover:bg-emerald-400'
-              }`}
-            >
-              <Play className="h-4 w-4 fill-current" />
-              Natural
-              <kbd className="hidden rounded bg-slate-950/20 px-1.5 py-0.5 text-[10px] font-bold sm:inline">
-                Space
-              </kbd>
-            </button>
-
-            <button
-              type="button"
-              onClick={() => playAudio(card.audio_slow, 'slow')}
-              className={`inline-flex min-h-11 items-center gap-2 rounded-xl border px-4 py-2.5 text-sm font-medium transition ${
-                playingTrack === 'slow'
-                  ? 'border-sky-400 bg-sky-500/20 text-sky-200'
-                  : 'border-slate-700 text-slate-200 hover:bg-slate-800 light:border-slate-300 light:text-slate-700'
-              }`}
-            >
-              <Turtle className="h-4 w-4" />
-              Claro
-              <kbd className="hidden rounded bg-slate-800 px-1.5 py-0.5 text-[10px] text-slate-400 sm:inline light:bg-slate-200 light:text-slate-600">
-                ⇧Space
-              </kbd>
-            </button>
-
-            {revealed && (
-              <button
-                type="button"
-                onClick={() => playSlowToFast(card.audio_slow, card.audio_normal)}
-                className={`inline-flex min-h-11 items-center gap-1.5 rounded-xl border px-3.5 py-2 text-xs font-semibold transition ${
-                  playingTrack === 'unlock'
-                    ? 'border-amber-400 bg-amber-500/20 text-amber-200'
-                    : 'border-amber-500/40 bg-amber-500/10 text-amber-300 hover:bg-amber-500/20 light:bg-amber-50 light:text-amber-800'
-                }`}
-              >
-                <Volume2 className="h-4 w-4" />
-                Lento → Rápido
-              </button>
-            )}
-
-            <span className="ml-auto rounded-full bg-slate-800/90 px-2.5 py-1 text-xs text-slate-300 light:bg-slate-100 light:text-slate-600">
-              {voiceMeta.name} · {voiceMeta.accent}
-            </span>
-          </div>
-
-          {audioError && (
-            <p className="mt-3 rounded-lg bg-amber-500/10 px-3 py-2 text-xs text-amber-300 light:text-amber-800">
-              {audioError}
+            <p className="text-sm leading-relaxed text-[var(--ink-primary)] sm:text-base">
+              {card.situation_es}
             </p>
-          )}
-        </div>
+
+            <LiveAudioControls
+              seedId={card.id}
+              normalUrl={card.audio_normal}
+              slowUrl={card.audio_slow}
+              playingTrack={playingTrack}
+              voiceLabel={`${voiceMeta.name} · ${voiceMeta.accent}`}
+              showSlowToFast={revealed}
+              showShortcuts
+              onPlayNormal={() => void playAudio(card.audio_normal, 'normal')}
+              onPlaySlow={() => void playAudio(card.audio_slow, 'slow')}
+              onPlaySlowToFast={() => void playSlowToFast(card.audio_slow, card.audio_normal)}
+            />
+
+            {audioError && (
+              <p className="rounded-lg bg-amber-500/10 px-3 py-2 text-xs text-amber-300 light:bg-amber-50 light:text-amber-900">
+                {audioError}
+              </p>
+            )}
+          </div>
 
         {/* Active Recall Area (before reveal) */}
         {!revealed && (
@@ -1092,6 +1124,7 @@ export function SessionRunner({
             </div>
           </div>
         )}
+      </div>
       </div>
     </section>
   );

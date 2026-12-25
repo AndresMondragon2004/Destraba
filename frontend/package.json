@@ -12,6 +12,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@fontsource-variable/inter": "^6.0.0",
+    "@fontsource-variable/plus-jakarta-sans": "^6.0.0",
     "dexie": "^4.4.7",
     "lucide-react": "^1.96.0",
     "react": "^19.0.0",

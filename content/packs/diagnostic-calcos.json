@@ -2,13 +2,16 @@
   "spec_version": "1.1",
   "pack_id": "diagnostic-calcos",
   "title": "60-Second Spanish Traps Challenge",
-  "title_es": "Reto Calcos ES→EN (60s)",
+  "title_es": "Reto: calcos ES→EN (60s)",
   "description_es": "5 trampas clásicas del español al inglés que casi todos cometemos al hablar, incluso en nivel B2.",
   "audience": "diagnostic",
   "track": "diagnostic",
   "challenge_slug": "calcos",
   "challenge_hook_es": "5 frases en inglés que casi todos los hispanohablantes decimos mal",
-  "cefr_range": ["A2", "B1"],
+  "cefr_range": [
+    "A2",
+    "B1"
+  ],
   "license": "CC-BY-4.0",
   "author": "Destraba",
   "cards": [
@@ -20,14 +23,28 @@
       "text": "Yes, I totally agree with you; let's book the morning flight.",
       "cloze_prompt": "Yes, ___ with you; let's book the morning flight.",
       "cloze_answer": "I totally agree",
-      "accepted_answers": ["I totally agree"],
-      "distractors": ["I am totally agree", "I'm agree", "I totally am agree"],
+      "accepted_answers": [
+        "I totally agree"
+      ],
+      "distractors": [
+        "I am totally agree",
+        "I'm agree",
+        "I totally am agree"
+      ],
       "trap_category": "tenses_auxiliaries",
       "micro_rule_es": "'Agree' es verbo: di siempre 'I agree' (NUNCA 'I am agree', calco de 'estoy de acuerdo').",
       "translation_es": "Sí, estoy totalmente de acuerdo contigo; reservemos el vuelo de la mañana.",
       "connected_speech": [
-        {"written": "totally", "spoken_hint": "tou-da-li (en US la 't' medial suena suave)", "phenomenon": "flap_t"},
-        {"written": "agree with", "spoken_hint": "a-gri-with (fluyen sin corte)", "phenomenon": "linking"}
+        {
+          "written": "totally",
+          "spoken_hint": "tou-da-li (en US la 't' medial suena suave)",
+          "phenomenon": "flap_t"
+        },
+        {
+          "written": "agree with",
+          "spoken_hint": "a-gri-with (fluyen sin corte)",
+          "phenomenon": "linking"
+        }
       ],
       "voice_id": "af_heart",
       "accent": "en-US",
@@ -42,14 +59,28 @@
       "text": "The ticket price depends on which day of the week you fly.",
       "cloze_prompt": "The ticket price ___ which day of the week you fly.",
       "cloze_answer": "depends on",
-      "accepted_answers": ["depends on"],
-      "distractors": ["depends of", "depends in", "depend on"],
+      "accepted_answers": [
+        "depends on"
+      ],
+      "distractors": [
+        "depends of",
+        "depends in",
+        "depend on"
+      ],
       "trap_category": "prepositions_es_en",
       "micro_rule_es": "Siempre es 'depend on' (NUNCA 'depend of', calco de 'depender de').",
       "translation_es": "El precio del boleto depende del día de la semana en que vueles.",
       "connected_speech": [
-        {"written": "depends on", "spoken_hint": "di-pen-zon (la 's' sonora se une a 'on')", "phenomenon": "linking"},
-        {"written": "of the", "spoken_hint": "ov-da / a-da (ambas muy átonas)", "phenomenon": "weak_form"}
+        {
+          "written": "depends on",
+          "spoken_hint": "di-pen-zon (la 's' sonora se une a 'on')",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "of the",
+          "spoken_hint": "ov-da / a-da (ambas muy átonas)",
+          "phenomenon": "weak_form"
+        }
       ],
       "voice_id": "bm_george",
       "accent": "en-GB",
@@ -64,14 +95,28 @@
       "text": "I'm supposed to pick up my sister from the station at six.",
       "cloze_prompt": "I'm ___ pick up my sister from the station at six.",
       "cloze_answer": "supposed to",
-      "accepted_answers": ["supposed to"],
-      "distractors": ["suppose to", "supposed of", "supposing to"],
+      "accepted_answers": [
+        "supposed to"
+      ],
+      "distractors": [
+        "suppose to",
+        "supposed of",
+        "supposing to"
+      ],
       "trap_category": "connected_speech",
       "micro_rule_es": "'Be supposed to' = 'se supone que debo...': al hablar la 'd' se funde con 'to' ('sa-pous-ta'), pero al escribir SIEMPRE lleva '-d' y 'to'.",
       "translation_es": "Se supone que debo recoger a mi hermana en la estación a las seis.",
       "connected_speech": [
-        {"written": "supposed to", "spoken_hint": "sa-pous-ta (la 'd' desaparece ante 'to')", "phenomenon": "reduction"},
-        {"written": "pick up", "spoken_hint": "pi-kap (la 'k' se une a 'up')", "phenomenon": "linking"}
+        {
+          "written": "supposed to",
+          "spoken_hint": "sa-pous-ta (la 'd' desaparece ante 'to')",
+          "phenomenon": "reduction"
+        },
+        {
+          "written": "pick up",
+          "spoken_hint": "pi-kap (la 'k' se une a 'up')",
+          "phenomenon": "linking"
+        }
       ],
       "voice_id": "am_michael",
       "accent": "en-US",
@@ -86,17 +131,34 @@
       "text": "I'm looking for a quiet apartment within walking distance of the park.",
       "cloze_prompt": "I'm ___ a quiet apartment within walking distance of the park.",
       "cloze_answer": "looking for",
-      "accepted_answers": ["looking for"],
-      "distractors": ["looking", "searching for a", "looking to"],
+      "accepted_answers": [
+        "looking for"
+      ],
+      "distractors": [
+        "looking",
+        "searching for a",
+        "looking to"
+      ],
       "glossary": [
-        {"term": "within walking distance", "meaning_es": "a distancia caminable / muy cerca a pie"}
+        {
+          "term": "within walking distance",
+          "meaning_es": "a distancia caminable / muy cerca a pie"
+        }
       ],
       "trap_category": "phrasal_verbs",
       "micro_rule_es": "'Look for' siempre lleva 'for' para decir 'buscar' (nunca 'I'm looking an apartment').",
       "translation_es": "Estoy buscando un departamento tranquilo a distancia caminable del parque.",
       "connected_speech": [
-        {"written": "looking for a", "spoken_hint": "lu-king-fe-ra ('for a' muy reducido)", "phenomenon": "weak_form"},
-        {"written": "quiet apartment", "spoken_hint": "kwai-ye-da-part-ment (t suavizada)", "phenomenon": "flap_t"}
+        {
+          "written": "looking for a",
+          "spoken_hint": "lu-king-fe-ra ('for a' muy reducido)",
+          "phenomenon": "weak_form"
+        },
+        {
+          "written": "quiet apartment",
+          "spoken_hint": "kwai-ye-da-part-ment (t suavizada)",
+          "phenomenon": "flap_t"
+        }
       ],
       "voice_id": "af_bella",
       "accent": "en-US",
@@ -111,14 +173,28 @@
       "text": "Thanks a lot for all the great advice you gave me before the trip.",
       "cloze_prompt": "Thanks a lot for all the great ___ you gave me before the trip.",
       "cloze_answer": "advice",
-      "accepted_answers": ["advice"],
-      "distractors": ["advices", "councils", "tips of"],
+      "accepted_answers": [
+        "advice"
+      ],
+      "distractors": [
+        "advices",
+        "councils",
+        "tips of"
+      ],
       "trap_category": "false_friends",
       "micro_rule_es": "'Advice' es incontable en inglés: NUNCA lleva '-s' ('great advice', nunca 'great advices').",
       "translation_es": "Muchas gracias por todos los buenos consejos que me diste antes del viaje.",
       "connected_speech": [
-        {"written": "Thanks a lot", "spoken_hint": "thank-sa-lot (las tres palabras suenan juntas)", "phenomenon": "linking"},
-        {"written": "for all", "spoken_hint": "fo-rol ('r' de enlace en UK ante vocal)", "phenomenon": "linking"}
+        {
+          "written": "Thanks a lot",
+          "spoken_hint": "thank-sa-lot (las tres palabras suenan juntas)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "for all",
+          "spoken_hint": "fo-rol ('r' de enlace en UK ante vocal)",
+          "phenomenon": "linking"
+        }
       ],
       "voice_id": "bf_emma",
       "accent": "en-GB",

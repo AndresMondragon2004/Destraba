@@ -6,14 +6,69 @@
 @layer base {
   :root {
     color-scheme: dark;
+    --bg-canvas: #121118;
+    --bg-surface: #1a1923;
+    --bg-surface-hover: #211f2d;
+    --bg-subtle: #242230;
+    --border-surface: rgba(255, 250, 240, 0.1);
+    --border-strong: rgba(255, 250, 240, 0.17);
+    --ink-primary: #f7f5f0;
+    --ink-secondary: #b4b0c2;
+    --ink-muted: #8c879c;
+    --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.35), 0 14px 32px -18px rgba(0, 0, 0, 0.6);
+    --halo-primary: rgba(16, 185, 129, 0.16);
+    --halo-secondary: rgba(99, 102, 241, 0.11);
   }
 
   html.light {
     color-scheme: light;
+    --bg-canvas: #faf7f2;
+    --bg-surface: #ffffff;
+    --bg-surface-hover: #fcfaf6;
+    --bg-subtle: #f2ece2;
+    --border-surface: #e6dfd3;
+    --border-strong: #d5cbb9;
+    --ink-primary: #1c1917;
+    --ink-secondary: #57534e;
+    --ink-muted: #78716c;
+    --shadow-card: 0 1px 2px rgba(28, 25, 23, 0.04), 0 10px 26px -14px rgba(28, 25, 23, 0.09);
+    --halo-primary: rgba(16, 185, 129, 0.11);
+    --halo-secondary: rgba(99, 102, 241, 0.07);
+  }
+
+  /* Route-reactive subtle ambient studio halo */
+  [data-track='foundations'] {
+    --halo-primary: rgba(245, 158, 11, 0.16);
+    --halo-secondary: rgba(234, 88, 12, 0.1);
+  }
+  html.light [data-track='foundations'] {
+    --halo-primary: rgba(245, 158, 11, 0.13);
+    --halo-secondary: rgba(234, 88, 12, 0.07);
+  }
+
+  [data-track='everyday'] {
+    --halo-primary: rgba(14, 165, 233, 0.16);
+    --halo-secondary: rgba(20, 184, 166, 0.1);
+  }
+  html.light [data-track='everyday'] {
+    --halo-primary: rgba(14, 165, 233, 0.12);
+    --halo-secondary: rgba(20, 184, 166, 0.07);
+  }
+
+  [data-track='tech_remote'] {
+    --halo-primary: rgba(16, 185, 129, 0.16);
+    --halo-secondary: rgba(99, 102, 241, 0.11);
+  }
+  html.light [data-track='tech_remote'] {
+    --halo-primary: rgba(16, 185, 129, 0.11);
+    --halo-secondary: rgba(99, 102, 241, 0.07);
   }
 
   body {
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
     font-family:
+      'Inter Variable',
       'Inter',
       system-ui,
       -apple-system,
@@ -22,20 +77,334 @@
       Roboto,
       sans-serif;
     min-height: 100dvh;
+    transition: background-color 200ms ease, color 200ms ease;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family:
+      'Plus Jakarta Sans Variable',
+      'Plus Jakarta Sans',
+      'Inter Variable',
+      system-ui,
+      sans-serif;
+  }
+
+  /* High-contrast WCAG AAA text selection in both Dark Studio and Warm Editorial Paper modes */
+  ::selection {
+    background-color: rgba(52, 211, 153, 0.36);
+    color: #ffffff;
+  }
+
+  html.light ::selection {
+    background-color: #a7f3d0;
+    color: #064e3b;
   }
 }
 
+/* Warm Editorial Paper grain (~2% opacity inline SVG, 100% offline, zero network) */
+.destraba-canvas {
+  position: relative;
+  background-color: var(--bg-canvas);
+  background-image:
+    radial-gradient(ellipse 72% 46% at 18% -6%, var(--halo-primary), transparent 68%),
+    radial-gradient(ellipse 62% 40% at 84% -4%, var(--halo-secondary), transparent 66%);
+  transition: background-image 240ms ease;
+}
+
+.destraba-canvas::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.022;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 160px 160px;
+}
+
+/* Editorial card surface */
+.surface-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.surface-subtle {
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-surface);
+}
+
+/* Subtle tactile button depth (refined studio feel, NOT chunky toy 3D) */
+.btn-tactile {
+  box-shadow:
+    0 2px 0 rgba(0, 0, 0, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.18);
+  transition:
+    transform 140ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 140ms ease,
+    background-color 150ms ease,
+    border-color 150ms ease;
+}
+
+.btn-tactile:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow:
+    0 3px 0 rgba(0, 0, 0, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.24);
+}
+
+.btn-tactile:active:not(:disabled) {
+  transform: translateY(1px);
+  box-shadow:
+    0 1px 0 rgba(0, 0, 0, 0.18),
+    inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+/* Crisp fast micro-animations (150-240ms) */
 @keyframes pulseBar {
   0%,
   100% {
-    transform: scaleY(0.35);
+    transform: scaleY(0.38);
   }
   50% {
     transform: scaleY(1);
   }
 }
 
+@keyframes waveSlow {
+  0%,
+  100% {
+    transform: scaleY(0.72);
+  }
+  50% {
+    transform: scaleY(1.06);
+  }
+}
+
+@keyframes waveNatural {
+  0%,
+  100% {
+    transform: scaleY(0.62);
+  }
+  50% {
+    transform: scaleY(1.16);
+  }
+}
+
+@keyframes cardEnter {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes gentleShake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-5px);
+  }
+  55% {
+    transform: translateX(4px);
+  }
+  80% {
+    transform: translateX(-2px);
+  }
+}
+
+@keyframes successPop {
+  0% {
+    transform: scale(0.97);
+  }
+  55% {
+    transform: scale(1.015);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes confettiDrop {
+  0% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--tx, 0px), var(--ty, 84px), 0) rotate(var(--rot, 180deg)) scale(0.7);
+  }
+}
+
+/* Animated SVG illustration keyframes (hover + selected/active on mobile) */
+@keyframes sunSpin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(45deg);
+  }
+}
+
+@keyframes planeGlide {
+  0%,
+  100% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate(3px, -3px) rotate(-4deg);
+  }
+}
+
+@keyframes sproutSway {
+  0%,
+  100% {
+    transform: rotate(0deg) scale(1);
+  }
+  45% {
+    transform: rotate(-6deg) scale(1.05);
+  }
+  75% {
+    transform: rotate(4deg) scale(1.03);
+  }
+}
+
+@keyframes waveRipple {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: scale(0.96);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.07);
+  }
+}
+
+@keyframes rocketLift {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(2px, -3px);
+  }
+}
+
 .animate-eq-bar {
-  animation: pulseBar 0.75s ease-in-out infinite;
+  animation: pulseBar 0.72s ease-in-out infinite;
   transform-origin: bottom;
+}
+
+.animate-wave-slow {
+  animation: waveSlow 1.05s ease-in-out infinite;
+  transform-origin: center;
+}
+
+.animate-wave-natural {
+  animation: waveNatural 0.56s ease-in-out infinite;
+  transform-origin: center;
+}
+
+.animate-card-enter {
+  animation: cardEnter 210ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-gentle-shake {
+  animation: gentleShake 230ms ease-in-out;
+}
+
+.animate-success-pop {
+  animation: successPop 200ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.confetti-piece {
+  animation: confettiDrop 1.05s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Trigger SVG icon motion on desktop hover AND mobile active/selected state */
+.group:hover .svg-sun-rays,
+.group:active .svg-sun-rays,
+.icon-is-active .svg-sun-rays {
+  animation: sunSpin 1.8s ease-in-out infinite alternate;
+  transform-origin: 24px 24px;
+}
+
+.group:hover .svg-plane,
+.group:active .svg-plane,
+.icon-is-active .svg-plane {
+  animation: planeGlide 1.1s ease-in-out infinite;
+  transform-origin: 24px 24px;
+}
+
+.group:hover .svg-signal,
+.group:active .svg-signal,
+.icon-is-active .svg-signal {
+  animation: waveRipple 1s ease-in-out infinite;
+  transform-origin: 24px 22px;
+}
+
+.group:hover .svg-sprout,
+.group:active .svg-sprout,
+.icon-is-active .svg-sprout {
+  animation: sproutSway 1.2s ease-in-out infinite;
+  transform-origin: 24px 36px;
+}
+
+.group:hover .svg-headphones-arc,
+.group:active .svg-headphones-arc,
+.icon-is-active .svg-headphones-arc {
+  animation: waveRipple 0.95s ease-in-out infinite;
+  transform-origin: 24px 24px;
+}
+
+.group:hover .svg-rocket,
+.group:active .svg-rocket,
+.icon-is-active .svg-rocket {
+  animation: rocketLift 0.85s ease-in-out infinite;
+  transform-origin: 24px 24px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-eq-bar,
+  .animate-wave-slow,
+  .animate-wave-natural,
+  .animate-card-enter,
+  .animate-gentle-shake,
+  .animate-success-pop,
+  .confetti-piece,
+  .group:hover .svg-sun-rays,
+  .group:active .svg-sun-rays,
+  .icon-is-active .svg-sun-rays,
+  .group:hover .svg-plane,
+  .group:active .svg-plane,
+  .icon-is-active .svg-plane,
+  .group:hover .svg-signal,
+  .group:active .svg-signal,
+  .icon-is-active .svg-signal,
+  .group:hover .svg-sprout,
+  .group:active .svg-sprout,
+  .icon-is-active .svg-sprout,
+  .group:hover .svg-headphones-arc,
+  .group:active .svg-headphones-arc,
+  .icon-is-active .svg-headphones-arc,
+  .group:hover .svg-rocket,
+  .group:active .svg-rocket,
+  .icon-is-active .svg-rocket {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .btn-tactile:hover:not(:disabled),
+  .btn-tactile:active:not(:disabled) {
+    transform: none !important;
+  }
 }

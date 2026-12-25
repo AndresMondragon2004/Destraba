@@ -65,7 +65,7 @@ describe('engine/weakness — Weakness Radar, Assist floor & Viral Diagnostic', 
 
     expect(summary.score).toBe(3);
     expect(summary.emojiStrip).toBe('🟢🟡🟢🔴🟢');
-    expect(summary.archetypeTitleEs).toBe('Lector en Despegue');
+    expect(summary.archetypeTitleEs).toBe('Lector en despegue');
     expect(summary.shareText).toContain('Destraba');
     expect(summary.shareText).toContain('🟢🟡🟢🔴🟢');
   });

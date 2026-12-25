@@ -13,6 +13,7 @@ import {
   type LearningTrack,
   type PackManifestEntry,
 } from '../types/content';
+import { TrackIllustration } from './DestrabaIcons';
 
 interface RoutesCatalogProps {
   packs: PackManifestEntry[];
@@ -28,9 +29,9 @@ interface RoutesCatalogProps {
 
 const TRACK_FILTERS: Array<{ id: 'all' | LearningTrack; label: string }> = [
   { id: 'all', label: 'Todos los packs' },
-  { id: 'foundations', label: '☀️ Día a Día' },
-  { id: 'everyday', label: '✈️ Viajes y Vida Real' },
-  { id: 'tech_remote', label: '💼 Remoto y Tech' },
+  { id: 'foundations', label: 'Día a día' },
+  { id: 'everyday', label: 'Viajes y vida real' },
+  { id: 'tech_remote', label: 'Remoto y tech' },
 ];
 
 export function RoutesCatalog({
@@ -110,50 +111,55 @@ export function RoutesCatalog({
     }
   };
 
-  const filteredPacks =
-    filter === 'all' ? packs : packs.filter((p) => p.track === filter);
+  const filteredPacks = filter === 'all' ? packs : packs.filter((p) => p.track === filter);
 
   return (
     <section className="space-y-5 py-2">
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
-          <h1 className="flex items-center gap-2 text-2xl font-extrabold tracking-tight text-white light:text-slate-950">
-            <BookOpen className="h-6 w-6 text-emerald-400" />
-            Rutas y Packs de Entrenamiento
+          <h1 className="flex items-center gap-2 text-2xl font-extrabold tracking-tight text-[var(--ink-primary)]">
+            <BookOpen className="h-6 w-6 text-emerald-400 light:text-emerald-700" />
+            Rutas y packs de entrenamiento
           </h1>
-          <p className="mt-1 text-sm text-slate-400 light:text-slate-600">
-            Entrena cualquier tema a tu ritmo y guarda offline solo los packs que quieras llevar en
-            modo avión.
+          <p className="mt-1 text-sm text-[var(--ink-secondary)]">
+            Entrena cualquier tema a tu ritmo y guarda sin conexión solo los packs que quieras
+            llevar en modo avión.
           </p>
         </div>
       </div>
 
-      {/* Active Route quick selector */}
-      <div className="rounded-2xl border border-slate-800 bg-slate-900/75 p-4 light:border-slate-200 light:bg-white">
-        <p className="text-xs font-semibold tracking-wide text-slate-400 uppercase">
+      {/* Active Route quick selector with animated SVG illustrations */}
+      <div className="surface-card rounded-2xl p-4">
+        <p className="text-xs font-semibold tracking-wide text-[var(--ink-muted)] uppercase">
           Tu ruta principal para sesiones diarias en “Hoy”
         </p>
-        <div className="mt-2.5 grid gap-2 sm:grid-cols-3">
+        <div className="mt-3 grid gap-2.5 sm:grid-cols-3">
           {(['foundations', 'everyday', 'tech_remote'] as const).map((t) => {
             const meta = TRACK_META[t];
             const isActive = activeTrack === t;
+            const activeRing =
+              t === 'foundations'
+                ? 'border-amber-400/70 bg-amber-500/12 light:border-amber-400 light:bg-amber-50'
+                : t === 'everyday'
+                  ? 'border-sky-400/70 bg-sky-500/12 light:border-sky-400 light:bg-sky-50'
+                  : 'border-emerald-400/70 bg-emerald-500/12 light:border-emerald-400 light:bg-emerald-50';
             return (
               <button
                 key={t}
                 type="button"
                 onClick={() => onSelectTrack(t)}
-                className={`flex min-h-12 items-center gap-2.5 rounded-xl border px-3.5 py-2.5 text-left transition ${
+                className={`btn-tactile group flex min-h-14 items-center gap-3 rounded-xl border px-3.5 py-2.5 text-left ${
                   isActive
-                    ? 'border-emerald-400 bg-emerald-500/15 text-emerald-200 light:bg-emerald-50 light:text-emerald-900'
-                    : 'border-slate-800 bg-slate-950/50 text-slate-300 hover:border-slate-700 light:border-slate-200 light:bg-slate-50 light:text-slate-700'
+                    ? activeRing
+                    : 'border-[var(--border-surface)] bg-[var(--bg-subtle)] hover:border-[var(--border-strong)]'
                 }`}
               >
-                <span className="text-lg" aria-hidden="true">
-                  {meta.emoji}
-                </span>
+                <TrackIllustration track={t} active={isActive} className="h-9 w-9 shrink-0" />
                 <div className="min-w-0">
-                  <p className="truncate text-xs font-bold">{meta.label}</p>
-                  <p className="text-[11px] opacity-75">
+                  <p className="truncate text-xs font-bold text-[var(--ink-primary)]">
+                    {meta.label}
+                  </p>
+                  <p className="text-[11px] text-[var(--ink-secondary)]">
                     {isActive ? 'Ruta activa ✓' : 'Activar ruta'}
                   </p>
                 </div>
@@ -172,8 +178,8 @@ export function RoutesCatalog({
             onClick={() => setFilter(f.id)}
             className={`min-h-10 rounded-full px-3.5 text-xs font-semibold transition ${
               filter === f.id
-                ? 'bg-emerald-500 text-slate-950'
-                : 'border border-slate-800 bg-slate-900 text-slate-300 hover:bg-slate-800 light:border-slate-200 light:bg-white light:text-slate-700'
+                ? 'bg-emerald-500 text-stone-950'
+                : 'border border-[var(--border-surface)] bg-[var(--bg-surface)] text-[var(--ink-secondary)] hover:text-[var(--ink-primary)]'
             }`}
           >
             {f.label}
@@ -196,45 +202,54 @@ export function RoutesCatalog({
 
           const trackBadge =
             pack.track === 'foundations'
-              ? { label: '☀️ Día a Día', cls: 'bg-amber-500/15 text-amber-300 light:bg-amber-100 light:text-amber-900' }
+              ? {
+                  label: 'Día a día',
+                  cls: 'bg-amber-500/15 text-amber-300 light:bg-amber-100 light:text-amber-900',
+                }
               : pack.track === 'everyday'
-                ? { label: '✈️ Vida Real', cls: 'bg-sky-500/15 text-sky-300 light:bg-sky-100 light:text-sky-800' }
-                : { label: '💼 Remoto & Tech', cls: 'bg-violet-500/15 text-violet-300 light:bg-violet-100 light:text-violet-800' };
+                ? {
+                    label: 'Vida real',
+                    cls: 'bg-sky-500/15 text-sky-300 light:bg-sky-100 light:text-sky-900',
+                  }
+                : {
+                    label: 'Remoto y tech',
+                    cls: 'bg-indigo-500/15 text-indigo-300 light:bg-indigo-100 light:text-indigo-900',
+                  };
 
           return (
             <div
               key={pack.pack_id}
-              className="flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/75 p-4 transition hover:border-slate-700 light:border-slate-200 light:bg-white"
+              className="surface-card flex flex-col justify-between rounded-2xl p-4 transition duration-150 hover:border-[var(--border-strong)]"
             >
               <div>
                 <div className="flex items-center justify-between gap-2 text-[11px]">
                   <span className={`rounded-full px-2.5 py-0.5 font-semibold ${trackBadge.cls}`}>
                     {trackBadge.label}
                   </span>
-                  <span className="font-mono text-slate-400">
+                  <span className="font-mono text-[var(--ink-muted)]">
                     {pack.cefr_range[0]}–{pack.cefr_range[1]} · {pack.card_count} frases
                   </span>
                 </div>
 
-                <h3 className="mt-2.5 text-base font-bold text-white light:text-slate-950">
+                <h3 className="mt-2.5 text-base font-bold text-[var(--ink-primary)]">
                   {pack.title_es}
                 </h3>
-                <p className="mt-1 text-xs leading-relaxed text-slate-400 light:text-slate-600">
+                <p className="mt-1 text-xs leading-relaxed text-[var(--ink-secondary)]">
                   {pack.description_es}
                 </p>
               </div>
 
               <div className="mt-4 space-y-2.5">
                 <div className="space-y-1">
-                  <div className="flex justify-between text-[11px] text-slate-400">
+                  <div className="flex justify-between text-[11px] text-[var(--ink-muted)]">
                     <span>Progreso</span>
                     <span>
                       {seenInPack}/{pack.card_count} ({pct}%)
                     </span>
                   </div>
-                  <div className="h-1.5 w-full overflow-hidden rounded-full bg-slate-800 light:bg-slate-200">
+                  <div className="h-1.5 w-full overflow-hidden rounded-full bg-[var(--bg-subtle)]">
                     <div
-                      className="h-full rounded-full bg-emerald-400"
+                      className="h-full rounded-full bg-emerald-400 light:bg-emerald-600"
                       style={{ width: `${Math.max(seenInPack > 0 ? 6 : 0, pct)}%` }}
                     />
                   </div>
@@ -242,7 +257,7 @@ export function RoutesCatalog({
 
                 {isBusy && busyProgress && (
                   <div className="space-y-1">
-                    <div className="h-1.5 w-full overflow-hidden rounded-full bg-slate-800">
+                    <div className="h-1.5 w-full overflow-hidden rounded-full bg-[var(--bg-subtle)]">
                       <div
                         className="h-full rounded-full bg-sky-400 transition-all"
                         style={{
@@ -252,7 +267,7 @@ export function RoutesCatalog({
                         }}
                       />
                     </div>
-                    <p className="text-[10px] text-sky-300">
+                    <p className="text-[10px] text-sky-300 light:text-sky-800">
                       Guardando offline {busyProgress.completed}/{busyProgress.total}...
                     </p>
                   </div>
@@ -264,7 +279,7 @@ export function RoutesCatalog({
                       type="button"
                       disabled={retryingId === pack.pack_id}
                       onClick={() => handleRetryPack(pack)}
-                      className="inline-flex min-h-10 flex-1 items-center justify-center gap-1.5 rounded-xl border border-amber-500/40 bg-amber-500/10 px-3 py-2 text-xs font-semibold text-amber-300"
+                      className="inline-flex min-h-10 flex-1 items-center justify-center gap-1.5 rounded-xl border border-amber-500/40 bg-amber-500/10 px-3 py-2 text-xs font-semibold text-amber-300 light:text-amber-900"
                     >
                       <RefreshCw className="h-3.5 w-3.5" />
                       {retryingId === pack.pack_id ? 'Cargando...' : 'Sin conexión · Reintentar'}
@@ -273,7 +288,7 @@ export function RoutesCatalog({
                     <button
                       type="button"
                       onClick={() => onStartPack(pack)}
-                      className="min-h-10 flex-1 rounded-xl border border-slate-700 bg-slate-950/60 px-3 py-2 text-xs font-semibold text-slate-100 transition hover:border-emerald-500/50 hover:bg-emerald-500/10 hover:text-emerald-300 light:border-slate-300 light:bg-slate-50 light:text-slate-800"
+                      className="btn-tactile min-h-10 flex-1 rounded-xl border border-[var(--border-strong)] bg-[var(--bg-subtle)] px-3 py-2 text-xs font-semibold text-[var(--ink-primary)] hover:border-emerald-500/50 hover:text-emerald-300 light:hover:text-emerald-800"
                     >
                       Entrenar 6 frases →
                     </button>
@@ -285,7 +300,7 @@ export function RoutesCatalog({
                       disabled={Boolean(busyPackId)}
                       onClick={() => handleRemovePack(pack)}
                       title="Quitar audios offline de este pack"
-                      className="inline-flex min-h-10 items-center gap-1 rounded-xl border border-emerald-500/35 bg-emerald-500/10 px-2.5 py-2 text-[11px] font-semibold text-emerald-300 hover:border-rose-500/40 hover:bg-rose-500/10 hover:text-rose-300 disabled:opacity-50 light:bg-emerald-50 light:text-emerald-800"
+                      className="inline-flex min-h-10 items-center gap-1 rounded-xl border border-emerald-500/35 bg-emerald-500/12 px-2.5 py-2 text-[11px] font-semibold text-emerald-300 hover:border-rose-500/40 hover:bg-rose-500/10 hover:text-rose-300 disabled:opacity-50 light:bg-emerald-50 light:text-emerald-900"
                     >
                       <CheckCircle2 className="h-3.5 w-3.5" />
                       <span>Quitar</span>
@@ -297,7 +312,7 @@ export function RoutesCatalog({
                       disabled={Boolean(busyPackId)}
                       onClick={() => handleDownloadPack(pack)}
                       title={`Descargar pack offline (${sizeLabel})`}
-                      className="inline-flex min-h-10 items-center gap-1 rounded-xl border border-slate-700 px-2.5 py-2 text-[11px] font-medium text-slate-300 hover:border-sky-400/50 hover:text-sky-300 disabled:opacity-50 light:border-slate-300 light:text-slate-700"
+                      className="inline-flex min-h-10 items-center gap-1 rounded-xl border border-[var(--border-surface)] bg-[var(--bg-surface)] px-2.5 py-2 text-[11px] font-medium text-[var(--ink-secondary)] hover:border-sky-400/50 hover:text-sky-300 disabled:opacity-50 light:hover:text-sky-800"
                     >
                       <CloudDownload className="h-3.5 w-3.5" />
                       <span>Offline · {sizeLabel}</span>

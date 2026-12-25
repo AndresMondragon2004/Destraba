@@ -1,4 +1,4 @@
-# Destraba: Inglés al Oído
+# Destraba: Inglés al oído
 
 > **Entrena tu oído y tu voz para inglés real del día a día, viajes y trabajo remoto en 5 minutos al día — 100% gratis, open-source, local-first y offline ($0/mes).**
 

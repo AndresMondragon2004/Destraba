@@ -2,11 +2,14 @@
   "spec_version": "1.1",
   "pack_id": "travel-conversation-a2",
   "title": "Travel, Restaurants & Social Plans (A2–B1)",
-  "title_es": "Viajes, Restaurantes y Planes (A2–B1)",
+  "title_es": "Viajes, restaurantes y planes (A2–B1)",
   "description_es": "30 frases reales para sobrevivir con calma en aeropuertos, hoteles, restaurantes, transporte y salidas con amigos.",
   "audience": "general",
   "track": "everyday",
-  "cefr_range": ["A2", "B1"],
+  "cefr_range": [
+    "A2",
+    "B1"
+  ],
   "license": "CC-BY-4.0",
   "author": "Destraba",
   "cards": [
@@ -18,17 +21,34 @@
       "text": "Excuse me, which gate does the flight to Chicago leave from?",
       "cloze_prompt": "Excuse me, which gate does the flight to Chicago ___?",
       "cloze_answer": "leave from",
-      "accepted_answers": ["leave from"],
-      "distractors": ["exit of", "leave of", "go out from"],
+      "accepted_answers": [
+        "leave from"
+      ],
+      "distractors": [
+        "exit of",
+        "leave of",
+        "go out from"
+      ],
       "glossary": [
-        {"term": "gate", "meaning_es": "puerta de embarque en el aeropuerto"}
+        {
+          "term": "gate",
+          "meaning_es": "puerta de embarque en el aeropuerto"
+        }
       ],
       "trap_category": "prepositions_es_en",
       "micro_rule_es": "En preguntas con 'which gate', la preposición 'from' va al final: 'leave from'.",
       "translation_es": "Disculpa, ¿de qué puerta sale el vuelo a Chicago?",
       "connected_speech": [
-        {"written": "does the", "spoken_hint": "daz-da (ambas muy átonas)", "phenomenon": "weak_form"},
-        {"written": "flight to", "spoken_hint": "flai-ta (las dos 't' se funden)", "phenomenon": "elision"}
+        {
+          "written": "does the",
+          "spoken_hint": "daz-da (ambas muy átonas)",
+          "phenomenon": "weak_form"
+        },
+        {
+          "written": "flight to",
+          "spoken_hint": "flai-ta (las dos 't' se funden)",
+          "phenomenon": "elision"
+        }
       ],
       "voice_id": "af_heart",
       "accent": "en-US",
@@ -43,17 +63,34 @@
       "text": "I'm not checking any bags today; I just have a carry-on.",
       "cloze_prompt": "I'm not ___ any bags today; I just have a carry-on.",
       "cloze_answer": "checking",
-      "accepted_answers": ["checking"],
-      "distractors": ["documenting", "facturing", "putting"],
+      "accepted_answers": [
+        "checking"
+      ],
+      "distractors": [
+        "documenting",
+        "facturing",
+        "putting"
+      ],
       "glossary": [
-        {"term": "carry-on", "meaning_es": "maleta o mochila de mano que sube a cabina"}
+        {
+          "term": "carry-on",
+          "meaning_es": "maleta o mochila de mano que sube a cabina"
+        }
       ],
       "trap_category": "false_friends",
       "micro_rule_es": "'Check a bag' = documentar/facturar maleta en bodega; 'carry-on' = equipaje de mano.",
       "translation_es": "No voy a documentar maletas hoy; solo traigo equipaje de mano.",
       "connected_speech": [
-        {"written": "checking any", "spoken_hint": "che-kin-e-ni (enlace fluido)", "phenomenon": "linking"},
-        {"written": "have a", "spoken_hint": "ha-va (v+a ligados)", "phenomenon": "linking"}
+        {
+          "written": "checking any",
+          "spoken_hint": "che-kin-e-ni (enlace fluido)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "have a",
+          "spoken_hint": "ha-va (v+a ligados)",
+          "phenomenon": "linking"
+        }
       ],
       "voice_id": "am_michael",
       "accent": "en-US",
@@ -68,16 +105,29 @@
       "text": "Is there any chance I could get an aisle seat?",
       "cloze_prompt": "Is there ___ I could get an aisle seat?",
       "cloze_answer": "any chance",
-      "accepted_answers": ["any chance"],
-      "distractors": ["some possibility", "any luck of", "a chance for"],
+      "accepted_answers": [
+        "any chance"
+      ],
+      "distractors": [
+        "some possibility",
+        "any luck of",
+        "a chance for"
+      ],
       "glossary": [
-        {"term": "aisle seat", "meaning_es": "asiento de pasillo (se pronuncia 'ail', sin 's')"}
+        {
+          "term": "aisle seat",
+          "meaning_es": "asiento de pasillo (se pronuncia 'ail', sin 's')"
+        }
       ],
       "trap_category": "connected_speech",
       "micro_rule_es": "'Is there any chance I could...?' es la forma más amable de pedir un favor o cambio; 'aisle' se pronuncia 'ail'.",
       "translation_es": "¿Habrá alguna posibilidad de que me toque asiento de pasillo?",
       "connected_speech": [
-        {"written": "get an aisle", "spoken_hint": "ge-da-nail (flap t + enlace triple)", "phenomenon": "flap_t"}
+        {
+          "written": "get an aisle",
+          "spoken_hint": "ge-da-nail (flap t + enlace triple)",
+          "phenomenon": "flap_t"
+        }
       ],
       "voice_id": "af_bella",
       "accent": "en-US",
@@ -92,14 +142,28 @@
       "text": "Hi, I'm checking in; I have a reservation under Marco Torres.",
       "cloze_prompt": "Hi, I'm ___; I have a reservation under Marco Torres.",
       "cloze_answer": "checking in",
-      "accepted_answers": ["checking in"],
-      "distractors": ["entering in", "checking on", "registering in"],
+      "accepted_answers": [
+        "checking in"
+      ],
+      "distractors": [
+        "entering in",
+        "checking on",
+        "registering in"
+      ],
       "trap_category": "phrasal_verbs",
       "micro_rule_es": "'Check in' = registrarse al llegar (hotel o vuelo); 'under [tu nombre]' = a nombre de.",
       "translation_es": "Hola, vengo a hacer check-in; tengo una reservación a nombre de Marco Torres.",
       "connected_speech": [
-        {"written": "checking in", "spoken_hint": "che-kin-in (enlace continuo)", "phenomenon": "linking"},
-        {"written": "have a", "spoken_hint": "ha-va (v+a ligados)", "phenomenon": "linking"}
+        {
+          "written": "checking in",
+          "spoken_hint": "che-kin-in (enlace continuo)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "have a",
+          "spoken_hint": "ha-va (v+a ligados)",
+          "phenomenon": "linking"
+        }
       ],
       "voice_id": "bf_emma",
       "accent": "en-GB",
@@ -114,14 +178,28 @@
       "text": "Is breakfast included, and what time does it start in the morning?",
       "cloze_prompt": "Is breakfast included, and ___ does it start in the morning?",
       "cloze_answer": "what time",
-      "accepted_answers": ["what time"],
-      "distractors": ["at what time", "which hour", "when hour"],
+      "accepted_answers": [
+        "what time"
+      ],
+      "distractors": [
+        "at what time",
+        "which hour",
+        "when hour"
+      ],
       "trap_category": "connected_speech",
       "micro_rule_es": "'Does it' en preguntas rápidas suena casi como 'da-zit' y 'start in' se enlaza con flap t en US.",
       "translation_es": "¿El desayuno está incluido y a qué hora empieza en la mañana?",
       "connected_speech": [
-        {"written": "does it", "spoken_hint": "da-zit (z+i ligados)", "phenomenon": "linking"},
-        {"written": "start in", "spoken_hint": "star-din (flap t en US)", "phenomenon": "flap_t"}
+        {
+          "written": "does it",
+          "spoken_hint": "da-zit (z+i ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "start in",
+          "spoken_hint": "star-din (flap t en US)",
+          "phenomenon": "flap_t"
+        }
       ],
       "voice_id": "am_adam",
       "accent": "en-US",
@@ -136,17 +214,34 @@
       "text": "Could I leave my luggage here until my room is ready?",
       "cloze_prompt": "Could I ___ my luggage here until my room is ready?",
       "cloze_answer": "leave",
-      "accepted_answers": ["leave"],
-      "distractors": ["let", "stay", "drop off to"],
+      "accepted_answers": [
+        "leave"
+      ],
+      "distractors": [
+        "let",
+        "stay",
+        "drop off to"
+      ],
       "glossary": [
-        {"term": "luggage", "meaning_es": "equipaje (incontable: nunca 'luggages')"}
+        {
+          "term": "luggage",
+          "meaning_es": "equipaje (incontable: nunca 'luggages')"
+        }
       ],
       "trap_category": "false_friends",
       "micro_rule_es": "Para 'dejar un objeto en un lugar' usa 'leave' (NUNCA 'let'); además 'luggage' es incontable.",
       "translation_es": "¿Puedo dejar mi equipaje aquí hasta que mi habitación esté lista?",
       "connected_speech": [
-        {"written": "Could I", "spoken_hint": "ku-dai (d+i ligados)", "phenomenon": "linking"},
-        {"written": "room is", "spoken_hint": "ru-miz (m+i ligados)", "phenomenon": "linking"}
+        {
+          "written": "Could I",
+          "spoken_hint": "ku-dai (d+i ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "room is",
+          "spoken_hint": "ru-miz (m+i ligados)",
+          "phenomenon": "linking"
+        }
       ],
       "voice_id": "bm_george",
       "accent": "en-GB",
@@ -161,13 +256,24 @@
       "text": "What's the Wi-Fi password for the guest network?",
       "cloze_prompt": "___ the Wi-Fi password for the guest network?",
       "cloze_answer": "What's",
-      "accepted_answers": ["What's", "What is"],
-      "distractors": ["Which is", "How is", "Who is"],
+      "accepted_answers": [
+        "What's",
+        "What is"
+      ],
+      "distractors": [
+        "Which is",
+        "How is",
+        "Who is"
+      ],
       "trap_category": "connected_speech",
       "micro_rule_es": "Para pedir claves o nombres di 'What's the...?' (no 'Which is the password?').",
       "translation_es": "¿Cuál es la contraseña del Wi-Fi para la red de huéspedes?",
       "connected_speech": [
-        {"written": "for the", "spoken_hint": "fer-da (ambas muy átonas)", "phenomenon": "weak_form"}
+        {
+          "written": "for the",
+          "spoken_hint": "fer-da (ambas muy átonas)",
+          "phenomenon": "weak_form"
+        }
       ],
       "voice_id": "af_heart",
       "accent": "en-US",
@@ -182,17 +288,34 @@
       "text": "Would it be possible to get a late check-out around one?",
       "cloze_prompt": "___ possible to get a late check-out around one?",
       "cloze_answer": "Would it be",
-      "accepted_answers": ["Would it be"],
-      "distractors": ["Could be", "Is it can", "Will be"],
+      "accepted_answers": [
+        "Would it be"
+      ],
+      "distractors": [
+        "Could be",
+        "Is it can",
+        "Will be"
+      ],
       "glossary": [
-        {"term": "late check-out", "meaning_es": "salir de la habitación más tarde de la hora normal"}
+        {
+          "term": "late check-out",
+          "meaning_es": "salir de la habitación más tarde de la hora normal"
+        }
       ],
       "trap_category": "tenses_auxiliaries",
       "micro_rule_es": "En inglés SIEMPRE hace falta sujeto 'it': 'Would it be possible to...?' (nunca 'Would be possible').",
       "translation_es": "¿Sería posible hacer check-out tarde alrededor de la una?",
       "connected_speech": [
-        {"written": "Would it", "spoken_hint": "wu-dit (d+i ligados)", "phenomenon": "linking"},
-        {"written": "get a", "spoken_hint": "ge-da (flap t)", "phenomenon": "flap_t"}
+        {
+          "written": "Would it",
+          "spoken_hint": "wu-dit (d+i ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "get a",
+          "spoken_hint": "ge-da (flap t)",
+          "phenomenon": "flap_t"
+        }
       ],
       "voice_id": "am_michael",
       "accent": "en-US",
@@ -207,17 +330,34 @@
       "text": "Hi, do you have a table for two, or is there a wait?",
       "cloze_prompt": "Hi, do you have a ___ for two, or is there a wait?",
       "cloze_answer": "table",
-      "accepted_answers": ["table"],
-      "distractors": ["desk", "chair", "place"],
+      "accepted_answers": [
+        "table"
+      ],
+      "distractors": [
+        "desk",
+        "chair",
+        "place"
+      ],
       "glossary": [
-        {"term": "is there a wait", "meaning_es": "¿hay lista de espera / tiempo de espera?"}
+        {
+          "term": "is there a wait",
+          "meaning_es": "¿hay lista de espera / tiempo de espera?"
+        }
       ],
       "trap_category": "connected_speech",
       "micro_rule_es": "'Do you have a table for two?' y 'Is there a wait?' son las dos frases clave al entrar a un restaurante.",
       "translation_es": "Hola, ¿tienen mesa para dos o hay tiempo de espera?",
       "connected_speech": [
-        {"written": "have a", "spoken_hint": "ha-va (v+a ligados)", "phenomenon": "linking"},
-        {"written": "for two", "spoken_hint": "fer-tu ('for' débil)", "phenomenon": "weak_form"}
+        {
+          "written": "have a",
+          "spoken_hint": "ha-va (v+a ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "for two",
+          "spoken_hint": "fer-tu ('for' débil)",
+          "phenomenon": "weak_form"
+        }
       ],
       "voice_id": "af_bella",
       "accent": "en-US",
@@ -232,14 +372,28 @@
       "text": "Just to let you know, I'm allergic to peanuts.",
       "cloze_prompt": "Just to let you know, I'm ___ peanuts.",
       "cloze_answer": "allergic to",
-      "accepted_answers": ["allergic to"],
-      "distractors": ["allergic of", "allergic at", "allergic with"],
+      "accepted_answers": [
+        "allergic to"
+      ],
+      "distractors": [
+        "allergic of",
+        "allergic at",
+        "allergic with"
+      ],
       "trap_category": "prepositions_es_en",
       "micro_rule_es": "Siempre es 'allergic to [algo]' (con 'to', nunca 'allergic of').",
       "translation_es": "Solo para avisarte, soy alérgico a los cacahuates.",
       "connected_speech": [
-        {"written": "let you", "spoken_hint": "le-chu (t + y se mezclan)", "phenomenon": "assimilation"},
-        {"written": "allergic to", "spoken_hint": "a-luh-jik-ta ('to' átono)", "phenomenon": "weak_form"}
+        {
+          "written": "let you",
+          "spoken_hint": "le-chu (t + y se mezclan)",
+          "phenomenon": "assimilation"
+        },
+        {
+          "written": "allergic to",
+          "spoken_hint": "a-luh-jik-ta ('to' átono)",
+          "phenomenon": "weak_form"
+        }
       ],
       "voice_id": "bf_emma",
       "accent": "en-GB",
@@ -254,14 +408,28 @@
       "text": "Everything looks amazing; what do you recommend here?",
       "cloze_prompt": "Everything looks amazing; ___ recommend here?",
       "cloze_answer": "what do you",
-      "accepted_answers": ["what do you"],
-      "distractors": ["what you", "which do you", "how do you"],
+      "accepted_answers": [
+        "what do you"
+      ],
+      "distractors": [
+        "what you",
+        "which do you",
+        "how do you"
+      ],
       "trap_category": "connected_speech",
       "micro_rule_es": "En preguntas en presente simple no olvides el auxiliar 'do': 'What do you...?' (suena 'wa-da-ya').",
       "translation_es": "Todo se ve increíble; ¿qué recomiendas aquí?",
       "connected_speech": [
-        {"written": "looks amazing", "spoken_hint": "luk-sa-mei-zing (s+a ligados)", "phenomenon": "linking"},
-        {"written": "what do you", "spoken_hint": "wa-da-ya (reducción muy común)", "phenomenon": "reduction"}
+        {
+          "written": "looks amazing",
+          "spoken_hint": "luk-sa-mei-zing (s+a ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "what do you",
+          "spoken_hint": "wa-da-ya (reducción muy común)",
+          "phenomenon": "reduction"
+        }
       ],
       "voice_id": "am_adam",
       "accent": "en-US",
@@ -276,17 +444,34 @@
       "text": "Could we split the bill between two cards, please?",
       "cloze_prompt": "Could we ___ the bill between two cards, please?",
       "cloze_answer": "split",
-      "accepted_answers": ["split"],
-      "distractors": ["break", "cut", "separate on"],
+      "accepted_answers": [
+        "split"
+      ],
+      "distractors": [
+        "break",
+        "cut",
+        "separate on"
+      ],
       "glossary": [
-        {"term": "split the bill", "meaning_es": "dividir la cuenta"}
+        {
+          "term": "split the bill",
+          "meaning_es": "dividir la cuenta"
+        }
       ],
       "trap_category": "connected_speech",
       "micro_rule_es": "'Split the bill' (o 'split the check') es la frase natural para dividir la cuenta.",
       "translation_es": "¿Podríamos dividir la cuenta entre dos tarjetas, por favor?",
       "connected_speech": [
-        {"written": "Could we", "spoken_hint": "kud-wi (rápido y átono)", "phenomenon": "weak_form"},
-        {"written": "split the", "spoken_hint": "spli-da (la 't' se suaviza ante 'th')", "phenomenon": "elision"}
+        {
+          "written": "Could we",
+          "spoken_hint": "kud-wi (rápido y átono)",
+          "phenomenon": "weak_form"
+        },
+        {
+          "written": "split the",
+          "spoken_hint": "spli-da (la 't' se suaviza ante 'th')",
+          "phenomenon": "elision"
+        }
       ],
       "voice_id": "bm_george",
       "accent": "en-GB",
@@ -301,13 +486,23 @@
       "text": "Does this bus go downtown, or should I take the train?",
       "cloze_prompt": "___ this bus go downtown, or should I take the train?",
       "cloze_answer": "Does",
-      "accepted_answers": ["Does"],
-      "distractors": ["Do", "Is", "Can"],
+      "accepted_answers": [
+        "Does"
+      ],
+      "distractors": [
+        "Do",
+        "Is",
+        "Can"
+      ],
       "trap_category": "tenses_auxiliaries",
       "micro_rule_es": "Con tercera persona singular ('this bus') la pregunta usa 'Does' + verbo sin '-s' ('Does this bus go...?').",
       "translation_es": "¿Este autobús va al centro o mejor tomo el tren?",
       "connected_speech": [
-        {"written": "should I", "spoken_hint": "shu-dai (d+i ligados)", "phenomenon": "linking"}
+        {
+          "written": "should I",
+          "spoken_hint": "shu-dai (d+i ligados)",
+          "phenomenon": "linking"
+        }
       ],
       "voice_id": "af_heart",
       "accent": "en-US",
@@ -322,13 +517,23 @@
       "text": "Which stop should I get off at for the art museum?",
       "cloze_prompt": "Which stop should I ___ at for the art museum?",
       "cloze_answer": "get off",
-      "accepted_answers": ["get off"],
-      "distractors": ["get down", "go down", "come down"],
+      "accepted_answers": [
+        "get off"
+      ],
+      "distractors": [
+        "get down",
+        "go down",
+        "come down"
+      ],
       "trap_category": "phrasal_verbs",
       "micro_rule_es": "Para bajarse de tren/autobús/avión di siempre 'get off' (y 'get on' para subir), NUNCA 'get down'.",
       "translation_es": "¿En qué parada me debo bajar para el museo de arte?",
       "connected_speech": [
-        {"written": "get off at", "spoken_hint": "ge-do-fat (flap t + enlace triple)", "phenomenon": "flap_t"}
+        {
+          "written": "get off at",
+          "spoken_hint": "ge-do-fat (flap t + enlace triple)",
+          "phenomenon": "flap_t"
+        }
       ],
       "voice_id": "am_michael",
       "accent": "en-US",
@@ -343,14 +548,28 @@
       "text": "You can drop me off right at the next corner, thanks!",
       "cloze_prompt": "You can ___ right at the next corner, thanks!",
       "cloze_answer": "drop me off",
-      "accepted_answers": ["drop me off"],
-      "distractors": ["leave me out", "put me off", "down me"],
+      "accepted_answers": [
+        "drop me off"
+      ],
+      "distractors": [
+        "leave me out",
+        "put me off",
+        "down me"
+      ],
       "trap_category": "phrasal_verbs",
       "micro_rule_es": "'Drop someone off' = dejar a alguien en un punto en coche/taxi.",
       "translation_es": "Puedes dejarme justo en la próxima esquina, ¡gracias!",
       "connected_speech": [
-        {"written": "me off", "spoken_hint": "mi-yof (enlace con 'y')", "phenomenon": "linking"},
-        {"written": "right at", "spoken_hint": "rai-dat (flap t)", "phenomenon": "flap_t"}
+        {
+          "written": "me off",
+          "spoken_hint": "mi-yof (enlace con 'y')",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "right at",
+          "spoken_hint": "rai-dat (flap t)",
+          "phenomenon": "flap_t"
+        }
       ],
       "voice_id": "af_bella",
       "accent": "en-US",
@@ -365,14 +584,28 @@
       "text": "I'm just visiting on vacation for ten days, staying with friends.",
       "cloze_prompt": "I'm just visiting ___ for ten days, staying with friends.",
       "cloze_answer": "on vacation",
-      "accepted_answers": ["on vacation"],
-      "distractors": ["in vacation", "of vacation", "for vacations"],
+      "accepted_answers": [
+        "on vacation"
+      ],
+      "distractors": [
+        "in vacation",
+        "of vacation",
+        "for vacations"
+      ],
       "trap_category": "prepositions_es_en",
       "micro_rule_es": "Siempre es 'on vacation' (US) o 'on holiday' (UK), en singular y con 'on' (nunca 'in vacations').",
       "translation_es": "Solo vengo de vacaciones diez días y me quedo con unos amigos.",
       "connected_speech": [
-        {"written": "visiting on", "spoken_hint": "vi-zi-ding-on (enlace continuo)", "phenomenon": "linking"},
-        {"written": "for ten", "spoken_hint": "fer-ten ('for' débil)", "phenomenon": "weak_form"}
+        {
+          "written": "visiting on",
+          "spoken_hint": "vi-zi-ding-on (enlace continuo)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "for ten",
+          "spoken_hint": "fer-ten ('for' débil)",
+          "phenomenon": "weak_form"
+        }
       ],
       "voice_id": "am_adam",
       "accent": "en-US",
@@ -387,14 +620,28 @@
       "text": "Our flight got delayed by half an hour, so we'll land around six.",
       "cloze_prompt": "Our flight ___ by half an hour, so we'll land around six.",
       "cloze_answer": "got delayed",
-      "accepted_answers": ["got delayed"],
-      "distractors": ["got late", "was retard", "delayed itself"],
+      "accepted_answers": [
+        "got delayed"
+      ],
+      "distractors": [
+        "got late",
+        "was retard",
+        "delayed itself"
+      ],
       "trap_category": "tenses_auxiliaries",
       "micro_rule_es": "'Get delayed' (o 'be delayed') = retrasarse un vuelo/tren; nota que 'hour' tiene 'h' muda ('an hour').",
       "translation_es": "Nuestro vuelo se retrasó media hora, así que aterrizamos alrededor de las seis.",
       "connected_speech": [
-        {"written": "half an hour", "spoken_hint": "hah-fa-nau-a (en UK sin 'r' final, enlace triple)", "phenomenon": "linking"},
-        {"written": "land around", "spoken_hint": "lan-da-raund (d+a ligados)", "phenomenon": "linking"}
+        {
+          "written": "half an hour",
+          "spoken_hint": "hah-fa-nau-a (en UK sin 'r' final, enlace triple)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "land around",
+          "spoken_hint": "lan-da-raund (d+a ligados)",
+          "phenomenon": "linking"
+        }
       ],
       "voice_id": "bf_emma",
       "accent": "en-GB",
@@ -409,17 +656,34 @@
       "text": "Do you know any good spots to grab a quick bite around here?",
       "cloze_prompt": "Do you know any good spots to ___ around here?",
       "cloze_answer": "grab a quick bite",
-      "accepted_answers": ["grab a quick bite"],
-      "distractors": ["take a fast bit", "eat a quick bit", "catch a bite"],
+      "accepted_answers": [
+        "grab a quick bite"
+      ],
+      "distractors": [
+        "take a fast bit",
+        "eat a quick bit",
+        "catch a bite"
+      ],
       "glossary": [
-        {"term": "grab a quick bite", "meaning_es": "comer algo rápido / picar algo"}
+        {
+          "term": "grab a quick bite",
+          "meaning_es": "comer algo rápido / picar algo"
+        }
       ],
       "trap_category": "connected_speech",
       "micro_rule_es": "'Grab a quick bite' = comer algo rápido; 'around here' = por aquí cerca.",
       "translation_es": "¿Conoces algún buen lugar para comer algo rápido por aquí?",
       "connected_speech": [
-        {"written": "grab a", "spoken_hint": "gra-ba (b+a ligados)", "phenomenon": "linking"},
-        {"written": "around here", "spoken_hint": "a-raun-dir (la 'h' casi desaparece)", "phenomenon": "elision"}
+        {
+          "written": "grab a",
+          "spoken_hint": "gra-ba (b+a ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "around here",
+          "spoken_hint": "a-raun-dir (la 'h' casi desaparece)",
+          "phenomenon": "elision"
+        }
       ],
       "voice_id": "af_heart",
       "accent": "en-US",
@@ -434,17 +698,34 @@
       "text": "Is this a direct train, or do I have to switch lines?",
       "cloze_prompt": "Is this a direct train, or do I ___ switch lines?",
       "cloze_answer": "have to",
-      "accepted_answers": ["have to"],
-      "distractors": ["must to", "have that", "need"],
+      "accepted_answers": [
+        "have to"
+      ],
+      "distractors": [
+        "must to",
+        "have that",
+        "need"
+      ],
       "glossary": [
-        {"term": "switch lines", "meaning_es": "hacer transbordo / cambiar de línea"}
+        {
+          "term": "switch lines",
+          "meaning_es": "hacer transbordo / cambiar de línea"
+        }
       ],
       "trap_category": "connected_speech",
       "micro_rule_es": "'Have to' (tener que) suena 'haf-ta' porque la 'v' se ensordece ante la 't'.",
       "translation_es": "¿Este tren es directo o tengo que cambiar de línea?",
       "connected_speech": [
-        {"written": "this a", "spoken_hint": "di-sa (s+a ligados)", "phenomenon": "linking"},
-        {"written": "have to", "spoken_hint": "haf-ta (la 'v' suena 'f' ante 't')", "phenomenon": "assimilation"}
+        {
+          "written": "this a",
+          "spoken_hint": "di-sa (s+a ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "have to",
+          "spoken_hint": "haf-ta (la 'v' suena 'f' ante 't')",
+          "phenomenon": "assimilation"
+        }
       ],
       "voice_id": "am_michael",
       "accent": "en-US",
@@ -459,13 +740,23 @@
       "text": "Excuse me, do you have this shirt in a medium?",
       "cloze_prompt": "Excuse me, do you have this shirt ___?",
       "cloze_answer": "in a medium",
-      "accepted_answers": ["in a medium"],
-      "distractors": ["on medium", "of size medium", "with medium"],
+      "accepted_answers": [
+        "in a medium"
+      ],
+      "distractors": [
+        "on medium",
+        "of size medium",
+        "with medium"
+      ],
       "trap_category": "prepositions_es_en",
       "micro_rule_es": "Para tallas de ropa usa 'in a small / in a medium / in a large'.",
       "translation_es": "Disculpa, ¿tienen esta playera en talla mediana?",
       "connected_speech": [
-        {"written": "in a", "spoken_hint": "i-na (n+a ligados)", "phenomenon": "linking"}
+        {
+          "written": "in a",
+          "spoken_hint": "i-na (n+a ligados)",
+          "phenomenon": "linking"
+        }
       ],
       "voice_id": "bm_george",
       "accent": "en-GB",
@@ -480,17 +771,34 @@
       "text": "Could I try this jacket on? Where are the fitting rooms?",
       "cloze_prompt": "Could I ___ this jacket on? Where are the fitting rooms?",
       "cloze_answer": "try",
-      "accepted_answers": ["try"],
-      "distractors": ["prove", "test", "taste"],
+      "accepted_answers": [
+        "try"
+      ],
+      "distractors": [
+        "prove",
+        "test",
+        "taste"
+      ],
       "glossary": [
-        {"term": "fitting rooms", "meaning_es": "probadores de ropa"}
+        {
+          "term": "fitting rooms",
+          "meaning_es": "probadores de ropa"
+        }
       ],
       "trap_category": "phrasal_verbs",
       "micro_rule_es": "'Try [ropa] on' = probarse ropa (NUNCA 'prove' ni 'test').",
       "translation_es": "¿Me puedo probar esta chamarra? ¿Dónde están los probadores?",
       "connected_speech": [
-        {"written": "Could I", "spoken_hint": "ku-dai (d+i ligados)", "phenomenon": "linking"},
-        {"written": "jacket on", "spoken_hint": "ja-ki-don (flap t en US)", "phenomenon": "flap_t"}
+        {
+          "written": "Could I",
+          "spoken_hint": "ku-dai (d+i ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "jacket on",
+          "spoken_hint": "ja-ki-don (flap t en US)",
+          "phenomenon": "flap_t"
+        }
       ],
       "voice_id": "af_bella",
       "accent": "en-US",
@@ -505,14 +813,28 @@
       "text": "Hi, my key card stopped working; could you reset it for me?",
       "cloze_prompt": "Hi, my key card ___ working; could you reset it for me?",
       "cloze_answer": "stopped",
-      "accepted_answers": ["stopped"],
-      "distractors": ["left", "finished", "ended"],
+      "accepted_answers": [
+        "stopped"
+      ],
+      "distractors": [
+        "left",
+        "finished",
+        "ended"
+      ],
       "trap_category": "tenses_auxiliaries",
       "micro_rule_es": "'Stop + verbo-ing' = dejar de hacer algo ('stopped working', nunca 'stopped to work').",
       "translation_es": "Hola, mi tarjeta llave dejó de funcionar; ¿podrías reactivarla?",
       "connected_speech": [
-        {"written": "stopped working", "spoken_hint": "stop-wer-king (la 't' final se elide ante 'w')", "phenomenon": "elision"},
-        {"written": "reset it", "spoken_hint": "ri-se-dit (flap t)", "phenomenon": "flap_t"}
+        {
+          "written": "stopped working",
+          "spoken_hint": "stop-wer-king (la 't' final se elide ante 'w')",
+          "phenomenon": "elision"
+        },
+        {
+          "written": "reset it",
+          "spoken_hint": "ri-se-dit (flap t)",
+          "phenomenon": "flap_t"
+        }
       ],
       "voice_id": "am_adam",
       "accent": "en-US",
@@ -527,14 +849,28 @@
       "text": "Excuse me, would you mind taking a quick photo of us?",
       "cloze_prompt": "Excuse me, would you mind ___ a quick photo of us?",
       "cloze_answer": "taking",
-      "accepted_answers": ["taking"],
-      "distractors": ["to take", "making", "doing"],
+      "accepted_answers": [
+        "taking"
+      ],
+      "distractors": [
+        "to take",
+        "making",
+        "doing"
+      ],
       "trap_category": "tenses_auxiliaries",
       "micro_rule_es": "Siempre es 'take a photo' (NO 'make a photo') y tras 'would you mind' va verbo-ing ('taking').",
       "translation_es": "Disculpa, ¿te importaría tomarnos una foto rápida?",
       "connected_speech": [
-        {"written": "would you", "spoken_hint": "wu-dju (asimilación d + y)", "phenomenon": "assimilation"},
-        {"written": "of us", "spoken_hint": "o-vas (v+u ligados)", "phenomenon": "linking"}
+        {
+          "written": "would you",
+          "spoken_hint": "wu-dju (asimilación d + y)",
+          "phenomenon": "assimilation"
+        },
+        {
+          "written": "of us",
+          "spoken_hint": "o-vas (v+u ligados)",
+          "phenomenon": "linking"
+        }
       ],
       "voice_id": "bf_emma",
       "accent": "en-GB",
@@ -549,17 +885,35 @@
       "text": "I'm staying in town until Thursday morning, then heading back home.",
       "cloze_prompt": "I'm staying in town ___ Thursday morning, then heading back home.",
       "cloze_answer": "until",
-      "accepted_answers": ["until", "till"],
-      "distractors": ["for", "since", "during"],
+      "accepted_answers": [
+        "until",
+        "till"
+      ],
+      "distractors": [
+        "for",
+        "since",
+        "during"
+      ],
       "glossary": [
-        {"term": "heading back", "meaning_es": "regresando / yendo de vuelta"}
+        {
+          "term": "heading back",
+          "meaning_es": "regresando / yendo de vuelta"
+        }
       ],
       "trap_category": "prepositions_es_en",
       "micro_rule_es": "'Until' = hasta (un punto en el tiempo); 'head back home' = regresar a casa (sin 'to' antes de 'home'!).",
       "translation_es": "Me quedo en la ciudad hasta el jueves por la mañana y luego regreso a casa.",
       "connected_speech": [
-        {"written": "staying in", "spoken_hint": "stei-ying-in (enlace fluido)", "phenomenon": "linking"},
-        {"written": "back home", "spoken_hint": "ba-koum (la 'h' casi desaparece)", "phenomenon": "elision"}
+        {
+          "written": "staying in",
+          "spoken_hint": "stei-ying-in (enlace fluido)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "back home",
+          "spoken_hint": "ba-koum (la 'h' casi desaparece)",
+          "phenomenon": "elision"
+        }
       ],
       "voice_id": "af_heart",
       "accent": "en-US",
@@ -574,14 +928,28 @@
       "text": "My hometown is about two hours away from the nearest beach.",
       "cloze_prompt": "My hometown is about two hours ___ the nearest beach.",
       "cloze_answer": "away from",
-      "accepted_answers": ["away from"],
-      "distractors": ["far of", "away of", "distant to"],
+      "accepted_answers": [
+        "away from"
+      ],
+      "distractors": [
+        "far of",
+        "away of",
+        "distant to"
+      ],
       "trap_category": "prepositions_es_en",
       "micro_rule_es": "Para distancias usa '[tiempo/distancia] away from [lugar]' (nunca 'two hours far of').",
       "translation_es": "Mi ciudad natal está a unas dos horas de la playa más cercana.",
       "connected_speech": [
-        {"written": "is about", "spoken_hint": "i-za-baut (z+a ligados)", "phenomenon": "linking"},
-        {"written": "hours away", "spoken_hint": "au-wer-za-wei (z+a ligados)", "phenomenon": "linking"}
+        {
+          "written": "is about",
+          "spoken_hint": "i-za-baut (z+a ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "hours away",
+          "spoken_hint": "au-wer-za-wei (z+a ligados)",
+          "phenomenon": "linking"
+        }
       ],
       "voice_id": "am_michael",
       "accent": "en-US",
@@ -596,13 +964,23 @@
       "text": "Let's meet up at that quiet cafe near the park around five.",
       "cloze_prompt": "Let's ___ at that quiet cafe near the park around five.",
       "cloze_answer": "meet up",
-      "accepted_answers": ["meet up"],
-      "distractors": ["meet us", "know up", "reunite"],
+      "accepted_answers": [
+        "meet up"
+      ],
+      "distractors": [
+        "meet us",
+        "know up",
+        "reunite"
+      ],
       "trap_category": "phrasal_verbs",
       "micro_rule_es": "'Meet up' = quedar / verse con alguien en un lugar (NUNCA 'meet us').",
       "translation_es": "Quedemos en esa cafetería tranquila cerca del parque alrededor de las cinco.",
       "connected_speech": [
-        {"written": "meet up at", "spoken_hint": "mi-da-pat (flap t + enlace triple)", "phenomenon": "flap_t"}
+        {
+          "written": "meet up at",
+          "spoken_hint": "mi-da-pat (flap t + enlace triple)",
+          "phenomenon": "flap_t"
+        }
       ],
       "voice_id": "af_bella",
       "accent": "en-US",
@@ -617,17 +995,34 @@
       "text": "We just arrived in London safe and sound; I'll call you tonight.",
       "cloze_prompt": "We just ___ London safe and sound; I'll call you tonight.",
       "cloze_answer": "arrived in",
-      "accepted_answers": ["arrived in"],
-      "distractors": ["arrived to", "arrived at", "reached to"],
+      "accepted_answers": [
+        "arrived in"
+      ],
+      "distractors": [
+        "arrived to",
+        "arrived at",
+        "reached to"
+      ],
       "glossary": [
-        {"term": "safe and sound", "meaning_es": "sano y salvo"}
+        {
+          "term": "safe and sound",
+          "meaning_es": "sano y salvo"
+        }
       ],
       "trap_category": "prepositions_es_en",
       "micro_rule_es": "Para ciudades y países usa siempre 'arrive in' (y para edificios/estaciones, 'arrive at'). NUNCA 'arrive to'.",
       "translation_es": "Acabamos de llegar a Londres sanos y salvos; te llamo en la noche.",
       "connected_speech": [
-        {"written": "arrived in", "spoken_hint": "a-raiv-din (d+i ligados)", "phenomenon": "linking"},
-        {"written": "safe and sound", "spoken_hint": "sei-fn-saund ('and' reducido a 'n')", "phenomenon": "weak_form"}
+        {
+          "written": "arrived in",
+          "spoken_hint": "a-raiv-din (d+i ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "safe and sound",
+          "spoken_hint": "sei-fn-saund ('and' reducido a 'n')",
+          "phenomenon": "weak_form"
+        }
       ],
       "voice_id": "bm_george",
       "accent": "en-GB",
@@ -642,14 +1037,28 @@
       "text": "I almost missed the bus this morning because I couldn't find my keys.",
       "cloze_prompt": "I almost ___ the bus this morning because I couldn't find my keys.",
       "cloze_answer": "missed",
-      "accepted_answers": ["missed"],
-      "distractors": ["lost", "failed", "dropped"],
+      "accepted_answers": [
+        "missed"
+      ],
+      "distractors": [
+        "lost",
+        "failed",
+        "dropped"
+      ],
       "trap_category": "false_friends",
       "micro_rule_es": "Para transporte/vuelos/citas usa 'miss the bus / miss a flight' (NUNCA 'lose the bus').",
       "translation_es": "Casi pierdo el autobús esta mañana porque no encontraba mis llaves.",
       "connected_speech": [
-        {"written": "missed the", "spoken_hint": "mis-da (la 't' se elide ante 'th')", "phenomenon": "elision"},
-        {"written": "couldn't find", "spoken_hint": "ku-dn-faind (elisión de 't')", "phenomenon": "elision"}
+        {
+          "written": "missed the",
+          "spoken_hint": "mis-da (la 't' se elide ante 'th')",
+          "phenomenon": "elision"
+        },
+        {
+          "written": "couldn't find",
+          "spoken_hint": "ku-dn-faind (elisión de 't')",
+          "phenomenon": "elision"
+        }
       ],
       "voice_id": "am_adam",
       "accent": "en-US",
@@ -664,14 +1073,28 @@
       "text": "We had such a great time on the train ride along the coast.",
       "cloze_prompt": "We ___ such a great time on the train ride along the coast.",
       "cloze_answer": "had",
-      "accepted_answers": ["had"],
-      "distractors": ["passed", "made", "spent"],
+      "accepted_answers": [
+        "had"
+      ],
+      "distractors": [
+        "passed",
+        "made",
+        "spent"
+      ],
       "trap_category": "false_friends",
       "micro_rule_es": "'Have a great time' = pasarla increíble (NO 'pass a great time').",
       "translation_es": "La pasamos increíble en el viaje en tren por la costa.",
       "connected_speech": [
-        {"written": "such a", "spoken_hint": "sa-cha (ch+a ligados)", "phenomenon": "linking"},
-        {"written": "time on", "spoken_hint": "tai-mon (m+o ligados)", "phenomenon": "linking"}
+        {
+          "written": "such a",
+          "spoken_hint": "sa-cha (ch+a ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "time on",
+          "spoken_hint": "tai-mon (m+o ligados)",
+          "phenomenon": "linking"
+        }
       ],
       "voice_id": "bf_emma",
       "accent": "en-GB",
@@ -686,17 +1109,34 @@
       "text": "Thank you so much for having me; I felt right at home.",
       "cloze_prompt": "Thank you so much for ___ me; I felt right at home.",
       "cloze_answer": "having",
-      "accepted_answers": ["having"],
-      "distractors": ["have", "receiving", "hosting to"],
+      "accepted_answers": [
+        "having"
+      ],
+      "distractors": [
+        "have",
+        "receiving",
+        "hosting to"
+      ],
       "glossary": [
-        {"term": "right at home", "meaning_es": "como en casa"}
+        {
+          "term": "right at home",
+          "meaning_es": "como en casa"
+        }
       ],
       "trap_category": "connected_speech",
       "micro_rule_es": "'Thanks for having me' es la expresión natural al despedirte de quien te recibió en su casa.",
       "translation_es": "Muchas gracias por recibirme; me sentí como en casa.",
       "connected_speech": [
-        {"written": "Thank you", "spoken_hint": "than-kyu (k+y ligados)", "phenomenon": "linking"},
-        {"written": "right at", "spoken_hint": "rai-dat (flap t)", "phenomenon": "flap_t"}
+        {
+          "written": "Thank you",
+          "spoken_hint": "than-kyu (k+y ligados)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "right at",
+          "spoken_hint": "rai-dat (flap t)",
+          "phenomenon": "flap_t"
+        }
       ],
       "voice_id": "af_heart",
       "accent": "en-US",

@@ -2,13 +2,16 @@
   "spec_version": "1.1",
   "pack_id": "diagnostic-oido",
   "title": "60-Second Real Ear Challenge",
-  "title_es": "Reto Oído Real vs. Inglés de Escuela (60s)",
+  "title_es": "Reto: oído real vs. inglés de escuela (60s)",
   "description_es": "5 frases cotidianas habladas a ritmo natural para descubrir si tu oído ya entiende el inglés real de la calle.",
   "audience": "diagnostic",
   "track": "diagnostic",
   "challenge_slug": "oido",
   "challenge_hook_es": "¿Entiendes inglés real o solo inglés de escuela?",
-  "cefr_range": ["A2", "B1"],
+  "cefr_range": [
+    "A2",
+    "B1"
+  ],
   "license": "CC-BY-4.0",
   "author": "Destraba",
   "cards": [
@@ -20,17 +23,35 @@
       "text": "What are you going to grab for dinner tonight?",
       "cloze_prompt": "What are you ___ grab for dinner tonight?",
       "cloze_answer": "going to",
-      "accepted_answers": ["going to", "gonna"],
-      "distractors": ["go to", "going for", "wanting to"],
+      "accepted_answers": [
+        "going to",
+        "gonna"
+      ],
+      "distractors": [
+        "go to",
+        "going for",
+        "wanting to"
+      ],
       "glossary": [
-        {"term": "grab", "meaning_es": "pasar por / agarrar algo rápido de comer"}
+        {
+          "term": "grab",
+          "meaning_es": "pasar por / agarrar algo rápido de comer"
+        }
       ],
       "trap_category": "connected_speech",
       "micro_rule_es": "En inglés hablado real, 'What are you going to' se comprime casi en 'wa-da-ya go-na'.",
       "translation_es": "¿Qué vas a pasar a comer esta noche?",
       "connected_speech": [
-        {"written": "What are you", "spoken_hint": "wa-da-ya (tres palabras fundidas en un pulso)", "phenomenon": "reduction"},
-        {"written": "going to", "spoken_hint": "go-na (reducción cotidiana natural)", "phenomenon": "reduction"}
+        {
+          "written": "What are you",
+          "spoken_hint": "wa-da-ya (tres palabras fundidas en un pulso)",
+          "phenomenon": "reduction"
+        },
+        {
+          "written": "going to",
+          "spoken_hint": "go-na (reducción cotidiana natural)",
+          "phenomenon": "reduction"
+        }
       ],
       "voice_id": "af_heart",
       "accent": "en-US",
@@ -45,18 +66,39 @@
       "text": "Could I get a cup of water on the side, please?",
       "cloze_prompt": "Could I ___ a cup of water on the side, please?",
       "cloze_answer": "get",
-      "accepted_answers": ["get"],
-      "distractors": ["ask", "take", "give"],
+      "accepted_answers": [
+        "get"
+      ],
+      "distractors": [
+        "ask",
+        "take",
+        "give"
+      ],
       "glossary": [
-        {"term": "on the side", "meaning_es": "aparte / por separado"}
+        {
+          "term": "on the side",
+          "meaning_es": "aparte / por separado"
+        }
       ],
       "trap_category": "prepositions_es_en",
       "micro_rule_es": "Para pedir en cafeterías di 'Could I get a...?' ('get a' suena 'ge-da' y 'cup of' suena 'ka-pa').",
       "translation_es": "¿Me puedes dar un vaso de agua aparte, por favor?",
       "connected_speech": [
-        {"written": "Could I", "spoken_hint": "ku-dai (la 'd' enlaza con 'I')", "phenomenon": "linking"},
-        {"written": "get a", "spoken_hint": "ge-da (la 't' suena suave tipo 'r')", "phenomenon": "flap_t"},
-        {"written": "cup of", "spoken_hint": "ka-pa ('of' se reduce casi a 'a')", "phenomenon": "reduction"}
+        {
+          "written": "Could I",
+          "spoken_hint": "ku-dai (la 'd' enlaza con 'I')",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "get a",
+          "spoken_hint": "ge-da (la 't' suena suave tipo 'r')",
+          "phenomenon": "flap_t"
+        },
+        {
+          "written": "cup of",
+          "spoken_hint": "ka-pa ('of' se reduce casi a 'a')",
+          "phenomenon": "reduction"
+        }
       ],
       "voice_id": "am_michael",
       "accent": "en-US",
@@ -71,15 +113,33 @@
       "text": "Did you end up watching that documentary I told you about?",
       "cloze_prompt": "Did you ___ watching that documentary I told you about?",
       "cloze_answer": "end up",
-      "accepted_answers": ["end up"],
-      "distractors": ["finish up", "end on", "turn up"],
+      "accepted_answers": [
+        "end up"
+      ],
+      "distractors": [
+        "finish up",
+        "end on",
+        "turn up"
+      ],
       "trap_category": "phrasal_verbs",
       "micro_rule_es": "'End up + verbo-ing' = terminar haciendo algo; 'Did you' suena unido como 'di-dju'.",
       "translation_es": "¿Terminaste viendo ese documental del que te hablé?",
       "connected_speech": [
-        {"written": "Did you", "spoken_hint": "di-dju (d + y se mezclan)", "phenomenon": "assimilation"},
-        {"written": "end up", "spoken_hint": "en-dap (d enlaza con u)", "phenomenon": "linking"},
-        {"written": "told you", "spoken_hint": "toul-dju (d + y se mezclan)", "phenomenon": "assimilation"}
+        {
+          "written": "Did you",
+          "spoken_hint": "di-dju (d + y se mezclan)",
+          "phenomenon": "assimilation"
+        },
+        {
+          "written": "end up",
+          "spoken_hint": "en-dap (d enlaza con u)",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "told you",
+          "spoken_hint": "toul-dju (d + y se mezclan)",
+          "phenomenon": "assimilation"
+        }
       ],
       "voice_id": "af_bella",
       "accent": "en-US",
@@ -94,17 +154,35 @@
       "text": "I should've brought an umbrella; I didn't expect it to pour like this.",
       "cloze_prompt": "I ___ brought an umbrella; I didn't expect it to pour like this.",
       "cloze_answer": "should've",
-      "accepted_answers": ["should've", "should have"],
-      "distractors": ["should of", "must've", "would've"],
+      "accepted_answers": [
+        "should've",
+        "should have"
+      ],
+      "distractors": [
+        "should of",
+        "must've",
+        "would've"
+      ],
       "glossary": [
-        {"term": "pour", "meaning_es": "llover a cántaros"}
+        {
+          "term": "pour",
+          "meaning_es": "llover a cántaros"
+        }
       ],
       "trap_category": "tenses_auxiliaries",
       "micro_rule_es": "'Should've' = 'debí haber', suena 'shu-da / shu-dov' (nunca lo escribas como 'should of').",
       "translation_es": "Debí haber traído un paraguas; no esperaba que lloviera así a cántaros.",
       "connected_speech": [
-        {"written": "should've", "spoken_hint": "shu-da / shu-dov ('have' reducido)", "phenomenon": "reduction"},
-        {"written": "brought an", "spoken_hint": "bro-tan (t enlaza con 'an')", "phenomenon": "linking"}
+        {
+          "written": "should've",
+          "spoken_hint": "shu-da / shu-dov ('have' reducido)",
+          "phenomenon": "reduction"
+        },
+        {
+          "written": "brought an",
+          "spoken_hint": "bro-tan (t enlaza con 'an')",
+          "phenomenon": "linking"
+        }
       ],
       "voice_id": "bf_emma",
       "accent": "en-GB",
@@ -119,14 +197,28 @@
       "text": "Wait, the concert is actually on Saturday night, not Friday.",
       "cloze_prompt": "Wait, the concert is ___ on Saturday night, not Friday.",
       "cloze_answer": "actually",
-      "accepted_answers": ["actually"],
-      "distractors": ["currently", "really now", "presently"],
+      "accepted_answers": [
+        "actually"
+      ],
+      "distractors": [
+        "currently",
+        "really now",
+        "presently"
+      ],
       "trap_category": "false_friends",
       "micro_rule_es": "'Actually' = 'en realidad / de hecho' (sirve para corregir un dato con suavidad, NO significa 'actualmente').",
       "translation_es": "Espera, el concierto es en realidad el sábado en la noche, no el viernes.",
       "connected_speech": [
-        {"written": "is actually", "spoken_hint": "i-zak-chu-li (la 's' sonora se une a 'actually')", "phenomenon": "linking"},
-        {"written": "Saturday", "spoken_hint": "sa-da-dei (en US la 't' suena suave)", "phenomenon": "flap_t"}
+        {
+          "written": "is actually",
+          "spoken_hint": "i-zak-chu-li (la 's' sonora se une a 'actually')",
+          "phenomenon": "linking"
+        },
+        {
+          "written": "Saturday",
+          "spoken_hint": "sa-da-dei (en US la 't' suena suave)",
+          "phenomenon": "flap_t"
+        }
       ],
       "voice_id": "am_adam",
       "accent": "en-US",

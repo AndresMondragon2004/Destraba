@@ -341,6 +341,7 @@ function sanitizeMetaEntry(raw: unknown): AppMetaRecord | null {
     case 'onboardingDone':
     case 'classicRatings':
     case 'showTechnicalLabels':
+    case 'soundEffectsEnabled':
       if (typeof val !== 'boolean') throw new Error(`Valor inválido para ${key}.`);
       return { key, value: val };
     case 'diagnosticResult': {

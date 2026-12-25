@@ -159,22 +159,22 @@ export const TRACK_META: Record<
 > = {
   foundations: {
     emoji: '☀️',
-    label: 'Día a Día y Básico',
-    shortLabel: 'Día a Día',
+    label: 'Día a día y básico',
+    shortLabel: 'Día a día',
     subtitle: 'Frases cotidianas claras A2–B1: saludos, café, horas, compras y calcos básicos.',
     packIds: ['basics-everyday-a2', 'es-en-traps-cotidiano', 'travel-conversation-a2'],
   },
   everyday: {
     emoji: '✈️',
-    label: 'Viajes y Conversación',
-    shortLabel: 'Viajes y Vida Real',
+    label: 'Viajes y conversación',
+    shortLabel: 'Viajes y vida real',
     subtitle: 'Aeropuertos, hoteles, restaurantes, charlas reales y calcos universales ES→EN.',
     packIds: ['travel-conversation-a2', 'es-en-traps-cotidiano', 'everyday-connected', 'basics-everyday-a2'],
   },
   tech_remote: {
     emoji: '💼',
-    label: 'Trabajo Remoto y Tech',
-    shortLabel: 'Remoto y Tech',
+    label: 'Trabajo remoto y tech',
+    shortLabel: 'Remoto y tech',
     subtitle: 'Standups, entrevistas STAR, code reviews e inglés profesional sin trabarte.',
     packIds: ['remote-standups', 'tech-interviews', 'code-reviews-arch', 'es-en-traps'],
   },
@@ -188,7 +188,7 @@ export const COMFORT_TIER_META: Record<
     emoji: '🌱',
     label: 'Paso a paso',
     shortLabel: 'Paso a paso',
-    description: 'Audio Claro primero y 3–4 opciones para destrabar el oído sin frustrarte.',
+    description: 'Audio claro primero y 3–4 opciones para destrabar el oído sin frustrarte.',
   },
   assisted: {
     emoji: '🎧',

@@ -11,13 +11,13 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: [],
       manifest: {
-        name: 'Destraba: Inglés al Oído',
+        name: 'Destraba: Inglés al oído',
         short_name: 'Destraba',
         description:
-          'Destraba tu oído y tu voz para inglés real del día a día, viajes y trabajo remoto en 5 minutos al día. 100% gratis, local-first y offline.',
+          'Destraba tu oído y tu voz para inglés real del día a día, viajes y trabajo remoto en 5 minutos al día. 100% gratis, local-first y sin conexión.',
         lang: 'es',
-        theme_color: '#0f172a',
-        background_color: '#020617',
+        theme_color: '#121118',
+        background_color: '#121118',
         display: 'standalone',
         orientation: 'portrait-primary',
         start_url: '/',
@@ -58,7 +58,10 @@ export default defineConfig({
         // Precache ONLY app shell + pack manifest (+ manifest.icons added automatically once by includeManifestIcons).
         // ZERO MP3s in precache! All /audio/*.mp3 flow through CacheFirst + RangeRequestsPlugin for iOS Safari 206 compliance.
         globPatterns: ['**/*.{js,css,html,woff2}', 'packs/manifest.json'],
-        globIgnores: ['icons/**'],
+        globIgnores: [
+          'icons/**',
+          'assets/*-{cyrillic,cyrillic-ext,greek,greek-ext,vietnamese,extra}-*.woff2',
+        ],
         runtimeCaching: [
           {
             urlPattern: /\/audio\/.*\.mp3$/i,
