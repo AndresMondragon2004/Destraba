@@ -5,12 +5,14 @@ import {
   BookOpen,
   CheckCircle2,
   Eye,
+  Flag,
   Flame,
   Keyboard,
   Lightbulb,
   Sparkles,
   XCircle,
 } from 'lucide-react';
+import { buildFeedbackUrl } from '../config/links';
 import { audioPlayer } from '../engine/audioPlayer';
 import {
   buildChoiceOptions,
@@ -1070,10 +1072,26 @@ export function SessionRunner({
             <div className="space-y-2 border-t border-slate-800 pt-4 light:border-slate-200">
               <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-400">
                 <span>¿Cuándo quieres volver a ver esta frase?</span>
-                <span className="hidden items-center gap-1 sm:inline-flex">
-                  <Keyboard className="h-3.5 w-3.5" />
-                  Teclas {classicRatings ? '1–4' : '1–3'}
-                </span>
+                <div className="flex items-center gap-3">
+                  <a
+                    href={buildFeedbackUrl({
+                      kind: 'error_frase',
+                      cardId: card.id,
+                      packId: item.packId,
+                    })}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 text-[11px] text-[var(--ink-muted)] transition hover:text-amber-300 light:hover:text-amber-700"
+                    title="Reportar un error en el audio, texto o traducción de esta frase"
+                  >
+                    <Flag className="h-3 w-3" />
+                    Reportar frase
+                  </a>
+                  <span className="hidden items-center gap-1 sm:inline-flex">
+                    <Keyboard className="h-3.5 w-3.5" />
+                    Teclas {classicRatings ? '1–4' : '1–3'}
+                  </span>
+                </div>
               </div>
 
               {assistLevel !== 'none' && (

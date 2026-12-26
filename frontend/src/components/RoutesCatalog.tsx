@@ -1,5 +1,14 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { BookOpen, CheckCircle2, CloudDownload, RefreshCw, Trash2 } from 'lucide-react';
+import {
+  BookOpen,
+  CheckCircle2,
+  CloudDownload,
+  ExternalLink,
+  MessageSquarePlus,
+  RefreshCw,
+  Trash2,
+} from 'lucide-react';
+import { buildFeedbackUrl } from '../config/links';
 import type { StoredCardState } from '../engine/fsrs';
 import {
   downloadPackForOffline,
@@ -323,6 +332,28 @@ export function RoutesCatalog({
             </div>
           );
         })}
+      </div>
+
+      {/* Subtle suggestion CTA for new topics / languages */}
+      <div className="surface-subtle flex flex-wrap items-center justify-between gap-3 rounded-2xl px-4 py-3.5">
+        <div className="text-xs text-[var(--ink-secondary)]">
+          <p className="font-semibold text-[var(--ink-primary)]">
+            ¿Falta algún tema o idioma (como francés)?
+          </p>
+          <p className="mt-0.5">
+            Destraba crece con la comunidad: cuéntanos qué pack o situación te gustaría practicar.
+          </p>
+        </div>
+        <a
+          href={buildFeedbackUrl({ kind: 'nuevo_pack' })}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="btn-tactile inline-flex min-h-10 items-center gap-1.5 rounded-xl border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3.5 py-2 text-xs font-semibold text-[var(--ink-primary)] hover:border-emerald-500/50 hover:text-emerald-300 light:hover:text-emerald-800"
+        >
+          <MessageSquarePlus className="h-3.5 w-3.5 text-emerald-400 light:text-emerald-700" />
+          Sugerir tema o idioma
+          <ExternalLink className="h-3 w-3 opacity-75" />
+        </a>
       </div>
     </section>
   );

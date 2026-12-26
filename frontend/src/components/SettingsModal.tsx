@@ -4,14 +4,22 @@ import {
   CheckCircle2,
   CloudDownload,
   Download,
+  ExternalLink,
   Info,
   Keyboard,
+  MessageSquarePlus,
   Moon,
   ShieldCheck,
   Sun,
   Upload,
   X,
 } from 'lucide-react';
+import {
+  GITHUB_ISSUES_URL,
+  GITHUB_REPO_URL,
+  buildFeedbackUrl,
+  hasCustomFeedbackForm,
+} from '../config/links';
 import {
   MAX_BACKUP_JSON_BYTES,
   db,
@@ -500,6 +508,33 @@ export function SettingsModal({
             </div>
           </div>
 
+          {/* Suggestions & bug reports */}
+          <div className="surface-subtle space-y-2.5 rounded-xl p-4">
+            <div>
+              <p className="flex items-center gap-1.5 text-sm font-semibold text-[var(--ink-primary)]">
+                <MessageSquarePlus className="h-4 w-4 text-emerald-400 light:text-emerald-700" />
+                Sugerencias y reportes
+              </p>
+              <p className="mt-0.5 text-xs text-[var(--ink-secondary)]">
+                ¿Notaste algún error en una frase o audio, o te gustaría pedir otro tema o idioma?
+                {hasCustomFeedbackForm()
+                  ? ' Cuéntanos en 30 segundos sin crear cuenta.'
+                  : ' Tu opinión nos ayuda a mejorar Destraba.'}
+              </p>
+            </div>
+
+            <a
+              href={buildFeedbackUrl({ kind: 'general' })}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-tactile inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-xl bg-emerald-500/15 px-4 py-2 text-xs font-semibold text-emerald-300 ring-1 ring-emerald-500/40 transition hover:bg-emerald-500/25 light:bg-emerald-50 light:text-emerald-800"
+            >
+              <MessageSquarePlus className="h-4 w-4" />
+              Enviar sugerencia o reportar error
+              <ExternalLink className="h-3.5 w-3.5 opacity-80" />
+            </a>
+          </div>
+
           {/* About / Technical details tucked neatly here */}
           <div className="rounded-xl border border-slate-800/70 bg-slate-950/40 p-3.5 text-[11px] text-slate-400 light:border-slate-200 light:bg-slate-50">
             <p className="flex items-center gap-1.5 font-semibold text-slate-300 light:text-slate-700">
@@ -511,6 +546,26 @@ export function SettingsModal({
               cuentas), contenido abierto bajo Open Pack Spec v1.1 (CC-BY-4.0) y voces pre-generadas
               con Kokoro-82M (Apache 2.0).
             </p>
+            <div className="mt-2.5 flex flex-wrap gap-3 pt-1">
+              <a
+                href={GITHUB_REPO_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 font-semibold text-emerald-400 hover:underline light:text-emerald-700"
+              >
+                Código en GitHub
+                <ExternalLink className="h-3 w-3" />
+              </a>
+              <a
+                href={GITHUB_ISSUES_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 font-semibold text-sky-400 hover:underline light:text-sky-700"
+              >
+                GitHub Issues (comunidad)
+                <ExternalLink className="h-3 w-3" />
+              </a>
+            </div>
           </div>
 
           {statusMsg && (

@@ -505,16 +505,16 @@ export function App() {
           <button
             type="button"
             onClick={() => setTab('today')}
-            className="flex items-center gap-2.5 text-left"
+            className="flex shrink-0 items-center gap-2.5 text-left"
           >
-            <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-emerald-500 text-stone-950 shadow-sm shadow-emerald-500/30">
+            <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-emerald-500 text-stone-950 shadow-sm shadow-emerald-500/30">
               <DestrabaLogoMark className="h-5 w-5" />
             </div>
-            <div>
+            <div className="flex items-baseline whitespace-nowrap">
               <span className="font-display text-base font-extrabold tracking-tight text-[var(--ink-primary)]">
                 Destraba
               </span>
-              <span className="ml-1.5 hidden text-xs font-medium text-[var(--ink-muted)] sm:inline">
+              <span className="ml-1.5 hidden text-xs font-medium text-[var(--ink-muted)] md:inline">
                 Inglés al oído
               </span>
             </div>
@@ -537,13 +537,13 @@ export function App() {
                   if (id === 'challenges') setDeepLinkChallenge(null);
                   setTab(id);
                 }}
-                className={`inline-flex min-h-9 items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition ${
+                className={`inline-flex min-h-9 items-center gap-1.5 whitespace-nowrap rounded-lg px-3 py-1.5 text-xs font-semibold transition ${
                   tab === id
                     ? 'bg-emerald-500/15 text-emerald-300 light:bg-emerald-100/80 light:text-emerald-900'
                     : 'text-[var(--ink-secondary)] hover:bg-[var(--bg-subtle)] hover:text-[var(--ink-primary)]'
                 }`}
               >
-                <Icon className="h-3.5 w-3.5" />
+                <Icon className="h-3.5 w-3.5 shrink-0" />
                 {label}
               </button>
             ))}
@@ -830,7 +830,7 @@ export function App() {
                   >
                     <Play className="h-4 w-4 fill-current" />
                     {dueCountInTrack > 0
-                      ? `Repasar ahora (${dueCountInTrack} pendientes)`
+                      ? `Repasar ahora (${dueCountInTrack} ${dueCountInTrack === 1 ? 'pendiente' : 'pendientes'})`
                       : 'Empezar sesión (6 frases)'}
                   </button>
 
