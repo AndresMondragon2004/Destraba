@@ -1,4 +1,4 @@
-export const GITHUB_REPO_URL = 'https://github.com/AndresMondragon2004/destraba';
+export const GITHUB_REPO_URL = 'https://github.com/AndresMondragon2004/Destraba';
 export const GITHUB_ISSUES_URL = `${GITHUB_REPO_URL}/issues/new/choose`;
 
 export type FeedbackKind = 'general' | 'error_frase' | 'nuevo_pack';
