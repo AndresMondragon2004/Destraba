@@ -8,8 +8,8 @@
 
 <br/>
 
-[![Probar en vivo](https://img.shields.io/badge/🎧_Probar_en_vivo-Destraba_App-10B981?style=for-the-badge&logoColor=white)](https://destraba.jesusandresmt98.workers.dev)
-[![Reto de 1 minuto](https://img.shields.io/badge/⚡_Reto_de_1_min-Prueba_tu_oído-F59E0B?style=for-the-badge&logoColor=white)](https://destraba.jesusandresmt98.workers.dev/?reto=oido)
+[![Probar en vivo](https://img.shields.io/badge/🎧_Probar_en_vivo-Destraba_App-10B981?style=for-the-badge&logoColor=white)](https://destraba.mondralab.workers.dev)
+[![Reto de 1 minuto](https://img.shields.io/badge/⚡_Reto_de_1_min-Prueba_tu_oído-F59E0B?style=for-the-badge&logoColor=white)](https://destraba.mondralab.workers.dev/?reto=oido)
 [![Sugerencias](https://img.shields.io/badge/💬_Sugerir_mejoras-Issues-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AndresMondragon2004/Destraba/issues/new/choose)
 [![Licencia MIT](https://img.shields.io/badge/Licencia-MIT_%2B_CC--BY--4.0-0284C7?style=for-the-badge)](LICENSE)
 
@@ -63,7 +63,7 @@ Muchos hispanohablantes entre **A2 y C1** leen inglés sin problema, pero al esc
 | **3 niveles de apoyo** | **Paso a paso** (audio claro + opciones), **Con pistas** (hueco con 3 pistas y tolerancia ortográfica) y **Reto real** (dictado abierto). |
 | **Ligaduras musicales + glosario** | Arcos SVG que muestran dónde se unen o reducen las palabras (*Se unen*, *Suena suave*, *T suave*) + definiciones al tocar modismos. |
 | **Simulador de voz (Día 1 vs. día 7)** | 23 retos de voz (8 cotidianos A2–B1 + 15 de entrevistas STAR B1–C1) guardados **100% en tu dispositivo**, sin subir audio a servidores. |
-| **3 retos rápidos de 1 minuto** | [Oído real](https://destraba.jesusandresmt98.workers.dev/?reto=oido), [Trampas ES→EN](https://destraba.jesusandresmt98.workers.dev/?reto=calcos) y [Entrevista tech](https://destraba.jesusandresmt98.workers.dev/?reto=tech), con tarjeta PNG compartible generada en el navegador. |
+| **3 retos rápidos de 1 minuto** | [Oído real](https://destraba.mondralab.workers.dev/?reto=oido), [Trampas ES→EN](https://destraba.mondralab.workers.dev/?reto=calcos) y [Entrevista tech](https://destraba.mondralab.workers.dev/?reto=tech), con tarjeta PNG compartible generada en el navegador. |
 | **Offline y Local-First** | Instalable como app (PWA) en móvil o PC; descarga packs por separado viendo su peso en MB y úsala en modo avión. |
 
 ---
@@ -170,7 +170,7 @@ Destraba crece con la comunidad. Si encuentras un fallo, quieres proponer una fu
 
 <div align="center">
 
-[![Portafolio](https://img.shields.io/badge/🌐_Portafolio-AndresDev-9333EA?style=for-the-badge&logoColor=white)](https://andresmondragon2004.github.io/andres)
+[![Portafolio](https://img.shields.io/badge/🌐_Portafolio-AndresDev-9333EA?style=for-the-badge&logoColor=white)](https://andresmondragon2004.github.io)
 [![GitHub](https://img.shields.io/badge/GitHub-AndresMondragon2004-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AndresMondragon2004)
 [![Instagram](https://img.shields.io/badge/Instagram-jesusandres__98-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/jesusandres_98/)
 
